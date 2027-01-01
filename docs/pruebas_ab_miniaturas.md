@@ -53,3 +53,4 @@ vemos que miniaturas que tipo funcionan mas».
 | Mapped in Blocks | mc_ancient_city | Dcy4LaQz3fY | N Steve come frente a la puerta «EAT TO OPEN» · A ciudad en losa y Warden «LOOK BELOW» · N Warden sano «IT WAS SICK?» | 2-ene 08:00, armada y guardada el 31-dic | |
 | Crónicas de Tamriel | tes_desaparecidos | cW67fin4xes | N niño de Helgen «NADIE LO BUSCÓ» · A mapa «15 DESAPARECIDOS» (miniatura_ing/atlas_a) · A «NO ES UN OSO» (atlas_b) | 3-ene 12:07, armada y guardada el 31-dic | |
 | Nadie Lee la Misión | novela_orcos | 0GWlRxlRt1w | N jabalí y fila «¡SIGUIENTE!» · N orco desvelado «UNA MÁS» · A fila sobre el mapa «LA FILA» | 6-ene 12:00, armada y guardada el 1-ene | |
+| Expediente 141 | cod_armas_secretas | hzxFDU2goyI | N pistola de rayos «20 SECRETOS» · A «FIRMA OCULTA» (miniatura_ing/atlas_a) · A «¿QUÉ SE TRAGÓ?» (atlas_b) | 4-ene 13:00, armada y guardada el 1-ene | |

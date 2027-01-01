@@ -104,6 +104,8 @@ def idiomas(carpeta, requeridos=None):
     sal = os.path.join(carpeta, "salida")
     if not any(re.search(rf"audio_{otro}\b.*\.m4a$", f) for f in (os.listdir(sal) if os.path.isdir(sal) else [])):
         print(f"  ⚠ §R90: falta la pista de voz en «{otro}» (python nucleo/doblaje.py {os.path.basename(os.path.abspath(carpeta))} {otro} preparar)")
+    else:
+        print(f"  ⚠ §R90 (1-ene): en Studio > Idiomas publica nuestra pista en «{otro}» y deja de publicar la automática de YouTube (fila «Estados Unidos»); revísalo otra vez ya público")
     for k, v in idi.items():
         if not v.get("titulo") or not v.get("descripcion"):
             faltas.append(f"idiomas[{k}] sin título o descripción traducidos")

@@ -47,3 +47,4 @@
 
 ## Archivos clave
 - `guion.py` · `investigacion.md` (fuentes) · `prueba_pitch.py` (comprueba que el ravager = pillager/evoker/villager lentos) · `atlas/geo_bedrock/` (modelos oficiales) · `atlas_plan.md`
+- ✔ 1-ene 09:33 · Studio > Idiomas: «Español» = nuestra voz, «Publicada»; el doblaje automático «Español (Estados Unidos)» retirado (queda en «Borrador»), comprobado al recargar. Regla: RGC §R90 (1-ene).

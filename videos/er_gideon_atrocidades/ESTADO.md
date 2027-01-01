@@ -10,6 +10,7 @@
 - leer al empezar: este archivo · dossier.md · atlas/PLAN_ATLAS.md · canales/formula/runa_caida.md
 
 ## En curso
+- (1-ene 08:56) `asignar_clips.py` ya es el de cod_armas (corta desde `bodega/_crudo`); plan en `_plan_clips.py` con TAPA de las tomas y todo «POR MIRAR»; el viejo quedo en `asignar_clips_viejo.py` y `plan_frases_31dic.json`. Siguiente: al bajar, mirar hojas y poner cortes.
 - [31-dic 15:00] Voz, tiempos, efectos y música CERRADOS; no hay procesos corriendo. `beats.json` ya lleva los cortes de `_cortes.py`: NO volver a correr `beats` ni `_cortes.py`.
 
 ## Decisiones sin el usuario (§R79)
@@ -53,3 +54,5 @@ Clips locales de Lusat, Sellen y las marionetas: `videos/er_sellen_atrocidades/m
 
 - ⏳ 31-dic 19:33: pista en inglés SIN comprobar con Whisper (la revisión de idioma de `doblaje_en/` salió de la fila para dejar pasar a Minecraft). Volver a formarla en turno cuando salgan los cuadros de mc_ancient_city; después, mezclar la pista.
 - 31-dic (Tlacuache): 9 tomas 3D montadas y revisadas con mis efectos (`_hoja_tomas.py`, 67 cuadros). Quitada la pegatina de Hewg (ya sale en 3D). OBLIGATORIO al poner clips: 3 reales encima de las tomas: 70.85-77.94 (la Forja, el Árbol Áureo arde), 280.99-284.14 (Nepheli y Gideon), 412.80-418.50 (gente tranquila). Más de ~4 s extra encima baja el 3D del 20 %. Los sonidos de las tomas no los ha oído nadie.
+- [x] 31-dic 22:10 voz EN revisada con Whisper ✔ (1 alarma = «Crónicas de Tamriel» en español dentro de la frase, correcta). Falta mezclarla tras la mezcla original.
+- 31-dic 22:42: lista de descarga `_tramos.txt` (56 videos, los 3 obligatorios y el gancho primero) y `_bodega.py`; se baja solo detrás de cod_armas y wow_atajos (`_bodega.log`). Si se corta: `cd videos/er_gideon_atrocidades && python -X utf8 _bodega.py > _bodega.log`.

@@ -57,3 +57,4 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - 31-dic: Atlas = 39 % (> 30 %) y T3 después del 70 %: se le dijo a Edson antes de hacerlo (~36 %); los Shorts no llevan ese candado al subir. Sin promesas.md (tampoco se exige en Shorts).
 - 31-dic: Studio SÍ acepta pistas de audio y portada propia en un Short; miniatura por idioma NO (botón gris).
 - 31-dic 14:50: pistas propias es/de/ru PUBLICADAS en Studio; YouTube dobla solo otros 18 idiomas («Publicando…»).
+- ✔ 1-ene 09:33 · Studio > Idiomas: «Español» = nuestra voz, «Publicada»; el doblaje automático «Español (Estados Unidos)» retirado (queda en «Borrador»), comprobado al recargar. Regla: RGC §R90 (1-ene).

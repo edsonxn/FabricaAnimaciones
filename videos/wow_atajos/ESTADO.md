@@ -15,6 +15,8 @@
 - Coordenadas solo en PLACAS.
 
 ## En curso
+- (1-ene 10:42) Clips: p1 y p4 YA repartidos y mirados (EYNfcDPzp44 y 4LlbemDSS7Y); quedan 22 frases esperando descarga. Encuadre de EYN cerrado para sacar la barra (volver a `cortar`). Siguiente: conforme baje cada video → hoja → `_plan_clips.py` → `cortar`/`hoja`/`colocar`.
+- (1-ene 10:10) cod_armas ya no necesita bajadas: `_tramos.txt` de allá se vació (copia `_tramos_guardados_1ene.txt`) y la bodega pasa a ESTE video; orden nuevo por frases que cubre cada video. Respaldo si YouTube no suelta: clips de Roca Negra y Cuna del Invierno en `X:/FabricaAnimaciones/videos/wow_bandas_9dic/medios` (hojas `previews/bandas_1..3.jpg`; BRD = 008-014, 063, 104-115, 124-147; nieve = 019-022, 026, 038, 042, 043, 195).
 - voz lanzada en segundo plano → `_voz.log`; luego en turno `seleccionar` + `idioma_voz` y `tiempo`
 
 ## Falta
@@ -37,3 +39,4 @@
 
 - 31-dic 21:25: 17/17 tomas Atlas dibujadas; P12A y P10C miradas con letreros ✔. G1 y P8C se redibujan (personaje que brota): mirarlas al salir con _hoja_una.py.
 - [x] 31-dic 21:50 17 de 17 tomas 3D cerradas; G1 y P8C nuevas miradas con letreros ✔ (Kalimdor/Reinos del Este ahora salen antes de las nubes). Faltan clips.
+- [x] 31-dic 22:10 voz EN revisada con Whisper ✔ (74 frases, 0 alarmas). Falta mezclarla tras la mezcla original.

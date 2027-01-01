@@ -472,7 +472,7 @@ FX = [
     CINTA_B,
     mg(AR.forja("SU MADRE", "NADA", foto=P("fantasma"), maquina=_PAP), de=("y la metió en el Pack-a-Punch", -.3), a=("Pero cuando Jeb llegó", -.05), marcas=["y la metió en el Pack-a-Punch", "no salió nada"], nombre="forja madre", y=.50),
     pv("Tocando el piano", "cap_piano", "Buried", dur=2.8, x=.77, y=.44, tam=470, marco="clasico", estancia="kenburns"),
-    cam("Y conoces a esa mujer", "fantasma_c", "La fantasma de Buried", dur=4.4, x=.77, y=.42, tam=560, foco=(.5, .36, 1.05)),
+    cam("Y conoces a esa mujer", "fantasma_c", "El fantasma de Buried", dur=4.4, x=.77, y=.42, tam=560, foco=(.5, .36, 1.05)),
 
     # ---------------- cierre
     dict(tipo="mg", fn=X.cierre(P("promo_prohibidos"), "Los 20 lugares PROHIBIDOS", faltan=2000 - SUBS, meta="PARA LLEGAR A 2000"),

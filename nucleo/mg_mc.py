@@ -442,12 +442,12 @@ def linea_tiempo(puntos, x0=.12, x1=.88, y=.62, esc=3, titulo_=None):
     return fn
 
 
-def cartel(lineas, madera="oak", x=.5, y=.45, esc=18):
+def cartel(lineas, madera="oak", x=.5, y=.45, esc=18, tinta=(0, 0, 0)):
     """cita en un cartel de madera del juego (textura entity/signs/<madera>.png, cara frontal 24×12)."""
     t = textura(f"entity/signs/{madera}.png").crop((2, 2, 26, 14))
     base = t.resize((24 * esc * 4 // 3, 12 * esc * 4 // 3), Image.NEAREST)
     palo = textura(f"entity/signs/{madera}.png").crop((0, 16, 2, 30)).resize((2 * esc, 14 * esc), Image.NEAREST)
-    textos = [tx(s, max(2, esc // 3), (0, 0, 0), sombra=False) for s in lineas]
+    textos = [tx(s, max(2, esc // 3), tinta, sombra=tinta != (0, 0, 0)) for s in lineas]
 
     def fn(dt, dur, marcas):
         im = lienzo()
@@ -461,7 +461,7 @@ def cartel(lineas, madera="oak", x=.5, y=.45, esc=18):
             if n <= 0:
                 break
             m = min(len(s), n)
-            r = tx(s[:m], max(2, esc // 3), (0, 0, 0), sombra=False)
+            r = tx(s[:m], max(2, esc // 3), tinta, sombra=tinta != (0, 0, 0))
             c.alpha_composite(r, (int(base.width / 2 - q.width / 2), int(yy)))
             yy += q.height
             n -= len(s)
@@ -472,10 +472,10 @@ def cartel(lineas, madera="oak", x=.5, y=.45, esc=18):
     return fn
 
 
-def etiqueta(texto, x=.5, y=.3, esc=5):
+def etiqueta(texto, x=.5, y=.3, esc=5, opaco=120):
     """nametag del juego: caja negra translúcida con el nombre blanco, aparece con un pop."""
     t = tx(texto, esc, BLANCO, sombra=False)
-    c = Image.new("RGBA", (t.width + 4 * esc, t.height + esc), (0, 0, 0, 120))
+    c = Image.new("RGBA", (t.width + 4 * esc, t.height + esc), (0, 0, 0, opaco))
     c.alpha_composite(t, (2 * esc, 0))
 
     def fn(dt, dur, marcas):

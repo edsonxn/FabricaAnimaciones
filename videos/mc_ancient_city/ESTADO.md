@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: mapped_in_blocks · sáb 2-ene-2027 8:00 CDMX (14:00Z)
 - estilo: secuencia_yt (gameplay de YouTube por beat + apoyos + 3 MG + Overgear) → doc: docs/estilo_secuencia_yt.md
-- etapa: <guion | voz | beats | busquedas | bajar n/N | armado | música | verificado | subido | publicado>
-- siguiente: <el paso exacto que sigue, con comando>
+- etapa: voz EN ✔ · tiempos ✔ (636,4 s, 74 beats: NO repetir `beats`) · voz ES ✔ ajustada (95/95 caben) · música ✔ `audio/musica.wav` · 69 efectos mirados ✔ · miniaturas ✔ · tomas 3D y clips en curso
+- siguiente: clips de `bodega/_crudo` (Ancient City) a los beats → tomas en `atlas/final/_lista.json` → `_promesas.py` → `_youtube.py` otra vez → turno: `fab.py mc_ancient_city mezcla` → `chequeo` → `video` → `final` → `verificar` → `doblaje_es/mezclar.py` → subir (sáb 2-ene 14:00Z)
 
 
 ## Sesiones (plan de tramos · «continúa el video <alias>» retoma aquí · protocolo docs/sesiones.md)
@@ -55,6 +55,6 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 
 ## Animaciones nuevas (R48), en `nucleo/mg_mc_ciudad.py` (31-dic, hoja `previews_mg.jpg`, sin textos cortados)
 - `dial` (llave_0-1) · `horno` con la resta 8-7=1 (llave_3-5) · `archivos` con los planos reales (casas_1-2) · `perdida` (marco_6-7) · `notas` (portal_2) · `codigo` (nombre_2-4).
-- `doblaje_es/textos_es.json` ✔ 95 frases (se edita en `_textos.py`). Falta grabar con Alex y ajustar a `huecos.txt` cuando haya tiempos.
+- `doblaje_es/textos_es.json` ✔ 95 frases (se edita en `_textos.py`). Voz ES ✔ grabada (95, `doblaje_es/voz/crudo`). Falta ajustar a `huecos.txt` cuando haya tiempos.
 - Clips: `_tramos.txt` (7 videos) baja solo después de los de Tamriel (`_bodega.log`).
 - SIGUE: voz revisada (`_sel.log`) → `efectos.py` → clips → promesas → mezcla → chequeo → MASTER el vie 1-ene.

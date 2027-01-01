@@ -15,8 +15,8 @@ VOZ = dict(motor="elevenlabs", voice_id="yl2ZDV1MzN4HbQJbMihG", modelo="eleven_v
            sin_etiquetas=("whisper", "excit", "shout", "laugh", "cheer", "giggl"),
            referencia=r"C:\FabricaAnimaciones\videos\_muestras_voz_mc_en\opcion_1_alex.mp3")
 FONETICA = {}
-TAIL_MAX_POR_FRASE = {}
-CER_MAX_POR_FRASE = {}
+TAIL_MAX_POR_FRASE = {"cuarto_4": 1.15, "llave_11": 1.1}
+CER_MAX_POR_FRASE = {"ciudad_4": .02, "portal_5": .02, "llave_6": .05, "casas_7": .03}   # sculk/Keraun: Whisper los escribe a su modo; llave_6 dice «are» por «were», se entiende igual
 
 SECUENCIA = dict(
     fuente="yt", video_s=99999, clip_s=8.6, transicion="slideleft", fundido=0.35, ambiente=0.0, ambiente_por={}, recorte_por={},
@@ -29,6 +29,16 @@ SECUENCIA = dict(
                              "modded", "addon", "story of", "vs "]),
 )
 TRANSICIONES = [("continua", 0.1)] * 40
+
+LYRIA = dict(   # §C22: NADA de C418/Lena Raine; de la biblioteca propia (fab.py biblioteca usar)
+    estilo="Sparse eerie ambient piano with soft analog pads, deep cave drones and distant music box touches, investigative, "
+           "instrumental only, no vocals, unobtrusive under narration.",
+    escenas={"gancho": ("dark cave, a secret, suspense", 5), "ciudad": ("deep dark drones, uneasy silence", 4), "marco": ("ominous mystery, ancient ruins", 4),
+             "puerta": ("creeping suspense, investigation", 4), "llave": ("curious investigation, playful mystery", 3), "cuarto": ("quiet wonder, abandoned classroom", 2),
+             "casas": ("nostalgic, melancholic, abandoned home", 2), "otros": ("lonely, uneasy, footprints of strangers", 3), "portal": ("epic wonder, a door opens", 5),
+             "nombre": ("ethereal then dark revelation", 5), "cara": ("ominous discovery", 4), "cierre": ("quiet, unresolved", 2)},
+    tramos=[(["gancho", "ciudad"], "suspense"), (["marco"], "mystery"), (["puerta", "llave"], "investigation"), (["cuarto", "casas"], "nostalgic"),
+            (["otros", "portal"], "lonely, then wonder"), (["nombre"], "revelation"), (["cara", "cierre"], "ominous, then quiet")])
 
 ESCENAS = [
     {"id": "gancho", "pre": 0.3, "pausas": {2: 1.8}, "frases": [
@@ -101,7 +111,7 @@ ESCENAS = [
         "They had a bath, with candles all around the water. They had barracks, and there's still a skull inside.",
         "And the ice box is exactly what you think. It's their fridge. The chest inside has its own list: stew, golden carrots, baked potatoes. Walk in, and step on the plates by the entrance.",
         "Two note blocks, hidden in the floor. In a city where sound can kill you, [deadpan] the refrigerator has a doorbell.",
-        "By the way, a viewer called Keraun says that we'll have ten thousand subscribers in less than three months. We love the faith. That's more people than this city has seen in centuries, so if you want to help him win that bet, subscribe.",
+        "By the way, a viewer called Keraun The King says that we'll have ten thousand subscribers in less than three months. We love the faith. That's more people than this city has seen in centuries, so if you want to help him win that bet, subscribe.",
     ]},
     {"id": "otros", "pausas": {}, "frases": [
         "But the people who built the city weren't the last ones to walk through it.",

@@ -64,3 +64,7 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - [x] 31-dic 20:15 tomas T2, T12 y T15 vistas con mis letreros (5 de 14 montadas, 143 s). Fuera «contador 200» (repetía la toma) y el libro de The Rift (tapaba a los illagers hablando por señas) → «rotulo señas».
 
 - 31-dic 21:09: plan de clips escrito (_plan_clips.py: cBCG… + capturas de la wiki con _fotos.py + 6 s del warden de mc_mobs_secretos y 8 s de Herobrine); fotos reales de Dungeons II y el Sift sobre T13 (_WIKI en efectos.py). Falta: mirar previews/clips_*.jpg y `asignar_clips.py colocar`; mansión (ErfOdkeC--0) y warden real (Z07oNUv9-Bk) en la fila de descargas.
+
+- 31-dic 21:13: las 14 tomas 3D dibujadas y miradas con letreros; clips de los huecos mirados en previews/clips_01-03.jpg (colocándose). Mezcla y hoja de efectos formadas en la fila (_mezcla.log). Miniatura Atlas pedida al agente de Flow. Sigue: promesas, _youtube.py, chequeo, MASTER, mezcla ES, subir.
+
+- 31-dic 21:19: 74/74 beats con clip, promesas miradas ✔ (previews/prom_a.jpg, prom_b.jpg); youtube.json rehecho con 3 miniaturas A/B (atlas_a «LOOK BELOW»). Falta imagen de la mansión (413,6-419,4). En la fila: fx -> mezcla -> niveles -> hoja (_mezcla.log). Sigue: chequeo, MASTER, mezcla ES, subir.

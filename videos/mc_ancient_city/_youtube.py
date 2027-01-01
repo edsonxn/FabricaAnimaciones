@@ -43,7 +43,7 @@ No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsof
 json.dump({"titulo": "What Mojang HID Under Minecraft's Ancient City", "descripcion": EN,
            "etiquetas": ["minecraft ancient city", "ancient city secret room", "ancient city hidden door", "minecraft warden", "warden origin", "healthy warden", "the sift minecraft", "minecraft singer",
                          "reinforced deepslate portal", "minecraft secrets", "minecraft lore", "minecraft theory", "mapped in blocks"],
-           "categoria": 20, "idioma": "en", "idioma_audio": "en", "miniatura": "salida/miniatura.jpg", "miniaturas_ab": ["salida/miniatura.jpg", "miniatura_ing/ab_warden.jpg"],
+           "categoria": 20, "idioma": "en", "idioma_audio": "en", "miniatura": "salida/miniatura.jpg", "miniaturas_ab": ["salida/miniatura.jpg", "miniatura_ing/ab_warden.jpg", "miniatura_ing/atlas_a.jpg"],
            "subtitulos": "salida/mc_ancient_city.srt",
            "_nota": "31-dic: 5.º video. Tarjeta + pantalla final -> Herobrine 1QC6hfh2y0s.",
            "idiomas": {"es": {"titulo": "Lo que Mojang ESCONDIÓ bajo la Ciudad Antigua", "descripcion": ES, "miniatura": "salida/miniatura_es.jpg"}}},

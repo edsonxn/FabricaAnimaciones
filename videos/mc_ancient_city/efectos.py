@@ -243,7 +243,7 @@ FX = [
     mc(R("SIGN LANGUAGE", "so nobody makes a sound", "item/bell.png", y=.20), "invented a sign language", ("without making a sound|fin", .4), [], "rotulo señas"),   # 31-dic: el libro tapaba a los illagers hablando por señas (T12)
     # ---- portal
     mc(MC.linea_tiempo([(.17, "2022", "the frame", MC.BLANCO), (.83, "2026", "it opens", MC.AMARILLO)], x0=.14, x1=.86, y=.72, esc=7), "after four years of silence", ("It wasn't here|fin", .1), ["after four years", "finally turned it on"], "linea 2022-2026"),
-    mc(MC.captura(_WIKI("MCD2_Screenshot_5.png", 1.25), ojos=False, x=.77, y=.26, ancho=760), "It was in another game", ("Minecraft Dungeons Two|fin", .5), [], "foto dungeons ii"),   # 31-dic: el juego real, sobre T13
+    mc(MC.captura(_WIKI("MCD2_titulo_shirrako.png", 1.15), ojos=False, x=.77, y=.26, ancho=760), "It was in another game", ("Minecraft Dungeons Two|fin", .5), [], "foto dungeons ii"),   # 31-dic: el juego real, sobre T13
     mc(C.notas(y=.84, paso=.26), "a row of eight note blocks", ("the portal wakes up|fin", .3), ["from red to purple"], "ocho notas"),
     mc(T_("THE KEY WAS A SONG", None, y=.08, color=MC.AMARILLO, esc=11), "the key was a song", ("the key was a song|fin", .7), [], "titulo cancion"),
     mc(T_("SOUND KILLS YOU", "and it's the only way out", y=.33, esc=11), "And sound is also", ("the only way out|fin", -.6), [], "titulo sonido"),

@@ -5,6 +5,8 @@ en wow_oro_60 (no hubo `promesas.md` ni `previews/citas_audio.mp3` y el video se
   promesas(carpeta) -> lista de faltas de §R33 / §R04-2: `promesas.md` (frase, segundo, cómo se ve) + `previews/promesas_NN.jpg`
   citas(carpeta)    -> lista de faltas de §R04-10: si la voz manda escuchar algo, `previews/citas_audio.mp3` sacado de la mezcla FINAL
 
+  atlas(carpeta)    -> los ERROR de la cuota del Kit Atlas (§R64: piso y techo por canal; 13-dic-2026)
+
 Los usan: `fab.py <v> chequeo` (antes del render), `fab.py <v> verificar` (tras `final`) y `fab.py yt subir` (no sube sin
 `--forzar`). Uso suelto: python nucleo/candados_entrega.py <video>
 """
@@ -36,6 +38,31 @@ def promesas(carpeta):
                       "Lo arma `videos/wow_bandas_9dic/_promesas.py` (cópialo al video; ~4 min de CPU, corre en paralelo)")
     elif not glob.glob(os.path.join(carpeta, "previews", "promesas_*.jpg")):
         faltas.append("promesas.md sin hoja: falta previews/promesas_NN.jpg con el cuadro real de cada promesa (§R33)")
+    return faltas
+
+
+_PATROCINIO = re.compile(r"overgear|cronicas10", re.I)
+_ENLACE_SGY = re.compile(r"https?://\S*\.s\.gy/\S+/\d+", re.I)
+
+
+def patrocinio(carpeta):
+    """REGLA DE ORO (el usuario, 16-dic-2026): todo video con promo de Overgear lleva en la DESCRIPCIÓN su enlace s.gy
+    (overgear.s.gy/CRONICAS/N), no solo el código: sin enlace sus vistas no cuentan para la campaña. Lo pide el guion (la voz
+    nombra Overgear o el código) → youtube.json "descripcion" (y la de cada idioma) debe traer el enlace."""
+    if not any(_PATROCINIO.search(f) for f in _frases_guion(carpeta)):
+        return []
+    yj = os.path.join(carpeta, "youtube.json")
+    if not os.path.exists(yj):
+        return ["la voz nombra Overgear y falta youtube.json: la descripción debe llevar su enlace s.gy (overgear.s.gy/CRONICAS/N)"]
+    import json
+    d = json.load(open(yj, encoding="utf-8-sig"))
+    faltas = []
+    if not _ENLACE_SGY.search(d.get("descripcion", "")):
+        faltas.append("PROMO OVERGEAR SIN ENLACE: la voz nombra Overgear y la descripción de youtube.json no trae "
+                      "http://overgear.s.gy/CRONICAS/N (regla de oro 16-dic: sin enlace sus vistas no cuentan); pide/usa el de la campaña")
+    for lang, m in (d.get("idiomas") or {}).items():
+        if isinstance(m, dict) and m.get("descripcion") and not _ENLACE_SGY.search(m["descripcion"]):
+            faltas.append(f"PROMO OVERGEAR SIN ENLACE en la descripción de «{lang}» (youtube.json → idiomas)")
     return faltas
 
 
@@ -73,6 +100,10 @@ def idiomas(carpeta, requeridos=None):
                           f'{", ".join(req)}; §R70 11-dic)')
         elif r not in idi:
             print(f'  ⚠ idiomas: usa el código exacto "{r}" (el del doblaje de YouTube) para no duplicar la fila en Studio')
+    otro = "es" if orig == "en" else "en"                    # §R90 (31-dic-2026): segunda voz hecha por nosotros; avisa, no frena
+    sal = os.path.join(carpeta, "salida")
+    if not any(re.search(rf"audio_{otro}\b.*\.m4a$", f) for f in (os.listdir(sal) if os.path.isdir(sal) else [])):
+        print(f"  ⚠ §R90: falta la pista de voz en «{otro}» (python nucleo/doblaje.py {os.path.basename(os.path.abspath(carpeta))} {otro} preparar)")
     for k, v in idi.items():
         if not v.get("titulo") or not v.get("descripcion"):
             faltas.append(f"idiomas[{k}] sin título o descripción traducidos")
@@ -83,13 +114,117 @@ def idiomas(carpeta, requeridos=None):
     return faltas
 
 
-def informe(carpeta, que=("promesas", "citas"), requeridos=None):
+def atlas(carpeta):
+    """13-dic-2026 (RGC §R64): los ERROR de la cuota del Kit Atlas (piso/techo por canal, nada en el último 30 %).
+    wow_16dic salió con 4 %, wow_raros_20_50 con 1 % y wow_oro_60 con 9 % y nadie lo frenó: el informe solo imprimía."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from atlas3d import cuota
+        return [f"Atlas: {t}" for n, t in cuota.revisar(carpeta) if n == "ERROR"]
+    except Exception as e:
+        return [f"no pude medir la cuota del Atlas ({e})"]
+
+
+_RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_NO_NOMBRE = set("""nos les le me te se y a al el la los las de del en con por para que quien aqui entra entro dice dijo
+contesta conto cuenta escribio escribe pregunto pregunta aviso avisa reclamo reclama recuerda firma asi tambien otro otra
+comento comenta corrigio corrige enojo critico critica pidio pide manda mando dejo deja tiene tenia gracias ahora luego
+despues pero sigue sigues dato datos cree creia penso piensa jura juro gente seguidor amigo amiga""".split())
+
+
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9 ]", "", s)
+
+
+def _autores():
+    """id de comentario -> autor, de todos los canales/comentarios/*.json (lo que guarda `yt comentarios`)."""
+    import json
+    idx = {}
+
+    def rec(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("id"), str) and o["id"].startswith("Ug"):
+                idx[o["id"]] = o.get("autor") or o.get("author") or ""
+            for v in o.values():
+                rec(v)
+        elif isinstance(o, list):
+            for v in o:
+                rec(v)
+    for f in glob.glob(os.path.join(_RAIZ, "canales", "comentarios", "*.json")):
+        try:
+            rec(json.load(open(f, encoding="utf-8")))
+        except (OSError, ValueError):
+            pass
+    return idx
+
+
+def comentarios(carpeta):
+    """14-dic-2026 (RGC §R74; cocina_oculta de Kuriox): la voz nombraba y leía a Mario y en pantalla salía la tarjeta de
+    Fernando (5 de 8 cruzadas). Cada tarjeta `com_<id>` de efectos.py tiene en su línea el ancla = lo que dice la voz en
+    ese momento («Mario nos preguntó»): el nombre del ancla tiene que ser el AUTOR de ese id. ERROR si el nombre dicho es
+    de OTRO autor del mismo video (tarjetas cruzadas); aviso si el ancla no trae un nombre que se pueda comprobar."""
+    ef = os.path.join(carpeta, "efectos.py")
+    if not os.path.exists(ef):
+        return []
+    texto = [l for l in open(ef, encoding="utf-8") if not l.lstrip().startswith("#")]
+    # 16-dic-2026 (er_bayle): los ids pueden ir en constantes (`C_CARLOS, C_KIKERT = "Ugz…", "Ugy…"`) y la llamada usa la
+    # variable: antes la línea de la asignación se leía como «ancla» (falsa alarma) y las tarjetas reales no se revisaban.
+    _ID = r"Ug[w-z][A-Za-z0-9_-]{18,}"
+    var_id = {}
+    for l in texto:
+        m = re.match(r"\s*([A-Za-z_][\w ,]*?)\s*=\s*(\"%s\"(?:\s*,\s*\"%s\")*)\s*$" % (_ID, _ID), l)
+        if m:
+            nombres_v = [n.strip() for n in m.group(1).split(",")]
+            ids_v = re.findall(_ID, m.group(2))
+            if len(nombres_v) == len(ids_v):
+                var_id.update(zip(nombres_v, ids_v))
+    lineas = []
+    for l in texto:
+        if re.match(r"\s*[A-Za-z_][\w ,]*=\s*\"%s\"" % _ID, l):
+            continue                                          # asignación de constantes, no un uso
+        idc = re.search("(%s)" % _ID, l)
+        idc = idc.group(1) if idc else next((var_id[v] for v in re.findall(r"\b[A-Za-z_]\w*\b", l) if v in var_id), None)
+        if idc:
+            lineas.append((l, idc))
+    if not lineas:
+        return []
+    autores = _autores()
+    usos = []
+    for l, idc in lineas:
+        ancla = next((s for s in re.findall(r'"([^"\n]*)"', l) if s and idc not in s), "")
+        usos.append((idc, ancla, _norm(autores.get(idc, "")).replace(" ", "")))
+    del_video = {a for _, _, a in usos if a}
+    faltas = []
+    for idc, ancla, autor in usos:
+        if not autor:
+            faltas.append(f"comentario {idc}: no está en canales/comentarios/*.json (bájalo con `yt comentarios`); "
+                          f"no se puede comprobar que la tarjeta sea la que lee la voz (§R74)")
+            continue
+        nombres = [t for t in _norm(ancla).split() if len(t) >= 3 and t not in _NO_NOMBRE]
+        if any(t in autor for t in nombres):
+            continue
+        ajeno = [a for a in del_video if a != autor and any(t in a for t in nombres)]
+        if ajeno:
+            faltas.append(f"TARJETA CRUZADA: la voz dice «{ancla}» y en pantalla sale el comentario de @{autor} ({idc}); "
+                          f"ese nombre es de @{ajeno[0]} (§R74)")
+        else:
+            print(f"  ⚠ comentarios: «{ancla}» → @{autor}: el ancla no trae su nombre; compruébalo a mano en fx hoja (§R74)")
+    return faltas
+
+
+def informe(carpeta, que=("promesas", "citas", "atlas", "comentarios"), requeridos=None):
     """Imprime las faltas; devuelve cuántas hay."""
-    faltas = ((promesas(carpeta) if "promesas" in que else []) + (citas(carpeta) if "citas" in que else [])
-              + (idiomas(carpeta, requeridos) if "idiomas" in que else []))
-    print("\n== Candados de entrega (§R33 · §R04-10" + (" · §R70" if "idiomas" in que else "") + ") ==")
+    faltas = (patrocinio(carpeta)                                   # siempre (regla de oro 16-dic): promo sin enlace = no sube
+              + (comentarios(carpeta) if "comentarios" in que else [])
+              + (promesas(carpeta) if "promesas" in que else []) + (citas(carpeta) if "citas" in que else [])
+              + (idiomas(carpeta, requeridos) if "idiomas" in que else []) + (atlas(carpeta) if "atlas" in que else []))
+    print("\n== Candados de entrega (§R33 · §R04-10" + (" · §R70" if "idiomas" in que else "")
+          + (" · §R64" if "atlas" in que else "") + ") ==")
     if not faltas:
-        print("  OK promesas y citas comprobadas" + (" + idiomas con miniatura" if "idiomas" in que else ""))
+        print("  OK promesas y citas comprobadas" + (" + idiomas con miniatura" if "idiomas" in que else "")
+              + (" + cuota del Atlas" if "atlas" in que else ""))
     for f in faltas:
         print(f"  ⛔ {f}")
     return len(faltas)
@@ -110,4 +245,4 @@ if __name__ == "__main__":
         req = youtube.idiomas_canal(al.split()[0] if al else "")
     except Exception:
         pass
-    sys.exit(1 if informe(c, ("promesas", "citas", "idiomas"), req) else 0)
+    sys.exit(1 if informe(c, ("promesas", "citas", "idiomas", "atlas", "comentarios"), req) else 0)

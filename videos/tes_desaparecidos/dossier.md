@@ -195,3 +195,5 @@ Volver a pasar `fab.py yt repetidos tes_desaparecidos` con el guion escrito.
 - Ningún video se vio entero. Hay segundos aproximados en 10 de los 15 puestos; faltan 15, 14, 7, 6 y 4.
 - Nombre español de Darkwater Pass, y las citas en español: varias son traducción nuestra del inglés. Cotejar con el juego en español antes de ponerlas entre comillas en pantalla.
 - Vistas de `tes_enemigos_mal`: sale hoy, no entran en el cruce.
+
+**Fjola (p6), comprobado en los diálogos del juego (misión dunMistwatchQST, 31-dic):** ella: «Ese idiota es mi marido. Soy Fjola... o solía serlo», «Abandoné a esa costra vieja. Volví a casa, a Skyrim, y me encontré con esta turba de bandidos», «Moriría antes que regresar», «los últimos lazos con un pasado que detesto», «Llévale mi alianza… Dile lo que creas que va a convencerlo de que se vaya». Nadie la secuestró ✔; «se cansó» ✔. (La línea de la mujer tomada «como trofeo» es de Zafiro, del Gremio de Ladrones.)

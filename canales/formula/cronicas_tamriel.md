@@ -358,3 +358,4 @@ advertencia es el motor del canal y no el tema; si cae, el NUNCA estaba agotando
   el cierre (`canales/formula/radio_yermo.md`).
 
 - **Nombres oficiales de Skyrim en español (31-dic-2026):** no adivinarlos ni traducirlos: `python nucleo/atlas3d/bethesda/nombres_es.py "Bandit Leader"` (o `--parte "texto"`) los lee del juego instalado, inglés ⇄ español (juego base; los de Solstheim no vienen). Pasar por ahí lugares, personajes, objetos y misiones ANTES de grabar la voz: `tes_desaparecidos` decía «líder de los bandidos» y en pantalla es «Líder bandido».
+- **Historia de una misión = sus diálogos reales (31-dic):** `python nucleo/atlas3d/bethesda/dialogos_mision.py "<frase o nombre>"` da la misión completa en español, leída del juego instalado. Usarlo antes de afirmar por qué alguien hizo algo.

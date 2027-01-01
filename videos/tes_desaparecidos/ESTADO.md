@@ -5,24 +5,25 @@
 - siguiente: clips → tomas Atlas (gancho + 15, 14, 13, 11/10, 8) → `_QUITA` de efectos.py → miniaturas → MASTER
 
 ## En curso
-**CLIPS Y PEGATINAS (subagente, 31-dic 15:20) — ◐ parcial: 52 de 99 frases con clip visto (4 son solo fondo bajo la tarjeta: p11_4, p7_4, p6_4, p5_4).**
-- YouTube: 5 videos bajados (Haming/Froki, Torkild, Glover/Zafiro, Valdr, Firir). La bajada `_bodega.py` la lleva el hilo director: no lanzar otra. Se para sola a los 3 rechazos; sin cookies ni rodeos.
+**CLIPS Y PEGATINAS (subagente, 31-dic 18:05) — ◐ parcial: 72 de 99 frases con clip visto (4 son solo fondo bajo la tarjeta: p11_4, p7_4, p6_4, p5_4).** `colocar` deja ahora como hueco la frase que repetiría > 2 s de clip (4 s si es fondo); `colocar todo` la acepta.
+- YouTube: bajados y cortados Haming/Froki, Torkild, Glover/Zafiro, Valdr, Firir, Isabelle (Fo9C), Wyndelio (FlrD), Leifnarr (zn4r), Selveni (SdwL) y Derkeeto (zJhc). La bajada `_bodega.py` la lleva el hilo director: no lanzar otra. Sin cookies ni rodeos. 17:57: rechazo 1 en PBqEp0CVdZ0.
 - Orden que más destraba: qJo9TbU63sY · bdmUKclM9TE · Fo9C9xiZghI · V3eTrg0fU8k · 00bGHac-Ndg · BMeWP1AqLCE · SdwLN33OWvE · zJhcHybyGeg · yD9NAzKU2Lc · urzFU81__OE · YiYf9Obxj1A · PBqEp0CVdZ0 · ye94uvQWfOg · 4BxR8hJ6w6I · NQ4eI9ra1do · M-WQSqRlLJA · FlrDYxSkZwU · zn4r_lUYxpE · dsX0lN0yPZM · H9eBD3yOCW8 · cfvaKiAXQyk · ccBQZVpVvAE · LyOt979dv7g · AEgCPjeN77A · 4uplWn0fBBM · ZRfTLoAAiNc. Ya no hacen falta: gXSS0FJz1cU, PRXYAdBaXas, liPz00mF2sk.
-- Al bajar cada uno: `_hoja.py <id>` → cambiar en `_plan_clips.py` el «POR MIRAR» por cortes ≤ 4 s → `carril_cpu` con `asignar_clips.py cortar` → `asignar_clips.py hoja` → `seco` → `colocar` (probado con los 111 beats: 53 colocados, 16 a medias, 42 sin nada; se repite tras cada tanda y no coloca un beat con alguna frase sin clip).
+- Al bajar cada uno: `_hoja.py <id>` → cambiar en `_plan_clips.py` el «POR MIRAR» por cortes ≤ 4 s → `carril_cpu` con `asignar_clips.py cortar` → `asignar_clips.py hoja` → `seco` → `colocar` (probado con los 111 beats; 31-dic 18:05: 67 colocados, 8 a medias, 36 sin nada; se repite tras cada tanda y no coloca un beat con alguna frase sin clip).
 - Hechos: `plan_frases.json`, 127 cortes en `bodega/` mirados en `previews/clips_01-04.jpg`, `clips_p13-p12-p3_*` y `clips_disco_01-04.jpg` (las `clips_01-04` traen cortes viejos ya quitados); lo colocado, en `medios_colocados.jpg`; imágenes de respaldo por puesto en `_plan_clips.RESPALDO`.
 - Del disco: `medios/_respaldo` de tes_nivel_mal, tes_seguidores_nunca y tes_enemigos_mal = clips DESCARTADOS, cotejados con los medios de esos tres videos (ninguno coincide). Los `medios/scene-NNN` de esos videos NO se usan: ya se publicaron; se quitaron los que había.
 
 | Puesto | Clip visto | Falta (video apuntado, por mirar) |
 |---|---|---|
-| intro | Helgen con el niño, Haming, a caballo hacia Carrera Blanca, saqueando un cofre | carreta y Alduin (qJo9TbU63sY), Wyndelio, Fjola, Varona |
-| 15, 14 | nada | todo: zn4r/H9eB/dsX0 · FlrDYx (Gavilán los cubre de preferencia) |
+| intro | Helgen con el niño, Haming, a caballo hacia Carrera Blanca, saqueando un cofre, Wyndelio (1,6 s) | carreta y Alduin (qJo9TbU63sY), Fjola (bdmU), Varona (V3eT) |
+| 15 Leifnarr | p15_0, 2 y 4 (cuerpo sin cabeza: siempre recortado; bandidos, entrada, cadena, pared) | Grosta p15_1 y p15_3 (dsX0) |
+| 14 Wyndelio | COMPLETO (fantasma, túmulo, Wilhelm, poción, garra, puerta, diario, cadáver) | — |
 | 13 Valdr | las 6 frases (Valdr, entrada, un cazador muerto, osa, spriggan, daga) | taberna de Falkreath sin fuente (p13_4 lleva a Valdr de pie); segundo cadáver casi no se distingue |
 | 12 Firir | p12_0, 1, 2 y 4 (cadáver, falmer, nota rota) | p12_3 Viejo Hroldan (cfva); p12_5 sin plan |
 | 11 Fura | Soledad, Carrera Blanca | Angeline (YiYf), Aldis (ye94) |
-| 10 Derkeeto | Cruce de Agua Oscura (Annekke: mismo plano fijo que el video del 28-dic, otros segundos), ganzúas, perro Vigilancia | Derkeeto, foso, cueva por fuera p10_5 (zJhc), Meeko (ZRfT) |
-| 9 Isabelle | mapa de Hibernalia, espada vinculada (3,6 s de 12: el resto se repite) | Fo9C |
+| 10 Derkeeto | COMPLETO (Derkeeto, reja, urna, llave, puerta de la cueva, perro Vigilancia). El caballero azul es un mod del jugador: sale 1 s en p10_5_1 | Meeko (ZRfT) |
+| 9 Isabelle | COMPLETO (Hibernalia, Ranmir, Vex, Cueva de Hob, cadáver, carta, espada vinculada) | — |
 | 8 Torkild | COMPLETO (mapa, aldea, Wulf, transformación, carta) | — |
-| 7 Savela | mapa de Riften | Selveni (SdwL), orfanato (LyOt) |
+| 7 Savela | Selveni (telaraña, arañas, suelta, salida, desaparece), mapa de Riften y mapa entero; muy oscuro, ya aclarado | orfanato por dentro (LyOt), para p7_2 y p7_3 |
 | 6, 5, 4 | nada (6 y 5: solo fondo de la tarjeta) | bdmU · yD9N/urzF/AEgC (a ciegas) · PBqE/NQ4e/M-WQ/4BxR |
 | 2 Varona | Neloth, camino de ceniza a Tel Mithryn | Varona y los tres engendros: V3eT/BMeW/00bG |
 | 3 Zafiro | COMPLETO (Zafiro, Glover, sótano, carta, zafiro) | — (de VPfz sigue PROHIBIDO 2:49-3:54) |
@@ -51,3 +52,4 @@
 ## Falta
 - [ ] clips · [ ] tomas Atlas + `_QUITA` · [ ] promesas (lista ✔ `_promesas.py`, 60; correrlo con los clips puestos) · [ ] mezcla · [x] miniaturas · [ ] MASTER (✔ `_youtube.py` → `youtube.json` en 5 idiomas: repetirlo tras los clips y tras el render)
 - MINIATURAS ✔ (31-dic, Flow Nano Banana 3, 0 puntos; nada subido a YouTube): principal `salida/miniatura.jpg` + `_en` `_pt` `_ar` `_id` · A/B `miniatura_ing/atlas_a.jpg` («15 DESAPARECIDOS») y `atlas_b.jpg` («NO ES UN OSO», Torkild) · ingredientes `miniatura_ing/subir/` · hoja `previews/miniaturas.jpg` · proyecto https://flow.google.com/project/d6fc6570-d9bd-4566-ad7d-282716e11b37
+- Pista en inglés (§R90): textos y voz ✔ (31-dic; `doblaje_en/`, 99 frases, 4 aceleradas, máx. ×1.05, 0 «NO CABE», ~2 200 créditos); falta mezclar tras la mezcla original y subirla en Studio. Si cambian los tiempos: repetir `ajustar`. La descripción en-US aún dice «Narrated in Spanish».

@@ -67,7 +67,7 @@ EN = dict(
           "alive, and in all these years you never went looking for him. These are 15 missing people in Skyrim: names, families, and someone "
           "who still asks about them. Where each one is, what happened, and what changes if you find them. One of them was the ghost, another "
           "was the boss of her own kidnappers, and one woman dies because you said hello.",
-    cierre="Which of the fifteen are you going to look for today? Narrated in Spanish; every comment gets read.",
+    cierre="Which of the fifteen are you going to look for today? Narrated in Spanish and English (pick your audio track); every comment gets read.",
     promo=f"Thought only Fallout did this? Our sister channel RADIO YERMO is all Fallout (in Spanish) → {YERMO}",
     cap="CHAPTERS", fue="SOURCES:", mus="MUSIC: official soundtrack of The Elder Scrolls V: Skyrim (Jeremy Soule).",
     gp="GAMEPLAY BY: ", gp2=". Thanks to every creator.")

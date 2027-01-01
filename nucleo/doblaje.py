@@ -74,7 +74,7 @@ def gen(d, o):
         au, c = E.tts(E.sin_etiquetas(T[k]), seed=1000 + i, voice_id=E.voz_de(k)); open(p, "wb").write(au); return c
     L = [(i, x["clave"]) for i, x in enumerate(o)]
     c = una(next((a for a in L if not os.path.exists(f"voz/crudo/{a[1]}.mp3")), L[0]))   # la 1.ª sola: agrega la voz y fija la cuenta
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(2) as ex:
         c += sum(ex.map(una, L))
     print(f"{len(L)} frases · créditos usados: {c}")
 

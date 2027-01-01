@@ -305,8 +305,10 @@ _QUITA = {
     "at_p12": ["Los falmer asaltaron", "Se despide de su amor", "hay una Eydis"],
     "at_p11": ["Nadie le dice nada"],
     "at_p10": ["La llave está al lado", "Hasta te puedes casar", "Si consigue ganzúas"],
+    "at_p6": ["Christer está desesperado", "líder de los bandidos", "Era ella. Nadie", "Te da su anillo de bodas"],
+    "at_intro": ["un niño ve pasar"],
 }
-_FUERA = {a for t in APROBADAS for a in _QUITA.get(t, [])}
+_FUERA = {a for x in _TL if os.path.exists(os.path.join(_RAIZ, x["mp4"])) for a in _QUITA.get(x["id"], [])}   # solo si la toma ya está dibujada
 _an = lambda f: (lambda e: e[0] if isinstance(e, tuple) else e)(f.get("en", f.get("de")))  # noqa: E731
 FX = [f for f in FX if _an(f) not in _FUERA]
 TOMAS = []

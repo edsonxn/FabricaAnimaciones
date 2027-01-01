@@ -70,3 +70,5 @@
 - ◐ 31-dic 20:04 p11, p12, p13 y p14 se REDIBUJAN (el mapa pelado asomaba al cambiar de sala). Salen en `atlas/salida/v2/` con la misma duración: al avisar Gavilán que están comprobadas, cambiar cada mp4 JUNTO con su `_sfx.json`, correr `_sonidos.py` y `_hoja_tomas.py`. No armar el MASTER con las viejas.
 
 - [x] 31-dic 20:20 clips: 110 de 111 beats colocados (`medios/`). Frases sin video → fotos del juego en movimiento (`_fotos.py`, plan en `_plan_clips.py`, respaldo `_plan_clips.bak31.py`); son el RESPALDO: p6_0-3 las tapa `at_p6` (toma 3D pedida a Gavilán, 478,1-515,3 s). **Falta scene-001 (intro_0, 0-7,6 s):** mañana temprano reintentar qJo9TbU63sY y bdmUKclM9TE con `_bodega.py` ANTES que los de Minecraft; si YouTube sigue rechazando, toma 3D `at_intro` (diseñada, sin dibujar). Ver cuadros con efectos: `python _mira_t.py <seg…>`.
+
+- 31-dic 20:27 `at_p6` (478,0-515,4 s) escrita, en la fila para cuadros; `at_intro` diseñada en reserva. `_QUITA` ya trae las dos (mis efectos se van solos al existir el mp4). Cartel 6 «Falta en: su granja» es CORRECTO (UESP, diálogo de Christer: «left the farm on errands and never came back»); él está dentro de Guardia Brumosa.

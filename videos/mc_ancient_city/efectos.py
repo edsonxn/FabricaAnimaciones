@@ -187,7 +187,7 @@ FX = [
                 "item/echo_shard.png", "ANCIENT CITY", x=.5, y=.44), "We found a door", ("and a name|fin", .5), ["a door, a key", "a key, a machine", "a machine, and a name", "a name. The name"], "receta gancho"),
     # ---- ciudad
     mc(R("Y = -51", "the floor, in every city", "item/compass_00.png", y=.86), "at the same depth", ("nothing else is born|fin", 0), [], "rotulo -51"),
-    mc(MC.contador(0, 200, "BLOCKS ACROSS, AND MORE", x=.5, y=.24, esc=18, dur_cuenta=1.1), "more than two hundred blocks", ("two hundred blocks|fin", .9), [], "contador 200"),
+    # 31-dic: fuera «contador 200»: la toma T2 ya trae «200+ BLOCKS» con su regla
     mc(R("STREETS OF WOOL", "wool swallows footsteps", "block/gray_wool.png", y=.86), "Wool swallows footsteps", ("hear them walk|fin", .1), [], "rotulo lana"),
     mc(B.onda([("block/sculk_shrieker/shriek2.ogg", 1, "SCULK SHRIEKER", "diamond_block")], y=.78, lado=18, alto_b=4), ("Because of this|fin", .05), ("Because of this|fin", 2.3), [("Because of this|fin", .25)], "onda grito"),
     mc(TOAST("Sculk shrieker", "set off: 1 of 4", icono="block/sculk_shrieker_top.png"), "Set it off once", ("takes notice|fin", .4), [], "toast 1 de 4"),
@@ -233,7 +233,7 @@ FX = [
     mc(R("SOUL FIRE", "every light in the city burns blue", "item/soul_lantern.png", y=.86), "Soul fire", ("and soul lanterns|fin", .4), [], "rotulo azul"),
     mc(R("NORMAL TORCHES", "only in some ruined halls", "block/torch.png", y=.86), "wooden beams, and normal torches", ("hold this place up|fin", 0), [], "rotulo antorcha"),
     mc(R("DARK OAK", "the wood of woodland mansions", "block/dark_oak_planks.png", y=.86), "The wood is dark oak", ("who lives in those|fin", .3), [], "rotulo roble"),
-    mc(MC.libro("A group of illagers moved in, and invented a sign language, so they could talk without making a sound.", "The Rift", esc=5, x=.72), "A group of illagers", ("without making a sound|fin", .4), [], "libro rift"),
+    mc(R("SIGN LANGUAGE", "so nobody makes a sound", "item/bell.png", y=.20), "invented a sign language", ("without making a sound|fin", .4), [], "rotulo señas"),   # 31-dic: el libro tapaba a los illagers hablando por señas (T12)
     # ---- portal
     mc(MC.linea_tiempo([(.17, "2022", "the frame", MC.BLANCO), (.83, "2026", "it opens", MC.AMARILLO)], x0=.14, x1=.86, y=.72, esc=7), "after four years of silence", ("Minecraft Dungeons Two|fin", .3), ["after four years", "finally turned it on"], "linea 2022-2026"),
     mc(C.notas(y=.84, paso=.26), "a row of eight note blocks", ("the portal wakes up|fin", .3), ["from red to purple"], "ocho notas"),

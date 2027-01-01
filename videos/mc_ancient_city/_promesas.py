@@ -76,7 +76,7 @@ EXPL = [   # mc_ancient_city (31-dic-2026): texto de la voz -> qué debe enseña
     ('called Keraun', 'tarjeta del comentario', 'com_'),
     ('Soul fire', 'luz azul', 'azul'),
     ('wooden beams', 'antorchas', 'antorcha'),
-    ('sign language', 'libro', 'libro rift'),
+    ('sign language', 'libro', 'rotulo señas'),
     ('row of eight note blocks', 'ocho notas', 'ocho notas'),
     ("It's called the Sift", 'título', 'sift'),
     ('These are the singers', 'singer', 'toma 3d t14'),

@@ -6,10 +6,12 @@ Hoja de muestra (grande y a 320x180): `previews/miniaturas.jpg`. Nada subido a Y
 | Archivo | Texto | Uso |
 |---|---|---|
 | `salida/miniatura.jpg` | EAT / TO OPEN | principal, inglés |
+| `salida/miniatura_sintexto.jpg` | (sin texto) | la principal sin letras, para 20 idiomas |
 | `salida/miniatura_es.jpg` | COME / PARA ABRIR | español; misma imagen, solo cambia el texto |
 | `miniatura_ing/ab_warden.jpg` | IT WAS SICK? | alternativa para la prueba A/B |
+| `miniatura_ing/atlas_a.jpg` | LOOK BELOW | alternativa «Atlas a la vista» para la prueba A/B |
 
-**PENDIENTE:** la otra alternativa «Atlas a la vista» (la ciudad en losa con el marco gigante), cuando haya cuadros 3D.
+
 
 ## Ingredientes (sueltos, en `miniatura_ing/`)
 - `mc_steve.png`: piel real de Steve, de espaldas y de frente (de `modelos_mc/textures/entity/player/wide/steve.png`).
@@ -27,3 +29,7 @@ Hoja de muestra (grande y a 320x180): `previews/miniaturas.jpg`. Nada subido a Y
 **3. Español** (sobre la 2): «Change ONLY the text and keep absolutely everything else in this image identical… Replace "EAT" with "COME" and "TO OPEN" with "PARA ABRIR"… The second line must not touch the golden apple… No other text.»
 
 **4. A/B warden** (mc_warden + mc_singer + mc_marco + mc_centro): «Image 1 = the Warden: keep his EXACT blocky model and pixel textures. Image 2 = the Singer: keep its EXACT blocky model… do not mix their features. Image 3 = the giant portal frame: a WIDE LOW rectangle… keep its proportions and texture. SCENE: the frame stands in the background spanning almost the whole width, filled with glowing turquoise mist; the Singer on the LEFT rotated towards the right, the Warden on the RIGHT rotated towards the left, full body, both faces visible… TEXT: "IT WAS" in white and "SICK?" in bright cyan…»
+
+**5. Atlas a la vista** (mca_maqueta = T2 a los 8 s + mca_cuarto = T9 a los 12 s + mca_marco3d = T13 a los 5 s, sin letrero + mc_marco + mc_warden): «…a real in-game Minecraft voxel diorama, built ONLY with the real assets I attached… camera high, looking down about 35 degrees at the city slab, which floats in a dark teal void… The FRONT of the slab is cut with a clean vertical cut, like a slice of cake, showing… the redstone laboratory of image 2… On top, directly above the room, the ruined wall with the wide portal frame, its inside glowing bright turquoise. On the RIGHT, the Warden stands ENORMOUS on top of the city… TEXT: "LOOK" in white, "BELOW" in bright redstone red…» Retoque final (la anterior + mca_cuarto + mc_warden): «the cutaway room must be MUCH BIGGER… few and LARGE pieces… brightly lit with warm red-orange light that spills out of the cut…»
+
+**6. Sin texto** (`salida/miniatura.jpg` como único ingrediente): «Remove ALL the text from this image and keep absolutely everything else identical… Where the letters "EAT" and "TO OPEN" and their black outline were, continue the scene that is behind them: the deepslate brick wall with the same brick size, the same perspective lines and the same dark lighting… No letters, no outlines, no ghost marks, no new objects.»

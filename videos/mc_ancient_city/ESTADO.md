@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: mapped_in_blocks · sáb 2-ene-2027 8:00 CDMX (14:00Z)
 - estilo: secuencia_yt (gameplay de YouTube por beat + apoyos + 3 MG + Overgear) → doc: docs/estilo_secuencia_yt.md
-- etapa: voz EN ✔ · tiempos ✔ (636,4 s, 74 beats: NO repetir `beats`) · voz ES ✔ ajustada (95/95 caben) · música ✔ `audio/musica.wav` · 69 efectos mirados ✔ · miniaturas ✔ · tomas 3D y clips en curso
-- siguiente: clips de `bodega/_crudo` (Ancient City) a los beats → tomas en `atlas/final/_lista.json` → `_promesas.py` → `_youtube.py` otra vez → turno: `fab.py mc_ancient_city mezcla` → `chequeo` → `video` → `final` → `verificar` → `doblaje_es/mezclar.py` → subir (sáb 2-ene 14:00Z)
+- etapa: ✔ SUBIDO y PROGRAMADO https://youtu.be/Dcy4LaQz3fY · sáb 2-ene-2027 8:00 CDMX · pista propia en español ✔ · miniaturas es y es-US ✔ · prueba A/B de 3 ✔ · pantalla final (Herobrine + suscribirse desde 10:18) ✔ · tomas 3D y clips ✔
+- siguiente: miniatura `salida/miniatura_sintexto.jpg` en los otros 19 idiomas (baja prioridad) → `fab.py yt miniatura_idioma Dcy4LaQz3fY`; sáb 2-ene comprobar que salió público y que la A/B dice «En curso»; medir a 48 h
 
 
 ## Sesiones (plan de tramos · «continúa el video <alias>» retoma aquí · protocolo docs/sesiones.md)
@@ -76,3 +76,4 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - 31-dic 21:38: **MASTER EN LA FILA** (`_master.log`: fx → mezcla → video en paralelo n=4 → final → verificar → voz ES). Si se cortó por la suspensión, volver a formar lo que falte.
 - Cuota Atlas 74 % ✔ (faltaba copiar `atlas/final/_lista.json` a `atlas/tomas/`). Textos en 21 idiomas: `idiomas_extra.py` + `_youtube.py`; 19 usan `salida/miniatura_sintexto.jpg` (la hace el agente de miniaturas). Decisión: sin foto de la woodland mansion si no baja (el nombre ya sale en pantalla); `Z07oNUv9-Bk` descartado (casi negro, subtítulos).
 - [x] 31-dic 21:45 8 clips del cuarto secreto cambiados por jE67im87Xa0 (claros, mirados en previews/nuevos.jpg); 74/74. Falta previews/citas_audio.mp3, se saca del MASTER.
+- [x] 31-dic 22:07 MASTER ✔ 636,4 s revisado (hojas m_0..3, sin negros/congelados/franjas, «SOUND KILLS YOU» ya no se encima, sonido final tras «don't run» −9 a −17 dB, previews/citas_audio.mp3) y pista ES ✔ salida/mc_ancient_audio_es.m4a. Subiendo privado → 2027-01-02T14:00Z (_subir.log). Falta en Studio: pista ES, miniaturas de idiomas, A/B, pantalla final a Herobrine 1QC6hfh2y0s; registrar y commit.

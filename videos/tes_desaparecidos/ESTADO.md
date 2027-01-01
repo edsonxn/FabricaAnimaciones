@@ -82,3 +82,7 @@
 - [x] 31-dic 21:55 p6_2: «líder bandido» (nombre oficial del juego en español, no «líder de los bandidos»): voz parchada con _parche_lider.py sin mover tiempos, letreros y textos cambiados. Nombres: nucleo/atlas3d/bethesda/nombres_es.py. Falta oírla (_oye_lider.log).
 
 - 31-dic 22:5x: p11 (Fura) nueva puesta en `atlas/salida/` (la vieja en `v1/`), con sus 57 sonidos: `fx --seco` OK (92 efectos, 369 sonidos → medir con `_nivel_fx.py` antes de mezclar). Falta SOLO p6 (Fjola), dibujándose: al ponerla, quitar de ese tramo la misión «Líder de los bandidos» y las pegatinas christer, fjola y anillo_fjola (revisar `_QUITA`); el aviso «Fjola» se queda. Guion de p6 cotejado con los diálogos del juego ✔ (dossier).
+
+- ◐ 31-dic 22:40: las 8 tomas Atlas PUESTAS (p6 incluida; 26,6 %). Promesas vistas ✔ (previews/promesas_01-05.jpg, arreglos.jpg): cuchara y carta movidas, Wulf sin lupa, Varona y Torolf añadidos. En la fila: fx --sin-montaje → mezcla → _nivel_fx (_nivel.log). Sigue: bajas → fx hoja → chequeo → MASTER → pista EN → subir (dom 3 12:07).
+
+- 31-dic 22:55: nueve sonidos bajados a ≥ 7 dB de la voz; en la fila: fx → mezcla → `_nivel_fx` → fx hoja → chequeo (logs `_mezcla.log`, `_nivel.log`, `_hoja.log`, `_chequeo.log`). Si la PC se suspendió y falta alguno, repetir desde ahí. Sigue: MASTER → pista EN → subir (dom 3 12:07).

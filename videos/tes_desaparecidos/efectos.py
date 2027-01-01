@@ -103,7 +103,7 @@ FX = [
     pv(("Uno era el fantasma", .0), "wyndelius", "El fantasma", dur=2.3, x=.19, y=.54, tam=450, marco="aura", entrada="cae"),
     pv(("Otra era la jefa", .1), "fjola", "La jefa", dur=2.6, x=.80, y=.54, tam=450, marco="aura", entrada="deslizar"),
     pv(("Y hay una mujer que se muere", .1), "varona", "Porque la saludaste", dur=3.4, x=.19, y=.54, tam=470, marco="aura", entrada="volteo"),
-    rel(("robando cucharas", -.5), "cuchara", "Cuchara", "Valor: 1 · tu prioridad", dur=2.4, x=.78, y=.52, tam=420),
+    rel(("robando cucharas", -.5), "cuchara", "Cuchara", "Valor: 1 · tu prioridad", dur=2.4, x=.84, y=.30, tam=420),
 
     # ================= 15 · LEIFNARR
     aviso("Número quince. Leifnarr", 15, "Leifnarr"),
@@ -172,7 +172,7 @@ FX = [
 
     # ================= 8 · TORKILD
     aviso("Número ocho. Torkild", 8, "Torkild"),
-    pv(("Wulf busca a su hermano", .0), "wulf", "Wulf", dur=4.4, x=.19, y=.54, tam=440),
+    pv(("Wulf busca a su hermano", .0), "wulf", "Wulf", dur=4.4, x=.19, y=.54, tam=440, marco="pergamino", estancia="flota"),
     pv(("y se convierte en hombre oso", -.1), "hombre_oso", "Hombre oso", dur=3.4, x=.80, y=.54, tam=500, marco="aura", entrada="pop"),
     ficha("No hay forma de curarlo", "Torkild", "Cura: *ninguna*", "Puedes encontrarlo ya muerto", dur=4.4, rojo=True),
     com("Gabriel cuenta que nunca", C_GABRIEL, dur=7.6, x=.30, y=.30),
@@ -224,12 +224,13 @@ FX = [
     mis("Número tres. El padre", "Desaparecido · número 3", "El padre de Zafiro", dur=2.6, y=.21),
     pv(("Zafiro es del Gremio", .1), "zafiro", "Zafiro", dur=4.4, x=.80, y=.54, tam=440),
     pv(("Su padre es Glover", .0), "glover", "Glover Mallory", dur=4.2, x=.19, y=.54, tam=440),
-    rel(("Lo confiesa en una carta", .0), "carta_glover", "La carta del sótano", "Nunca la mandó", dur=5.0, x=.80, y=.50, tam=540),
+    rel(("Lo confiesa en una carta", .0), "carta_glover", "La carta del sótano", "Nunca la mandó", dur=5.0, x=.87, y=.50, tam=430),
     rel(("Y te regala una piedra", .0), "gema_zafiro", "Un zafiro", "De parte de Zafiro", dur=4.6, x=.80, y=.50, tam=420),
     caso(3, "Glover arma guerreros", ("Para decir hola", .3), dur=5.6),
 
     # ================= 2 · VARONA
     aviso("Número dos. Varona Nelas", 2, "Varona Nelas"),
+    pv(("Es la que cuida al mago", .2), "varona", "Varona Nelas", dur=3.6, x=.19, y=.54, tam=440, marco="pergamino", estancia="kenburns"),
     pv(("Le lleva el té", -.2), "neloth", "Neloth, su jefe", dur=4.6, x=.80, y=.54, tam=450),
     pv(("con tres monstruos encima", -.3), "engendro_ceniza", "Engendro de ceniza ×3", dur=3.6, x=.80, y=.54, tam=450),
     mg(K.gatillo("La señal eres tú", P("varona"), F0, ("PARTIDA 1 · NUNCA LE HABLAS", "SIGUE VIVA"), ("PARTIDA 2 · LA SALUDAS", "MUERTA")),
@@ -241,6 +242,7 @@ FX = [
     # ================= 1 · HAMING
     mis("Y el número uno. El niño", "Desaparecido · número 1", "El niño de Helgen", dur=2.8, y=.21),
     pv(("junto a su padre", -.2), "torolf", "Torolf, su padre", dur=3.4, x=.80, y=.54, tam=440),
+    pv(("Su padre, malherido", .1), "torolf", "Malherido", dur=3.2, x=.19, y=.54, tam=440, marco="aura", entrada="deslizar"),
     pv(("Luego cae Alduin", .0), "alduin", "Alduin", dur=3.0, x=.19, y=.54, tam=500, marco="aura", entrada="cae"),
     pv(("en la choza de su abuelo", .0), "froki", "Froki, su abuelo", dur=4.2, x=.80, y=.54, tam=440, marco="museo", estancia="flota"),
     ficha("Nadie te lo pide", "Buscar a Haming", "Misión: *ninguna*", "Tu diario no dice nada", dur=5.4, rojo=True),
@@ -332,7 +334,7 @@ for _i, _x in enumerate(_TL):
 FX = TOMAS + FX
 # Sonido de las tomas 3D: atlas/salida/<id>_sfx.json del Gavilán, solo de las aprobadas (volúmenes medidos con _nivel_fx.py)
 _VOL_BASE = .45   # medido con _nivel_fx.py (29-dic): los golpes llegaban al nivel de la voz; así quedan ≥ 7 dB debajo
-_VOL = {}
+_VOL = {"at_cadena": .28, "at_pared_baja": .27, "at_osa_ruge": .27, "at_osa_avisa": .33, "at_spriggan_cura": .35}   # 31-dic: _nivel_fx, a ≥ 7 dB de la voz
 # (los wav de atlas/sfx/listo se pasan a sfx/at_<nombre>.mp3 con _sonidos.py)
 for _x in _TL:
     _j = os.path.join(_RAIZ, os.path.splitext(_x["mp4"])[0] + "_sfx.json")

@@ -71,7 +71,7 @@ EXPL = [   # mc_ancient_city (31-dic-2026): texto de la voz -> qué debe enseña
     ('made of lamps', 'lámparas', 'lamparas'),
     ('Barracks. Camp', 'carpeta con planos', 'archivos'),
     ('They had a bath', 'sauna', 'toma 3d t11|sauna'),
-    ('stew, golden carrots', 'cofre de la nevera', 'receta nevera'),
+    ('stew, golden carrots', 'cofre de la nevera', 'rotulo nevera'),
     ('Two note blocks', 'timbre', 'timbre'),
     ('called Keraun', 'tarjeta del comentario', 'com_'),
     ('Soul fire', 'luz azul', 'azul'),

@@ -225,7 +225,7 @@ FX = [
     mc(C.archivos(["barracks", "camp_1", "chamber_1", "ice_box_1", "sauna_1"], _PLANOS), "in the files, every ruin", ("Ice box. Sauna|fin", .8), ["Barracks. Camp", "Camp. Chamber", "Chamber. Ice box", "Ice box. Sauna", ("Sauna", 0)], "archivos"),
     mc(R("THE BATH", "candles all around the water", "item/white_candle.png", y=.86), "They had a bath", ("around the water|fin", .1), [], "rotulo sauna"),
     mc(R("THE BARRACKS", "somebody is still inside", "item/bone.png", y=.86), "They had barracks", ("a skull inside|fin", .3), [], "rotulo cuartel"),
-    mc(B.receta([(3, "item/suspicious_stew.png", "STEW"), (4, "item/golden_carrot.png", "GOLDEN CARROT"), (5, "item/baked_potato.png", "BAKED POTATO")], "block/packed_ice.png", "THE FRIDGE", x=.5, y=.42), "The chest inside has its own list", ("baked potatoes|fin", .4), ["stew, golden", "golden carrots, baked", "baked potatoes"], "receta nevera"),
+    mc(R("THE FRIDGE", "stew, golden carrots, baked potatoes", "block/packed_ice.png", y=.86), "The chest inside has", ("baked potatoes|fin", .3), [], "rotulo nevera"),   # 31-dic: la comida ya sale flotando en la toma T11
     mc(MC.ahora_suena("a fridge with a doorbell", 6), "Two note blocks, hidden", ("has a doorbell|fin", .5), [], "suena timbre"),
     peg("a viewer called Keraun", "com_UgynnldniB3ywg2zlkh4AaABAg", "", dur=6.2, tam=1250, x=.40, y=.34),
     mc(MC.boton("SUBSCRIBE", y=.70, esc=8, ancho=170, t_luz=.5, t_clic=1.1), "win that bet, subscribe", ("win that bet, subscribe|fin", 1.3), [], "boton suscribir"),

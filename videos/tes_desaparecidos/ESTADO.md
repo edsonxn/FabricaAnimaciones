@@ -57,3 +57,5 @@
 - ⏳ 31-dic 19:33: pista en inglés SIN comprobar con Whisper (la revisión de idioma de `doblaje_en/` salió de la fila para dejar pasar a Minecraft). Volver a formarla en turno cuando salgan los cuadros de mc_ancient_city; después, mezclar la pista.
 
 - [x] 31-dic 20:10 montadas en `efectos.py` 6 de 7 tomas 3D (p15 entra sola cuando exista su mp4): `_QUITA` lleno (15 efectos míos que repetían la toma), 187 sonidos pasados con `_sonidos.py`. Hoja: `python _hoja_tomas.py` → `previews/tomas_*.jpg`. Pendiente Gavilán: p13 en 9,77 s (el piso desaparece antes de irse la cámara). Falta: clips → p15 → `_promesas.py` → mezcla (medir con `_nivel_fx.py`) → `fx hoja` → chequeo → MASTER → pista en inglés.
+
+- ◐ 31-dic 20:30 p11, p12, p13 y p14 se REDIBUJAN (el mapa pelado asomaba al cambiar de sala). Salen en `atlas/salida/v2/` con la misma duración: al avisar Gavilán que están comprobadas, cambiar cada mp4 JUNTO con su `_sfx.json`, correr `_sonidos.py` y `_hoja_tomas.py`. No armar el MASTER con las viejas.

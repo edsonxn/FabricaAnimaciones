@@ -58,3 +58,5 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - `doblaje_es/textos_es.json` ✔ 95 frases (se edita en `_textos.py`). Voz ES ✔ grabada (95, `doblaje_es/voz/crudo`). Falta ajustar a `huecos.txt` cuando haya tiempos.
 - Clips: `_tramos.txt` (7 videos) baja solo después de los de Tamriel (`_bodega.log`).
 - SIGUE: voz revisada (`_sel.log`) → `efectos.py` → clips → promesas → mezcla → chequeo → MASTER el vie 1-ene.
+
+- [x] 31-dic 20:30 montadas T6 y T11 (`_hoja_tomas.py` → `previews/tomas_1.jpg`); la receta de la nevera pasó a letrero porque la toma ya enseña la comida. Las demás entran solas al aparecer en `atlas/final/_lista.json`.

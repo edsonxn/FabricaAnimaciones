@@ -297,7 +297,15 @@ VENTANAS = _json.load(open(_VENT, encoding="utf-8")) if os.path.exists(_VENT) el
 # Solo las tomas que el Gavilán avisó como APROBADAS (revisor aparte §R78); un mp4 en render/ sin aviso puede ser de prueba.
 APROBADAS = {_x["id"] for _x in _TL}   # _lista.json solo lleva tomas con ✔ del revisor
 # mis efectos que sobran cuando la toma Atlas de ese tramo está aprobada: {id de la toma: [ancla `en` del efecto]}
-_QUITA = {}
+# (31-dic, mirado en previews/tomas_*.jpg con _hoja_tomas.py: la toma ya lo enseña o trae el mismo letrero)
+_QUITA = {
+    "at_gancho": ["Uno era el fantasma", "Otra era la jefa", "Y hay una mujer que se muere"],
+    "at_p14": ["mientras busca la garra", "Empezó en la Cuarta Era"],
+    "at_p13": ["Venían por una osa", "con unos sprigganes", "te regala su daga"],
+    "at_p12": ["Los falmer asaltaron", "Se despide de su amor", "hay una Eydis"],
+    "at_p11": ["Nadie le dice nada"],
+    "at_p10": ["La llave está al lado", "Hasta te puedes casar", "Si consigue ganzúas"],
+}
 _FUERA = {a for t in APROBADAS for a in _QUITA.get(t, [])}
 _an = lambda f: (lambda e: e[0] if isinstance(e, tuple) else e)(f.get("en", f.get("de")))  # noqa: E731
 FX = [f for f in FX if _an(f) not in _FUERA]

@@ -434,3 +434,5 @@ Canal: `nadie_lee_la_mision`. Reglas de la serie: `canales/formula/nadie_lee_la_
 - **31-dic 08:27 · SUBIDO Y PROGRAMADO ✔** https://youtu.be/uDC679Exohc · privado, 2027-01-04T18:00:00Z, miniatura y srt ES puestos. Registrado en el canal y BITACORA. Sigue: idiomas en-US/pt-BR/ru/id/ar por la API, miniatura EN y A/B en Studio.
 - **31-dic · STUDIO COMPLETO ✔** Miniatura en inglés puesta en los seis idiomas (id, en, en-US, pt-BR, ru, ar) y prueba A/B de solo miniatura guardada (normal, ventana de misión, Atlas; arranca sola al hacerse público: «El contenido no es público»). HD listo, 0 reclamaciones. NO correr `yt aplicar` ni cambiar la principal mientras corra. Tras el estreno (lun 4-ene 12:00): comprobar público, A/B «en curso» y retención.
 - **31-dic (Tlacuache): FECHA ADELANTADA a vie 1-ene 12:00 CDMX (2027-01-01T18:00:00Z).** Edson: «pongamos 1 video cada 5 días… hay que adelantar supongo» (27 + 5 = 1-ene). Solo se movió la fecha; miniaturas, idiomas y A/B sin tocar.
+
+✔ **(1-ene 12:25) PÚBLICO desde las 12:00** (comprobado por API) y prueba A/B «En curso…» en Studio.

@@ -21,8 +21,10 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX",   # 16-dic: el P
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {}
-TAIL_MAX_POR_FRASE = {}
+# 1-ene: leídas T contra H una por una: solo nombres propios, cifras o puntuación
+CER_MAX_POR_FRASE = {'p18_1': 0.06, 'p17_4': 0.06, 'p16_4': 0.06, 'p14_0': 0.06, 'p13_2': 0.06, 'p13_4': 0.06, 'critica_0': 0.06, 'p12_0': 0.06, 'p12_1': 0.06, 'p12_2': 0.06, 'p12_3': 0.06, 'p12_4': 0.06, 'p11_0': 0.06, 'p11_4': 0.06, 'p10_3': 0.06, 'p8_1': 0.06, 'p8_5': 0.06, 'p7_0': 0.06, 'p3_4': 0.06, 'p1_5': 0.06, 'p5_1': 0.06}
+GAP_MAX_POR_FRASE = {"p9_1": 0.8, "p5_1": 0.75}
+TAIL_MAX_POR_FRASE = {'gancho_2': 1.2, 'p13_3': 1.2, 'p16_3': 1.2, 'p1_9': 1.2, 'p2_3': 1.2, 'p3_1': 1.2, 'p3_5': 1.2}   # cola medida: −62 dB o menos, nada cortado
 
 SECUENCIA = dict(
     fuente="yt",

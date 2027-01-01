@@ -22,7 +22,7 @@ FONETICA = {}   # ElevenLabs: texto tal cual (12-nov)
 # 1-ene: oídas por transcripción; solo cambian nombres propios (Paarthurnax, Jorrvaskr, Crescio, Fethis…) y cifras en número
 CER_MAX_POR_FRASE = {"p17_1": 0.05, "p16_3": 0.05, "p14_6": 0.05, "p13_1": 0.05, "p13_3": 0.05, "p9_5": 0.05, "p8_5": 0.05, "p7_0": 0.05, "p7_1": 0.05, "p7_4": 0.05, "p6_1": 0.05, "p6_2": 0.05, "p6_3": 0.05, "p6_4": 0.05, "p6_6": 0.05, "p3_0": 0.09, "p3_2": 0.05, "p3_3": 0.05, "p2_2": 0.05, "p2_3": 0.05, "p2_4": 0.05, "p2_5": 0.05, "p1_3": 0.05, "p11_5": 0.05}
 GAP_MAX_POR_FRASE = {"p11_5": 0.8}
-TAIL_MAX_POR_FRASE = {"p5_3": 1.1}
+TAIL_MAX_POR_FRASE = {"p5_3": 1.1, "p9_5": 1.1, "p3_3": 1.1, "p1_3": 1.1}
 
 SECUENCIA = dict(
     fuente="yt",

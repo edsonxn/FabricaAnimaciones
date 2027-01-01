@@ -1,0 +1,1410 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 11.13,
+  "tipo": "video",
+  "texto": "Te sientas en una silla. La silla es una bomba. El hombre que la puso te quiere chantajear, tú le ganas la discusión, y el juego hasta te da experiencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 11.13,
+  "t1": 19.114,
+  "tipo": "video",
+  "texto": "Horas después, ese hombre todavía se acuerda. Y uno de los dos no sale del teatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 19.114,
+  "t1": 24.814,
+  "tipo": "video",
+  "texto": "Esto es Radio Yermo. En Fallout hay errores que parecen buena idea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.814,
+  "t1": 34.43,
+  "tipo": "video",
+  "texto": "Estos son veinte, del tres, de New Vegas y del cuatro. El de la silla es el número uno. Número veinte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.43,
+  "t1": 44.922,
+  "tipo": "video",
+  "texto": "Reírte del niño de la pistola. En Freeside, un niño llamado Max corretea a una niña, Stacey, y le dispara con una pistola de juguete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 44.922,
+  "t1": 51.522,
+  "tipo": "video",
+  "texto": "Te la presume: la mejor pistola de toda la galaxia. Pagó un millón de chapas por ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.522,
+  "t1": 58.895,
+  "tipo": "video",
+  "texto": "Y ni siquiera era nueva. Te la vende en mil chapas. O regateas, y te la deja en veinte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 58.895,
+  "t1": 69.184,
+  "tipo": "video",
+  "texto": "Él le echa la culpa a Stacey, porque hace como si no le hubiera dado. No es de juguete. Es el apuntador de un arma que está en órbita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.184,
+  "t1": 77.617,
+  "tipo": "video",
+  "texto": "Primero hay que ir a la planta solar, HELIOS One, y mandar toda la energía a un sistema que se llama Arquímedes dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.617,
+  "t1": 87.289,
+  "tipo": "video",
+  "texto": "Después apuntas, y baja un láser del cielo. Una vez al día. Max lleva toda la partida disparándole a esa niña con un arma orbital.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.289,
+  "t1": 94.37,
+  "tipo": "video",
+  "texto": "Y Stacey sigue viva porque nadie había conectado la luz. Número diecinueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.37,
+  "t1": 102.52,
+  "tipo": "video",
+  "texto": "Dispararle al guardia de la Declaración. Fallout tres. Un coleccionista de Rivet City, Abraham Washington,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.52,
+  "t1": 113.563,
+  "tipo": "video",
+  "texto": "te manda por la Declaración de Independencia. La original. Está en un búnker, debajo de los Archivos Nacionales, y la cuida un robot muy educado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.563,
+  "t1": 120.123,
+  "tipo": "video",
+  "texto": "El robot no sabe que es robot. Cree que es Button Gwinnett, uno de los hombres que firmaron el papel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.123,
+  "t1": 128.326,
+  "tipo": "video",
+  "texto": "Si le disparas, despiertan los demás. Pero le puedes decir que tú eres Thomas Jefferson. Y se lo cree.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.326,
+  "t1": 138.336,
+  "tipo": "video",
+  "texto": "Dice que es un honor, señor, y te la entrega. Y hay algo mejor. Si le traes tinta de una biblioteca, él mismo te hace una copia falsa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.336,
+  "t1": 147.335,
+  "tipo": "video",
+  "texto": "Se la llevas al coleccionista, y te paga lo mismo: cuatrocientas chapas. El documento más importante del país está a salvo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.335,
+  "t1": 156.749,
+  "tipo": "video",
+  "texto": "Lo cuida el único que todavía cree que la guerra era contra Inglaterra. Número dieciocho. Presumir puntería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 156.749,
+  "t1": 164.309,
+  "tipo": "video",
+  "texto": "New Vegas. En el campamento McCarran, el comandante Dhatri le puso precio a tres jefes de los Maníacos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.309,
+  "t1": 172.087,
+  "tipo": "video",
+  "texto": "Violet, el conductor Nephi, y Cocinillas. Y quiere pruebas. Las cabezas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.087,
+  "t1": 179.892,
+  "tipo": "video",
+  "texto": "Te lo advierte muy claro. Nada de pegar tiros en la cabeza. Para ir sobre seguro, apúntales al pecho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 179.892,
+  "t1": 189.692,
+  "tipo": "video",
+  "texto": "Pero tú traes mira telescópica, y llevas horas practicando. Le das entre los ojos, y regresas orgulloso. ¿Este es Cocinillas?,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.692,
+  "t1": 198.114,
+  "tipo": "video",
+  "texto": "pregunta el comandante. Le has dejado la cara hecha un cuadro. Cabeza reconocible, doscientas cincuenta chapas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.114,
+  "t1": 208.764,
+  "tipo": "video",
+  "texto": "Cabeza destrozada, cincuenta. Y si aceptas la ayuda de los francotiradores de la República, cuidado, que ellos también suelen apuntar arriba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 208.764,
+  "t1": 215.43,
+  "tipo": "video",
+  "texto": "Es el único trabajo del Mojave donde te descuentan por hacerlo demasiado bien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.43,
+  "t1": 223.51,
+  "tipo": "video",
+  "texto": "Número diecisiete. Darle confianza al locutor. Este me toca de cerca. Fallout cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.51,
+  "t1": 231.85,
+  "tipo": "video",
+  "texto": "En la radio de Diamond City trabaja Travis, que tartamudea, se disculpa, y le tiene miedo a todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.85,
+  "t1": 241.778,
+  "tipo": "video",
+  "texto": "Un día le habla a la Hermandad del Acero, al aire: si me están escuchando, seguro que son muy amables. Por favor, no me maten.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.778,
+  "t1": 249.058,
+  "tipo": "video",
+  "texto": "El cantinero te propone ayudarlo. Una pelea arreglada, una cita, un rescate. Y funciona.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.058,
+  "t1": 259.958,
+  "tipo": "video",
+  "texto": "Travis vuelve al micrófono con voz de galán, para siempre. Él está contento. Pero el muchacho nervioso que te acompañaba en el camino no regresa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.958,
+  "t1": 265.057,
+  "tipo": "video",
+  "texto": "Y si Travis se te muere, lo releva un niño que vendía agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.057,
+  "t1": 274.841,
+  "tipo": "video",
+  "texto": "Adrian escribió que me tienen que contratar de locutor para el Fallout cinco. Adrian, muchas gracias. Depende de cuánto le paguen a Travis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.841,
+  "t1": 284.402,
+  "tipo": "video",
+  "texto": "Y que conste que a mí nadie me ha conseguido una cita. Número dieciséis. Ser amable con Ricky.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.402,
+  "t1": 294.402,
+  "tipo": "video",
+  "texto": "New Vegas. Una caravana va a salir hacia el cañón de Zion, y busca gente. Ahí está Ricky, presumiendo que se crio en un refugio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 294.402,
+  "t1": 301.87,
+  "tipo": "video",
+  "texto": "Trae el traje azul. Trae el PipBoy en el brazo. Le preguntas en cuál, y no le salen las cuentas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.87,
+  "t1": 309.922,
+  "tipo": "video",
+  "texto": "Se defiende: nunca dije que se me dieran bien los números. El traje y el aparato eran de un muerto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.922,
+  "t1": 315.862,
+  "tipo": "video",
+  "texto": "Lo puedes dejar en paz, y que vaya. O lo desenmascaras, y se queda sin trabajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 315.862,
+  "t1": 326.091,
+  "tipo": "video",
+  "texto": "Se va furioso, y te desea que disfrutes llevando a la expedición a una emboscada segura. Y tenía razón. En la entrada de Zion,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 326.091,
+  "t1": 336.474,
+  "tipo": "video",
+  "texto": "los Patas Blancas matan a la caravana completa. Si Ricky va, él también cae. Y todavía te reclama: ¿por qué me contrataste?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.474,
+  "t1": 344.19,
+  "tipo": "video",
+  "texto": "La peor vergüenza de su vida fue lo más amable que alguien hizo por él. Número quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.19,
+  "t1": 352.458,
+  "tipo": "video",
+  "texto": "Cobrarle por cabeza al señor Crowley. Fallout tres. En Underworld, la ciudad de los necrófagos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.458,
+  "t1": 361.824,
+  "tipo": "video",
+  "texto": "el señor Crowley te da cuatro nombres. Dice que odian a los suyos, y paga cien chapas por cada tiro en la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.824,
+  "t1": 371.134,
+  "tipo": "video",
+  "texto": "Tú piensas: por fin, una buena causa. De los cuatro, solo uno los odia. Tenpenny, el de la torre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 371.134,
+  "t1": 377.492,
+  "tipo": "video",
+  "texto": "Los otros tres tienen una llave cada uno. Y Crowley lo que quiere son las llaves.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.492,
+  "t1": 386.712,
+  "tipo": "video",
+  "texto": "Abren un fuerte donde quedó guardada una servoarmadura de antes de la guerra. Y se consiguen hablando. Uno de esos tres se llama Dave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.712,
+  "t1": 397.84,
+  "tipo": "video",
+  "texto": "Acuérdate de Dave, que al rato vuelve. Gaspar nos saluda desde Rivet City, y nos cuenta que él metió a Roy Phillips a la torre de Tenpenny, por las buenas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 397.84,
+  "t1": 406.912,
+  "tipo": "video",
+  "texto": "Y que a los pocos días ya no quedaba ni un vecino. Gaspar, tú presentas a Crowley con alguien, y nos quedamos sin mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 406.912,
+  "t1": 415.43,
+  "tipo": "video",
+  "texto": "Mataste a tres inocentes, cobraste trescientas chapas, y encima le saliste más barato que un cerrajero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 415.43,
+  "t1": 420.875,
+  "tipo": "video",
+  "texto": "Número catorce. Matar por una chapa con estrella. New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.875,
+  "t1": 430.025,
+  "tipo": "video",
+  "texto": "La fábrica de Sunset Sarsaparilla le promete un gran premio a quien junte cincuenta chapas con una estrella. Y un hombre te advierte:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.025,
+  "t1": 437.454,
+  "tipo": "video",
+  "texto": "cuidado con un tal Allen Marks. Ya ha matado a varias personas por ellas. No es el único.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 437.454,
+  "t1": 448.652,
+  "tipo": "video",
+  "texto": "En el desierto, dos que se acababan de conocer terminaron a tiros por un collar de chapas. Uno había escrito en su diario que ese collar era de la suerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.652,
+  "t1": 455.462,
+  "tipo": "video",
+  "texto": "Juntas las cincuenta. Y Festus, el vaquero robot de la entrada, te da el premio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.462,
+  "t1": 465.891,
+  "tipo": "video",
+  "texto": "Es un cuento. Si te quejas, hay otro. Al final del pasillo, dice, habrá un ayudante que te entregará tu premio directamente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.891,
+  "t1": 473.431,
+  "tipo": "video",
+  "texto": "Se abre la puerta. Y el ayudante es Allen Marks. Llegó primero, se quedó encerrado, y ahí sigue,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.431,
+  "t1": 482.089,
+  "tipo": "video",
+  "texto": "muerto, con la placa puesta. A un lado hay una pistola láser única, y unas mil quinientas chapas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.089,
+  "t1": 490.43,
+  "tipo": "video",
+  "texto": "Festus no te mintió. El premio sí te lo entrega él. Nada más que hay que agacharse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.43,
+  "t1": 499.626,
+  "tipo": "video",
+  "texto": "Número trece. Vender el huevo. Fallout cuatro. En el Museo de Brujería de Salem hay un sanguinario suelto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.626,
+  "t1": 508.195,
+  "tipo": "video",
+  "texto": "y unos mercenarios muertos. Les habían pagado por robar un nido. Y la madre los siguió hasta ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.195,
+  "t1": 514.005,
+  "tipo": "video",
+  "texto": "Lo último que grabó el sargento es para ella. Hola, mamá. ¿Buscabas esto?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.005,
+  "t1": 526.694,
+  "tipo": "video",
+  "texto": "Queda un huevo entero. Y el comprador te espera en un salón elegante de Diamond City. Es un robot mayordomo, y no lo quiere para criarlo. Lo quiere para el desayuno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.694,
+  "t1": 533.274,
+  "tipo": "video",
+  "texto": "O caminas hasta el nido, y lo devuelves. Ahí hay otra sanguinaria. Te ve llegar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.274,
+  "t1": 541.69,
+  "tipo": "video",
+  "texto": "Dejas el huevo en su lugar. Y no te ataca. La criatura más peligrosa de la Commonwealth te deja ir en paz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.69,
+  "t1": 551.953,
+  "tipo": "video",
+  "texto": "El mayordomo te da unas chapas, y ni siquiera te invita a la mesa. Número doce. Callar el programa de Tabitha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 551.953,
+  "t1": 560.093,
+  "tipo": "video",
+  "texto": "New Vegas. En la cima de Black Mountain, una supermutante llamada Tabitha tiene un programa de radio con su mejor amiga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.093,
+  "t1": 567.611,
+  "tipo": "video",
+  "texto": "Rhonda, pregunta, ¿has oído eso? Y Rhonda contesta: ¿si he oído el qué?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.611,
+  "t1": 576.466,
+  "tipo": "video",
+  "texto": "Las dos voces las hace Tabitha. Lo fácil es subir, matarla, y bajar con el botín. Pero Rhonda existe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.466,
+  "t1": 583.004,
+  "tipo": "video",
+  "texto": "Es un robot, y está ahí mismo, descompuesta. Y la puedes reparar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.004,
+  "t1": 594.104,
+  "tipo": "video",
+  "texto": "Y la que gobernaba la montaña a balazos se queda sin palabras. ¿Rhonda? ¿Eres tú? Te da las gracias, y se van las dos, caminando, ladera abajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 594.104,
+  "t1": 604.822,
+  "tipo": "video",
+  "texto": "Se acabó su reino, sin un solo tiro. Ahora, si primero la matas, y después reparas al robot, Rhonda pregunta por ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 604.822,
+  "t1": 609.747,
+  "tipo": "video",
+  "texto": "Y luego va por ti. Hacía las dos voces para no estar sola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.747,
+  "t1": 620.433,
+  "tipo": "video",
+  "texto": "Yo nada más hago una, y ya me dicen que parezco robot. Número once. Avisarle al sheriff, y quedarte mirando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 620.433,
+  "t1": 628.883,
+  "tipo": "video",
+  "texto": "Fallout tres. En la cantina de Megatón, un hombre de traje, el señor Burke, te ofrece dinero por volar el pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.883,
+  "t1": 637.317,
+  "tipo": "video",
+  "texto": "Y tú haces lo correcto. Vas con el sheriff, Lucas Simms, y se lo cuentas. Simms va a arrestarlo él solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.317,
+  "t1": 644.878,
+  "tipo": "video",
+  "texto": "Y Burke lo mata, ahí mismo, a menos que tú dispares primero. Esa parte la conocen muchos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.878,
+  "t1": 653.044,
+  "tipo": "video",
+  "texto": "Pero el sheriff tenía un hijo, Harden. Presumía que un día iba a ser sheriff, igual que su papá.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 653.044,
+  "t1": 663.504,
+  "tipo": "video",
+  "texto": "Y si desarmas la bomba del pueblo, alguien te tiene que pagar lo que Simms te prometió. Te paga el niño. Mi papá se habría puesto muy contento, te dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.504,
+  "t1": 672.232,
+  "tipo": "video",
+  "texto": "Gracias. Hay un epílogo escrito, que no sale en el juego. Pasaron veinte años, y hay otro sheriff Simms.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 672.232,
+  "t1": 677.723,
+  "tipo": "video",
+  "texto": "Cuando se emborracha, cuenta que a su padre lo mataron por culpa de un forastero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 677.723,
+  "t1": 687.267,
+  "tipo": "video",
+  "texto": "Hiciste lo correcto. Nada más te faltó acompañarlo. Número diez. Hacerles caso a los cerebros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.267,
+  "t1": 697.487,
+  "tipo": "video",
+  "texto": "New Vegas, en el cráter de Big Mountain. Unos científicos que ya nada más son cerebros con pantallas te mandan contra un villano, el doctor Mobius.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.487,
+  "t1": 706.863,
+  "tipo": "video",
+  "texto": "Amenaza por los altavoces, y suelta escorpiones robot. Cruzas el cráter, llegas a su cúpula, y te encuentras a otro cerebro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.863,
+  "t1": 714.82,
+  "tipo": "video",
+  "texto": "viejito y despistado. Dice que normalmente no usa la violencia. Excepto cuando la usa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 714.82,
+  "t1": 723.12,
+  "tipo": "video",
+  "texto": "Entonces te explica. Los escorpiones no eran para invadir a nadie. Eran para que los otros no salieran nunca de ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.12,
+  "t1": 732.597,
+  "tipo": "video",
+  "texto": "Eran mis amigos, dice, pero a veces iban demasiado lejos. Y el mundo no está preparado para ir tan lejos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.597,
+  "t1": 742.163,
+  "tipo": "video",
+  "texto": "El villano era el carcelero. Y los que te mandaron, los presos. Si sabes de reparaciones, le arreglas el visor, y te vas en paz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 742.163,
+  "t1": 749.833,
+  "tipo": "video",
+  "texto": "Y él mismo te da otra idea: matarlo, y mentir sobre ello. Le parece interesante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.833,
+  "t1": 759.698,
+  "tipo": "video",
+  "texto": "Es el único jefe final que te ayuda a decidir si lo matas. Número nueve. Darle un buen consejo a Verónica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 759.698,
+  "t1": 766.518,
+  "tipo": "video",
+  "texto": "New Vegas. Verónica es de la Hermandad del Acero, y ve que su gente se está apagando,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.518,
+  "t1": 774.346,
+  "tipo": "video",
+  "texto": "encerrada en un búnker. Y tú le dices lo que le diría cualquier amigo: vete de ahí. Te hace caso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 774.346,
+  "t1": 783.886,
+  "tipo": "video",
+  "texto": "Quiere trabajar con los Seguidores del Apocalipsis, que curan a quien llegue. En la clínica la reciben bien. Pero el que reparte las tareas no está.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.886,
+  "t1": 790.926,
+  "tipo": "video",
+  "texto": "Que vuelva mañana. Regresan al otro día. Y los médicos están muertos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 790.926,
+  "t1": 800.234,
+  "tipo": "video",
+  "texto": "Los paladines de la Hermandad llegaron antes. Para ellos, contarles secretos a los de afuera es la peor de las traiciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.234,
+  "t1": 808.974,
+  "tipo": "video",
+  "texto": "Esos médicos no sabían ningún secreto. Nada más le habían abierto la puerta. Hay trabajos que no aceptan la renuncia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 808.974,
+  "t1": 816.634,
+  "tipo": "video",
+  "texto": "Este se la cobra a la empresa nueva. Número ocho. Molestar al cisne.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 816.634,
+  "t1": 826.714,
+  "tipo": "video",
+  "texto": "Fallout cuatro. En un parque de Boston hay un lago, con una barca en forma de cisne. Te acercas, y el cisne se levanta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 826.714,
+  "t1": 833.884,
+  "tipo": "video",
+  "texto": "Es un mutante gigante, con las barcas puestas de armadura. Hasta ahí, lo conocen todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 833.884,
+  "t1": 844.744,
+  "tipo": "video",
+  "texto": "Lo que se quedó sin leer es el diario. Está en una caseta, ahí junto. Ese monstruo barría pisos en el Instituto, y se llamaba Edgar Swann.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 844.744,
+  "t1": 852.984,
+  "tipo": "video",
+  "texto": "Por robarse unos cigarros, lo castigaron con un mes de experimento. Y él, feliz: es mejor que tallar pisos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 852.984,
+  "t1": 860.364,
+  "tipo": "video",
+  "texto": "Al sexto día pregunta qué le hicieron. Y entonces pasa algo raro. Se vuelve un genio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 860.364,
+  "t1": 869.804,
+  "tipo": "video",
+  "texto": "Pide entrar al equipo de científicos. Y como ya es tan listo, entiende lo que le está pasando: su mente llegó al máximo hace dos días,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 869.804,
+  "t1": 876.613,
+  "tipo": "video",
+  "texto": "y se está yendo muy rápido. Danniv cuenta que recomendó Fallout, y le dijeron que no tenía historia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 876.613,
+  "t1": 886.293,
+  "tipo": "video",
+  "texto": "Y que él les contestó que leyeran las notas y las terminales. Danniv, mándales esta. Son cuatro páginas, y no trae parkour.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 886.293,
+  "t1": 896.431,
+  "tipo": "video",
+  "texto": "Lo que ruge cuando te ataca es su apellido. Es lo último que no se le olvidó. Número siete. Llevarle la democracia a Dave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.431,
+  "t1": 905.328,
+  "tipo": "video",
+  "texto": "Te dije que volvía. Fallout tres. Dave tiene una granja en la esquina del mapa, y la declaró país.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 905.328,
+  "t1": 913.668,
+  "tipo": "video",
+  "texto": "Él es el presidente. El pueblo es su familia. Y tú llegas con una idea: que hagan elecciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.668,
+  "t1": 922.458,
+  "tipo": "video",
+  "texto": "Y las hacen. Con urna y todo. Y siempre gana Dave. A menos que alguien saque sus papeletas de la urna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.458,
+  "t1": 930.678,
+  "tipo": "video",
+  "texto": "Si pierde, no lo toma bien. Anuncia que se va a anexar Old Olney, para fundar la Nueva República de Dave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.678,
+  "t1": 939.91,
+  "tipo": "video",
+  "texto": "Y que no trates de detenerlo. Y se va caminando, sin ejército. Old Olney está lleno de sanguinarios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 939.91,
+  "t1": 947.01,
+  "tipo": "video",
+  "texto": "Si lo escoltas y llega vivo, funda su país entre las ruinas. Y te corre, por extranjero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 947.01,
+  "t1": 956.02,
+  "tipo": "video",
+  "texto": "Si lo dejas ir solo, lo más probable es que su gobierno dure lo que tarda en llegar. En su caja fuerte quedó un rifle único.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 956.02,
+  "t1": 964.348,
+  "tipo": "video",
+  "texto": "Así que tú también le sacaste algo a la democracia. Número seis. Vender el violín de Agatha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 964.348,
+  "t1": 973.588,
+  "tipo": "video",
+  "texto": "Fallout tres. Agatha es una anciana que vive sola, y te pide un favor. Encontrar un violín que fue de una antepasada suya.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 973.588,
+  "t1": 978.538,
+  "tipo": "video",
+  "texto": "Un Stradivarius. Lo dejaron en el Refugio noventa y dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 978.538,
+  "t1": 991.047,
+  "tipo": "video",
+  "texto": "Lo sacas, y el mismo coleccionista de la Declaración te ofrece doscientas chapas por él. Si lo vendes, Agatha se entera. Tú sabías lo que significaba para mí, te dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 991.047,
+  "t1": 997.036,
+  "tipo": "video",
+  "texto": "No puedo creer que apuñales por la espalda a una vieja. Y te echa de su casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 997.036,
+  "t1": 1007.834,
+  "tipo": "video",
+  "texto": "Si se lo entregas, desde entonces hay una estación más en tu radio. Una señora sola, en su casa, tocando el violín para todo el Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1007.834,
+  "t1": 1018.283,
+  "tipo": "video",
+  "texto": "Quema Ruedas nos escucha mientras duerme a su bebé. Para eso, la buena es Agatha. Con estas historias, yo no respondo por lo que sueñe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1018.283,
+  "t1": 1025.43,
+  "tipo": "video",
+  "texto": "Doscientas chapas. Eso costaba apagar la única emisora que no da malas noticias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1025.43,
+  "t1": 1034.61,
+  "tipo": "video",
+  "texto": "Interrumpimos la transmisión. En el video de Fallout cuatro les conté que, si liberas a Lorenzo Cabot, mata a su propia familia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1034.61,
+  "t1": 1041.81,
+  "tipo": "video",
+  "texto": "Thor contesta que él sí lo liberó, porque así le dan una dosis cada cierto tiempo. Y que, además,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1041.81,
+  "t1": 1051.744,
+  "tipo": "video",
+  "texto": "es lo justo. Thor. La esposa, la hija y el hijo, a cambio de un frasquito. Qué bueno que no pediste la caja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1051.744,
+  "t1": 1057.984,
+  "tipo": "video",
+  "texto": "Si tú también tienes un sentido de la justicia así de flexible, suscríbete. Aquí no juzgamos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1057.984,
+  "t1": 1066.492,
+  "tipo": "video",
+  "texto": "Nada más lo leemos al aire. Número cinco. Matar al mago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1066.492,
+  "t1": 1078.695,
+  "tipo": "video",
+  "texto": "Nuka-World, en Fallout cuatro. El parque de los niños está lleno de necrófagos, y de trampas. Y hay un mago que se burla de ti, Oswald el Extravagante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1078.695,
+  "t1": 1083.615,
+  "tipo": "video",
+  "texto": "Pero los que te atacan no son sus soldados. Eran sus compañeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1083.615,
+  "t1": 1092.337,
+  "tipo": "video",
+  "texto": "Trabajaban juntos en el parque, y la radiación les fue quitando la cabeza. A él no. Y se quedó a cuidarlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1092.337,
+  "t1": 1100.437,
+  "tipo": "video",
+  "texto": "También espera a Rachel, su novia, que salió a buscar una cura hace doscientos años. Y te lo dice muy seguro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1100.437,
+  "t1": 1110.546,
+  "tipo": "video",
+  "texto": "Cuando Rachel cruce esas puertas, con la cura en la mano, ya verás. Rachel murió en Bradberton, cerca de ahí. Dejó una cinta para él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1110.546,
+  "t1": 1118.989,
+  "tipo": "video",
+  "texto": "Dice que no hay cura, que se vaya de Nuka-World. Y que lo ama. Se la llevas a Oswald, y se acaba la función.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1118.989,
+  "t1": 1128.191,
+  "tipo": "video",
+  "texto": "Te deja su espada, su sombrero de copa, y se va en paz. Dos siglos sosteniendo el espectáculo, por si ella regresaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1128.191,
+  "t1": 1136.459,
+  "tipo": "video",
+  "texto": "Y tú venías nada más a limpiar el parque. Número cuatro. Olvidarte de la cinta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1136.459,
+  "t1": 1144.839,
+  "tipo": "video",
+  "texto": "¿Te acuerdas del robot que cuidaba la Declaración? En ese edificio hay una mujer que busca lo mismo que tú. Se llama Sydney,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1144.839,
+  "t1": 1155.372,
+  "tipo": "video",
+  "texto": "es cazatesoros, y nunca suelta su metralleta. Si salen vivos los dos, pregúntale por su papá. Un día se fue, y ya no volvió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1155.372,
+  "t1": 1162.776,
+  "tipo": "video",
+  "texto": "Le decía mi rayito de luna. En un hotel en ruinas, el Statesman, hay un esqueleto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1162.776,
+  "t1": 1170.236,
+  "tipo": "video",
+  "texto": "y junto a él una cinta. Habla un hombre. Mi queridísimo rayito de luna, dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1170.236,
+  "t1": 1179.781,
+  "tipo": "video",
+  "texto": "Perdón por haberte dejado así. Papá te quiere mucho. Adiós. No la abandonó. Estaba tratando de volver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1179.781,
+  "t1": 1188.551,
+  "tipo": "video",
+  "texto": "Si no atas los cabos, esa cinta se queda contigo, y ella sigue enojada con un muerto. Si se la llevas, lo reconoce.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1188.551,
+  "t1": 1196.425,
+  "tipo": "video",
+  "texto": "Es su voz, dice. De verdad es él. Y te regala su metralleta, porque ya no la va a necesitar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1196.425,
+  "t1": 1206.887,
+  "tipo": "video",
+  "texto": "Buscó tesoros toda su vida. Y el suyo lo traías tú en la mochila. Número tres. Poner el cuarto núcleo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1206.887,
+  "t1": 1215.847,
+  "tipo": "video",
+  "texto": "Nuka-World, otra vez. Un grupo de creyentes, los Hubologistas, encontró la nave que los va a llevar a las estrellas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1215.847,
+  "t1": 1223.597,
+  "tipo": "video",
+  "texto": "Es un juego mecánico de feria. Su líder es Dara Hubbell, descendiente del fundador, y no tiene ninguna duda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1223.597,
+  "t1": 1231.606,
+  "tipo": "video",
+  "texto": "Se lo prometió el Padre Estelar. Se suben todos, muy serios, y te piden que le pongas energía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1231.606,
+  "t1": 1240.016,
+  "tipo": "video",
+  "texto": "Con tres núcleos de fusión, aquello empieza a girar. Dara grita que algo anda mal, que lo apagues. Y se bajan,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1240.016,
+  "t1": 1248.343,
+  "tipo": "video",
+  "texto": "mareados. Y ella dice: funcionó. De verdad funcionó. No se movieron del depósito de chatarra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1248.343,
+  "t1": 1256.843,
+  "tipo": "video",
+  "texto": "Pero para ellos, ya fueron y volvieron. Y ahí sigue, vacía, la ranura del cuarto núcleo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1256.843,
+  "t1": 1264.602,
+  "tipo": "video",
+  "texto": "Si lo pones, gira más rápido, y no se baja nadie. Y una vez puesto, ya no lo puedes sacar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1264.602,
+  "t1": 1274.14,
+  "tipo": "video",
+  "texto": "Es la única religión de Fallout que le cumplió a sus fieles. Siempre que a nadie se le ocurra mejorarla. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1274.14,
+  "t1": 1283.885,
+  "tipo": "video",
+  "texto": "Irte sin revisar la oficina. Fallout cuatro. En The Slog, una granja de necrófagos, hay un señor que arregla juguetes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1283.885,
+  "t1": 1291.45,
+  "tipo": "video",
+  "texto": "Arlen Glass. Te pide piezas de un poni mecánico, Buttercup. Se las das, y te vas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1291.45,
+  "t1": 1299.13,
+  "tipo": "video",
+  "texto": "Ese poni lo inventó él. Le dio treinta y cinco años a la empresa, y casi no veía a su familia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1299.13,
+  "t1": 1308.75,
+  "tipo": "video",
+  "texto": "Hasta que la empresa quiso fabricar minas, y él dijo que no. Lo echaron. Era el veintiuno de octubre de dos mil setenta y siete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1308.75,
+  "t1": 1318.668,
+  "tipo": "video",
+  "texto": "Las bombas cayeron dos días después. De su casa quedó un cráter. Ahora regresa a la sede de la juguetería, y busca su oficina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1318.668,
+  "t1": 1326.948,
+  "tipo": "video",
+  "texto": "Ninguna misión te lo pide. En la computadora hay un mensaje de su hija, Marlene. Hola, papi. ¿Cuándo vienes a casa?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1326.948,
+  "t1": 1334.594,
+  "tipo": "video",
+  "texto": "Trabajas demasiado. Quiero que me leas otra vez. Ah, y Buttercup dice que también te quiere. Se lo llevas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1334.594,
+  "t1": 1343.311,
+  "tipo": "video",
+  "texto": "Él dice que pensó que nunca volvería a oír esas voces. Y que ella tenía razón, que sí trabajaba demasiado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-157",
+  "t0": 1343.311,
+  "t1": 1351.966,
+  "tipo": "video",
+  "texto": "Tiempo después, Arlen ya no está. Dejó un poni arreglado, con una nota: para un niño que lo necesite.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1351.966,
+  "t1": 1360.428,
+  "tipo": "video",
+  "texto": "Y si nunca entraste a esa oficina, el juego no te avisa. Tú te fuiste convencido de que ya lo habías ayudado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1360.428,
+  "t1": 1368.241,
+  "tipo": "video",
+  "texto": "Número uno. Ganarle la discusión a Dean Domino. New Vegas, la Villa de la Sierra Madre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1368.241,
+  "t1": 1377.781,
+  "tipo": "video",
+  "texto": "Dean es un cantante de antes de la guerra, ya necrófago, y te invita a sentarte. ¿Ves esa silla en la que te has sentado?, dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1377.781,
+  "t1": 1386.177,
+  "tipo": "video",
+  "texto": "Pues es una bomba. Y te aparece una respuesta de Trueque, finísima. Por tus habilidades negociadoras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-162",
+  "t0": 1386.177,
+  "t1": 1397.01,
+  "tipo": "video",
+  "texto": "asumo que partes desde una posición de fuerza. Le ganas. Dean admite que al final le echaron la soga al cuello. Y a ti te dan experiencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-163",
+  "t0": 1397.01,
+  "t1": 1403.13,
+  "tipo": "video",
+  "texto": "Lo que no te enseñan: en ese mismo instante, el juego te resta un punto con Dean.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-164",
+  "t0": 1403.13,
+  "t1": 1414.806,
+  "tipo": "video",
+  "texto": "Y por ahí empieza todo. Ángel escribió que le suena ilógico que, en un mundo postapocalíptico, la habilidad del habla resuelva tantos problemas del yerno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-165",
+  "t0": 1414.806,
+  "t1": 1420.986,
+  "tipo": "video",
+  "texto": "Ángel. Del Yermo, puede ser. Para los del yerno, no hay Habla que alcance.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-166",
+  "t0": 1420.986,
+  "t1": 1429.203,
+  "tipo": "video",
+  "texto": "Pero hoy te traje justo el caso contrario: el hombre al que condenas por hablar bonito. Porque Dean no perdona.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-167",
+  "t0": 1429.203,
+  "t1": 1436.403,
+  "tipo": "video",
+  "texto": "A Sinclair, el dueño del casino, le arruinó la vida nada más porque no soportaba verlo feliz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-168",
+  "t0": 1436.403,
+  "t1": 1447.0,
+  "tipo": "video",
+  "texto": "Y tú acabas de ganarle en su propia trampa. Se vuelven a ver en el teatro. Si lo fuiste humillando, te dice que si te crees que vas a ocupar su lugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-169",
+  "t0": 1447.0,
+  "t1": 1454.75,
+  "tipo": "video",
+  "texto": "Y toca matarlo. Si fuiste humilde desde la silla, dice otra cosa: no me has amenazado nunca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-170",
+  "t0": 1454.75,
+  "t1": 1464.558,
+  "tipo": "video",
+  "texto": "ni siquiera cuando llegaste a la villa. Y vive. La respuesta buena era la menos lucida. Voy a cooperar. ¿Qué quieres?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-171",
+  "t0": 1464.558,
+  "t1": 1475.439,
+  "tipo": "video",
+  "texto": "En Fallout se sobrevive a las bombas, a la radiación y a los sanguinarios. A lo que no siempre se sobrevive es a tener la última palabra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-172",
+  "t0": 1475.439,
+  "t1": 1480.519,
+  "tipo": "video",
+  "texto": "Dime en los comentarios cuál de los veinte hiciste. Rotten Hernández confiesa que,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-173",
+  "t0": 1480.519,
+  "t1": 1490.728,
+  "tipo": "video",
+  "texto": "de la lista de Fallout cuatro, hizo casi todas, pero en diferentes partidas. Rotten, eso ya no son errores. Eso es una carrera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-174",
+  "t0": 1490.728,
+  "t1": 1499.018,
+  "tipo": "video",
+  "texto": "Y Miguel les recomendó Fallout a sus alumnos de preparatoria. Miguel, al que te entregue un resumen de la Sierra Madre, lo pasas directo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-175",
+  "t0": 1499.018,
+  "t1": 1505.668,
+  "tipo": "video",
+  "texto": "Y si prefieres arruinarte la partida con dragones, te espero en Crónicas de Tamriel, nuestro canal hermano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-176",
+  "t0": 1505.668,
+  "t1": 1515.625,
+  "tipo": "video",
+  "texto": "Esto fue Radio Yermo. Suscríbete. Y si alguien te ofrece una silla, tú di que estás bien de pie.",
+  "clip_s": 8
+ }
+]

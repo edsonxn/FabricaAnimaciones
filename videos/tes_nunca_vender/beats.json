@@ -1,0 +1,1186 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.68,
+  "tipo": "video",
+  "texto": "Vuelves de una mazmorra cargado, abres la tienda, y vendes todo lo que no conoces. Todos lo hacemos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.68,
+  "t1": 18.437,
+  "tipo": "video",
+  "texto": "Ese día vendiste la llave de un portal, el veneno de un emperador, y un disfraz para colarte en la casa de tus enemigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.437,
+  "t1": 26.095,
+  "tipo": "video",
+  "texto": "Hoy, veinte objetos de Skyrim que nunca debes vender. Y la persona que los estaba esperando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.095,
+  "t1": 32.93,
+  "tipo": "video",
+  "texto": "Hay uno que vale cero monedas. Y recuperarlo te cuesta cuatro mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 32.93,
+  "t1": 42.932,
+  "tipo": "video",
+  "texto": "Número veinte. La escoba. Vale una moneda, y está tirada en casi doscientos sitios de Skyrim. Nadie la mira dos veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.932,
+  "t1": 52.733,
+  "tipo": "video",
+  "texto": "Debajo del Colegio de Hibernalia, en El Podridero, hay una fragua que no trabaja el metal. Trabaja lo que le dejes en la caja de ofrendas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 52.733,
+  "t1": 59.053,
+  "tipo": "video",
+  "texto": "Una escoba, una gema de alma superior, un lingote de oricalco y sales de vacío.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.053,
+  "t1": 70.255,
+  "tipo": "video",
+  "texto": "Y te entrega un bastón que invoca a un atronach de la tormenta. Con otros ingredientes, la misma escoba te da el bastón de las llamas, o el de la escarcha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.255,
+  "t1": 75.403,
+  "tipo": "video",
+  "texto": "Tú la vendiste por una moneda. Y ni siquiera barriste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 75.403,
+  "t1": 86.845,
+  "tipo": "video",
+  "texto": "Número diecinueve. El libro estropeado. Está quemado, no se puede leer, y lo dejas tirado en todas las cuevas. Hay casi dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.845,
+  "t1": 95.965,
+  "tipo": "video",
+  "texto": "Esa misma fragua los convierte en hechizos. Libro estropeado, sales de fuego, lengua de dragón y piel de oso:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.965,
+  "t1": 102.457,
+  "tipo": "video",
+  "texto": "sale el tomo para invocar a un atronach de las llamas. Con sal, una gema de alma,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.457,
+  "t1": 111.213,
+  "tipo": "video",
+  "texto": "y el tórax de una luciérnaga, sale el de trampa de almas. Y todo esto pasa debajo de la biblioteca de Urag,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.213,
+  "t1": 120.141,
+  "tipo": "video",
+  "texto": "el orco que te advierte que no trates mal a ninguno de sus libros. Abajo los están echando al fuego. Pero tú no hagas ruido,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.141,
+  "t1": 126.744,
+  "tipo": "video",
+  "texto": "que es una biblioteca. Número dieciocho. Las pieles de oso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 126.744,
+  "t1": 139.199,
+  "tipo": "video",
+  "texto": "Temba tiene un aserradero en Paraje de Ivar, y está en guerra con todos los osos del país. Arañan los árboles, le arruinan la madera, y ella quiere diez pieles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.199,
+  "t1": 147.08,
+  "tipo": "video",
+  "texto": "Sirven las de oso, las de oso de cueva y las de oso polar, todas revueltas. Hasta las puedes comprar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.08,
+  "t1": 154.814,
+  "tipo": "video",
+  "texto": "Pero llévale diez justas. Si traes quince, se queda con las quince, y te da las gracias por diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.814,
+  "t1": 162.068,
+  "tipo": "video",
+  "texto": "A cambio te da un arma encantada. Y si ya la habías ayudado antes, hasta te puedes casar con ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.068,
+  "t1": 170.43,
+  "tipo": "video",
+  "texto": "Jura que, si algo más le sale mal, le prende fuego al aserradero. Felicidades a los novios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.43,
+  "t1": 180.113,
+  "tipo": "video",
+  "texto": "Número diecisiete. El pico mellado. En lo más alto de La Garganta del Mundo, más arriba que los Barbas Grises, y más arriba",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.113,
+  "t1": 189.333,
+  "tipo": "video",
+  "texto": "que Paarthurnax, hay un pico clavado en la piedra. Parece uno cualquiera, de minero. Y es el único que hay.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.333,
+  "t1": 195.013,
+  "tipo": "video",
+  "texto": "Te sube la herrería cinco puntos, y cada golpe suelta una descarga de rayo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 195.013,
+  "t1": 206.732,
+  "tipo": "video",
+  "texto": "El mercader lo va a poner junto a los otros picos, y en la montaña no hay repuesto. Es un guiño a Notch, el creador de Minecraft. El juego nunca te lo dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.732,
+  "t1": 215.43,
+  "tipo": "video",
+  "texto": "Subes siete mil escalones buscando la sabiduría de un dragón. Y arriba hay una herramienta, por si quieres trabajar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.43,
+  "t1": 223.028,
+  "tipo": "video",
+  "texto": "Número dieciséis. Los dientes de espectro del hielo. Marise vende comida en el mercado de Riften,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.028,
+  "t1": 230.124,
+  "tipo": "video",
+  "texto": "y presume que la suya siempre está fresca, como recién recogida. Tiene un truco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 230.124,
+  "t1": 240.86,
+  "tipo": "video",
+  "texto": "Muele dientes de espectro del hielo, y los usa de conservante. Te pide cinco, y te da un tomo de hechizo. Y no hace falta pelear con ningún espectro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.86,
+  "t1": 248.92,
+  "tipo": "video",
+  "texto": "Hay tres en los aposentos del archimago, y cuatro en el cuarto de Aela, en Jorrvaskr. Esos cuatro, eso sí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.92,
+  "t1": 255.184,
+  "tipo": "video",
+  "texto": "tienen dueña. En la tienda te dan unas monedas por cada uno, y se acabó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 255.184,
+  "t1": 267.17,
+  "tipo": "video",
+  "texto": "Medio Riften cena carne con dientes de monstruo. Y nadie ha preguntado por qué cruje. Número quince. El hacha de cazador furtivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.17,
+  "t1": 275.351,
+  "tipo": "video",
+  "texto": "Vale tan poco que la dejas en el suelo. La descripción dice: tres puntos de daño adicional contra animales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.351,
+  "t1": 282.971,
+  "tipo": "video",
+  "texto": "Lo que nadie revisa es a quién llama animal este juego. El trol es un animal. El mamut también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.971,
+  "t1": 292.481,
+  "tipo": "video",
+  "texto": "Y el cauro, y la araña congeladora, y todos los osos. Hay una en el Campamento de Arroyo Estancado, al norte de Carrera Blanca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.481,
+  "t1": 298.231,
+  "tipo": "video",
+  "texto": "junto a la piedra de afilar. Ahí los bandidos descuartizan mamuts.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 298.231,
+  "t1": 308.438,
+  "tipo": "video",
+  "texto": "Y si la llevas a un encantador, aprendes el efecto, y se lo pones a un arma de verdad. Mafia nos resumió un video entero en una línea:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 308.438,
+  "t1": 317.268,
+  "tipo": "video",
+  "texto": "sigilo, flecha, y que nunca te alcancen. Dice que le ahorró a la gente quince minutos. Gracias, Mafia. Con ese método,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.268,
+  "t1": 326.526,
+  "tipo": "video",
+  "texto": "Skyrim completo cabe en dos palabras: te agachas. Número catorce. El colmillo de mamut.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 326.526,
+  "t1": 333.699,
+  "tipo": "video",
+  "texto": "En ese mismo campamento hay ocho. Y antes de venderlos, hay dos personas que preguntan por ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 333.699,
+  "t1": 343.239,
+  "tipo": "video",
+  "texto": "Madesi, el joyero argoniano de Riften, quiere uno para las incrustaciones de sus amuletos. También te pide dos zafiros perfectos y mineral de oro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 343.239,
+  "t1": 350.937,
+  "tipo": "video",
+  "texto": "y te paga con una joya. Ysolda, en Carrera Blanca, quiere otro, para entrar en el negocio de las caravanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.937,
+  "t1": 361.446,
+  "tipo": "video",
+  "texto": "Te dice que conseguirlo es más fácil decirlo que hacerlo. Y hay un colmillo dentro de su propia casa. Ha estado ahí todo este tiempo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.446,
+  "t1": 368.166,
+  "tipo": "video",
+  "texto": "Pequeño Cuento dice que Ysolda es chida, porque si se muere te quedas con su casa. Gracias, Pequeño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 368.166,
+  "t1": 377.214,
+  "tipo": "video",
+  "texto": "Con la casa, y con el colmillo. Nos diste miedo. Ysolda te avisa que tengas cuidado con los mercaderes que dan gato por liebre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.214,
+  "t1": 383.938,
+  "tipo": "video",
+  "texto": "Y te lo dice de frente. Número trece. Las sales de fuego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 383.938,
+  "t1": 393.71,
+  "tipo": "video",
+  "texto": "La fragua de Balimund, en Riften, no vive del carbón. Consume sales de fuego, y él te pide diez para no perder el negocio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 393.71,
+  "t1": 402.016,
+  "tipo": "video",
+  "texto": "Te advierte que no le traigas otra cosa, porque la fragua reconoce la diferencia. Hay cincuenta repartidas por el mundo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 402.016,
+  "t1": 411.771,
+  "tipo": "video",
+  "texto": "y los atronachs de las llamas también las sueltan. Se las llevas, te paga, y queda tan agradecido que te puedes casar con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.771,
+  "t1": 420.09,
+  "tipo": "video",
+  "texto": "Y son las mismas sales que piden las escobas y los libros quemados. El que vende esto, pierde por tres lados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.09,
+  "t1": 427.93,
+  "tipo": "video",
+  "texto": "Un herrero enamorado, por diez bolsitas de sal. En Riften, eso ya es una historia de amor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 427.93,
+  "t1": 436.004,
+  "tipo": "video",
+  "texto": "Número doce. Los guanteletes de Mano Férrea. Al este de Carrera Blanca está la Guardia del río Blanco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 436.004,
+  "t1": 445.618,
+  "tipo": "video",
+  "texto": "Hay un bandido vigilando la entrada, y te pregunta: ¿quién está ahí? Rodulf, ¿eres tú? Es ciego. Se llama Ulfr,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 445.618,
+  "t1": 453.851,
+  "tipo": "video",
+  "texto": "y delante tiene un libro con las páginas en blanco. Le dices que sí, que eres Rodulf, y te deja pasar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 453.851,
+  "t1": 463.125,
+  "tipo": "video",
+  "texto": "Lo pusieron de vigía porque es el tío del jefe. El jefe es Hajvarr Mano Férrea, y te espera arriba con los guanteletes puestos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.125,
+  "t1": 470.979,
+  "tipo": "video",
+  "texto": "Quince por ciento más de daño con armas a dos manos, desde el principio del juego. Cuando encuentres otros mejores,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 470.979,
+  "t1": 481.601,
+  "tipo": "video",
+  "texto": "tampoco los vendas. Se pueden desencantar, y el efecto se lo pones a los nuevos. Un ciego, de vigía, leyendo un libro en blanco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.601,
+  "t1": 488.95,
+  "tipo": "video",
+  "texto": "Y todavía hay quien dice que en Skyrim no hay trabajo para la familia. Número once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 488.95,
+  "t1": 495.891,
+  "tipo": "video",
+  "texto": "Tres hierbas: raíz de nirn, belladama, y campanilla de la muerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 495.891,
+  "t1": 505.912,
+  "tipo": "video",
+  "texto": "Las vendes en la primera botica, porque valen casi nada. Y en Riften hay una muchacha que quiere veinte de cada una. Es Ingun Espino Negro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 505.912,
+  "t1": 515.724,
+  "tipo": "video",
+  "texto": "hija de la mujer más temida de la ciudad. Aprende alquimia en Elixires de Elgrim, y lo que le gusta son los venenos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.724,
+  "t1": 522.604,
+  "tipo": "video",
+  "texto": "Te paga, pero eso es lo de menos. Te da la llave de su cofre de suministros. Tomas lo que quieras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 522.604,
+  "t1": 532.024,
+  "tipo": "video",
+  "texto": "y ella lo repone cada pocos días. Ingredientes gratis, toda la partida. La que más duele vender es la raíz de nirn.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.024,
+  "t1": 537.681,
+  "tipo": "video",
+  "texto": "Ella misma te lo dice: una vez que la coges, no vuelve a crecer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 537.681,
+  "t1": 550.679,
+  "tipo": "video",
+  "texto": "Yohualfey nos confesó que les niega el descanso eterno a los muertos, solo porque ya no le cabe otra mariposa en el inventario. Gracias, Yohualfey. Ingun quiere conocerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.679,
+  "t1": 556.779,
+  "tipo": "video",
+  "texto": "Si le dices que no la vas a ayudar, solo contesta: qué decepción. Con esa familia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 556.779,
+  "t1": 564.48,
+  "tipo": "video",
+  "texto": "yo empezaría a probar la comida. Número diez. La garra de dragón de coral.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 564.48,
+  "t1": 575.201,
+  "tipo": "video",
+  "texto": "Birna, en Hibernalia, te la vende por cincuenta monedas. Y vale ciento cincuenta. Parece el negocio del año. Hasta que la quieres vender.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.201,
+  "t1": 582.641,
+  "tipo": "video",
+  "texto": "Sin elocuencia, los mercaderes pagan la tercera parte. Un tercio de ciento cincuenta son cincuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 582.641,
+  "t1": 591.971,
+  "tipo": "video",
+  "texto": "Cruzaste la nieve para quedar igual. Y acabas de vender una llave. Esa garra abre la puerta del Túmulo de Yngol.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 591.971,
+  "t1": 600.862,
+  "tipo": "video",
+  "texto": "Adentro está su yelmo, con treinta por ciento de resistencia al frío. Juliet nos escribió: a mí nadie me dice qué hacer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 600.862,
+  "t1": 607.932,
+  "tipo": "video",
+  "texto": "o qué no hacer. Tienes razón, Juliet. Entonces véndela. Es una orden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 607.932,
+  "t1": 616.992,
+  "tipo": "video",
+  "texto": "Birna la llama basura inútil, y te avisa que, si te matan por culpa de eso, no es culpa suya. La vendedora más honrada de Skyrim,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 616.992,
+  "t1": 624.239,
+  "tipo": "video",
+  "texto": "y vive de milagro. Número nueve. El corazón de daedra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 624.239,
+  "t1": 637.104,
+  "tipo": "video",
+  "texto": "Vale doscientas cincuenta, y por eso termina en la tienda. Pero lo están esperando tres personas. Moth, herrero en Markarth, tiene que enfriar en sangre la espada nueva del jarl.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.104,
+  "t1": 641.453,
+  "tipo": "video",
+  "texto": "Él preferiría usar agua, pero así lo quiere el jarl.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 641.453,
+  "t1": 652.621,
+  "tipo": "video",
+  "texto": "Atub, en la fortaleza orca de Largashbur, lo necesita de inmediato. Le preguntas dónde se consigue uno, y te contesta: en un daedra, por supuesto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.621,
+  "t1": 660.281,
+  "tipo": "video",
+  "texto": "Y el mago Neloth, en Solstheim, porque eso no lo puede cultivar en su jardín. Cruzas el mar, se lo entregas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 660.281,
+  "t1": 668.53,
+  "tipo": "video",
+  "texto": "y te dice que está un poco seco. Los tres se lo quedan. Y cada pieza de armadura daédrica pide otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 668.53,
+  "t1": 676.318,
+  "tipo": "video",
+  "texto": "Hay dos en el Templo de la Visita Nocturna, y uno en el laboratorio de Sinderion, allá abajo, en Cañón Negro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 676.318,
+  "t1": 686.548,
+  "tipo": "video",
+  "texto": "Le arrancas el corazón a un demonio, y el cliente se queja de que no está jugoso. Número ocho. El corazón de piedra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 686.548,
+  "t1": 694.101,
+  "tipo": "video",
+  "texto": "Otro corazón, y otra isla. Este sale de las vetas de Solstheim, con cualquier pico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 694.101,
+  "t1": 704.861,
+  "tipo": "video",
+  "texto": "Lo gasta un hechizo que invoca a un guardián de ceniza. Y tiene letra pequeña: si lo lanzas sin un corazón de piedra en la bolsa, el guardián aparece igual.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 704.861,
+  "t1": 710.235,
+  "tipo": "video",
+  "texto": "Y te ataca a ti. Le pasó a Talvas, el aprendiz de Neloth.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 710.235,
+  "t1": 719.326,
+  "tipo": "video",
+  "texto": "Hay un monstruo suelto en Tel Mithryn, la cocinera se encerró en la cocina, y él solo piensa en que su maestro lo va a matar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 719.326,
+  "t1": 730.3,
+  "tipo": "video",
+  "texto": "Lo ayudas, y si sabes bastante de conjuración, te enseña el hechizo y te regala un corazón. Vender ese corazón es vender el seguro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.3,
+  "t1": 737.66,
+  "tipo": "video",
+  "texto": "Alesan dice que el contenido está bueno, pero que mi voz suena arrogante y pretenciosa, y que ponga una amistosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 737.66,
+  "t1": 746.202,
+  "tipo": "video",
+  "texto": "Claro que sí, Alesan, corazón. De piedra, pero corazón. Neloth usa a su aprendiz de sujeto de pruebas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 746.202,
+  "t1": 754.503,
+  "tipo": "video",
+  "texto": "Al lado de él, yo soy tu abuelita. Número siete. La túnica thalmor con capucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 754.503,
+  "t1": 761.961,
+  "tipo": "video",
+  "texto": "Mataste a un thalmor en el camino, le quitaste la ropa, y la vendiste con lo demás. Era un disfraz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 761.961,
+  "t1": 770.59,
+  "tipo": "video",
+  "texto": "En la Embajada de Thalmor, si la llevas puesta, los guardias te dejan caminar entre ellos. Pero todo depende de tu raza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 770.59,
+  "t1": 779.804,
+  "tipo": "video",
+  "texto": "Si eres alto elfo, pasas como en tu casa. Si eres elfo oscuro, o elfo del bosque, te descubren a unos dos metros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 779.804,
+  "t1": 790.222,
+  "tipo": "video",
+  "texto": "Si eres nórdico, imperial, bretón o guardia rojo, a unos cuatro. Y si eres orco, khajiita o argoniano, no se lo cree nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 790.222,
+  "t1": 796.212,
+  "tipo": "video",
+  "texto": "Hay que caminar, no correr. Sin armas, sin hechizos, y sin joyas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 796.212,
+  "t1": 805.16,
+  "tipo": "video",
+  "texto": "Y como a la fiesta no entras con tus cosas, la túnica se la tienes que dar antes a Malborn. Adentro hay otras dos, es verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 805.16,
+  "t1": 814.818,
+  "tipo": "video",
+  "texto": "Pero las traen puestas, y nadie se las quita para prestártelas. Un lagarto de dos metros, con capucha y cola. Y tú,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 814.818,
+  "t1": 821.811,
+  "tipo": "video",
+  "texto": "ofendido porque te miraron raro. Número seis. El antiguo pico nórdico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 821.811,
+  "t1": 829.643,
+  "tipo": "video",
+  "texto": "En Roca del Cuervo, Glover Mallory está furioso, porque su vecino Crescio le volvió a quitar el pico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 829.643,
+  "t1": 840.986,
+  "tipo": "video",
+  "texto": "Vas con Crescio, y te dice que seguro Glover se lo robó a los skaal. Vuelves con Glover, y te explica que no lo robó. Que lo cambió, por algunos artículos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 840.986,
+  "t1": 848.098,
+  "tipo": "video",
+  "texto": "Se lo devuelves, y te lo regala. Vale quinientas, así que muchos lo venden esa misma tarde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 848.098,
+  "t1": 857.098,
+  "tipo": "video",
+  "texto": "Y es el pico que saca el stalhrim, el hielo encantado de Solstheim. Sin él, todas las vetas de la isla son decoración.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 857.098,
+  "t1": 864.81,
+  "tipo": "video",
+  "texto": "En la aldea Skaal venden otro, pero ese ya lo pagas tú. Ahora, lo que casi nadie junta:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 864.81,
+  "t1": 875.786,
+  "tipo": "video",
+  "texto": "golpea la veta con el pico en la mano, y usa el grito Furia elemental. También acelera el trabajo. Crescio manda decir que ojalá se le caiga en el pie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 875.786,
+  "t1": 885.071,
+  "tipo": "video",
+  "texto": "Dos viejos peleados por un pico que ninguno compró. Número cinco. El hueso y la escama de dragón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 885.071,
+  "t1": 894.592,
+  "tipo": "video",
+  "texto": "El hueso vale quinientas, y la escama, doscientas cincuenta. Pesan muchísimo, así que los vendes todos para poder caminar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 894.592,
+  "t1": 901.112,
+  "tipo": "video",
+  "texto": "Guarda uno de cada. En el Templo del Refugio Celestial, después de reclutar a tres Cuchillas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 901.112,
+  "t1": 909.453,
+  "tipo": "video",
+  "texto": "y de la primera caza, Esbern te pide justo eso. Con ellos te prepara una poción. Y no cura nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 909.453,
+  "t1": 918.633,
+  "tipo": "video",
+  "texto": "Te la tomas una sola vez, y para siempre recibes veinticinco por ciento menos de daño de los dragones, cuerpo a cuerpo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 918.633,
+  "t1": 925.51,
+  "tipo": "video",
+  "texto": "Del aliento no te salva. Y aquí viene el segundo error. La poción vale doscientas cincuenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 925.51,
+  "t1": 934.542,
+  "tipo": "video",
+  "texto": "no dice nada espectacular, y hay quien también la vende. Héctor nos reclamó que por qué no le salió antes el video de las armaduras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 934.542,
+  "t1": 941.833,
+  "tipo": "video",
+  "texto": "que ya había perdido varias. Perdón, Héctor. Esta vez llegamos a tiempo: suelta ese hueso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 941.833,
+  "t1": 951.33,
+  "tipo": "video",
+  "texto": "Una poción de dragón molido, preparada por un viejo que vivía en una alcantarilla. Hasta el fondo. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 951.33,
+  "t1": 959.995,
+  "tipo": "video",
+  "texto": "Los modelos de perfección. En el Valle Olvidado hay gigantes de escarcha que cargan unas gemas enormes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 959.995,
+  "t1": 967.997,
+  "tipo": "video",
+  "texto": "Amatista, rubí, zafiro, esmeralda y diamante. Solo el diamante vale dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 967.997,
+  "t1": 977.313,
+  "tipo": "video",
+  "texto": "Parecen joyas caras, y son llaves. Hay un estrado donde las colocas, y cada una abre un portal distinto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 977.313,
+  "t1": 987.237,
+  "tipo": "video",
+  "texto": "El zafiro te lleva a una bóveda con tres cofres. La esmeralda, a un mirador escondido, con otro cofre, y un libro que se llama,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 987.237,
+  "t1": 994.582,
+  "tipo": "video",
+  "texto": "literalmente, Libro desconocido. Y el diamante abre una zona cerrada de la Grieta Glacial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 994.582,
+  "t1": 1001.267,
+  "tipo": "video",
+  "texto": "O sea que el más caro, el que más ganas da de vender, también es una puerta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1001.267,
+  "t1": 1012.22,
+  "tipo": "video",
+  "texto": "Gelebor juró proteger ese valle hasta el día de su muerte. Y tú vendiste las llaves, porque brillaban. Un momento, que faltan tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1012.22,
+  "t1": 1019.72,
+  "tipo": "video",
+  "texto": "Ya pasamos de nueve mil, camino de diez mil. Suscribirte vale cero monedas, no pesa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1019.72,
+  "t1": 1027.684,
+  "tipo": "video",
+  "texto": "y es lo único de este video que no le puedes vender a Belethor. Hazlo ahora, que después se te olvida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1027.684,
+  "t1": 1035.806,
+  "tipo": "video",
+  "texto": "Número tres. La raíz de jarrin. Vale diez monedas. Y hace doscientos puntos de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1035.806,
+  "t1": 1048.678,
+  "tipo": "video",
+  "texto": "Te la da Astrid, de la Hermandad Oscura, para el guiso del emperador. Solo crece en la isla de Stros M'Kai, y te da una. Ella misma te avisa que no se te ocurra probarla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1048.678,
+  "t1": 1055.238,
+  "tipo": "video",
+  "texto": "La cocinera, Gianna, sospecha poquísimo. Le dices que le eche una moneda de oro al guiso,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1055.238,
+  "t1": 1062.659,
+  "tipo": "video",
+  "texto": "y le parece delicioso. Le dices que polvo de vampiro, y resulta que tiene un poco a mano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1062.659,
+  "t1": 1071.84,
+  "tipo": "video",
+  "texto": "Ahora, lo que casi nadie prueba. No eches la raíz. La misión sigue igual. Y tú te quedas con ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1071.84,
+  "t1": 1081.0,
+  "tipo": "video",
+  "texto": "Mezclada con otros venenos, el daño se dispara, y la untas en el arma que más te guste. O la confundes con una hierba cualquiera,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1081.0,
+  "t1": 1089.798,
+  "tipo": "video",
+  "texto": "y se la dejas a un boticario por unas monedas. El veneno de un emperador, en el estante de las especias, junto al ajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1089.798,
+  "t1": 1097.266,
+  "tipo": "video",
+  "texto": "Alguien lo va a comprar para la sopa. Número dos. El colgante del Imperio Oriental.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1097.266,
+  "t1": 1105.206,
+  "tipo": "video",
+  "texto": "En Solstheim hay treinta y tres cajas fuertes, y en cada una, un colgante viejo. Vale veinticinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1105.206,
+  "t1": 1115.155,
+  "tipo": "video",
+  "texto": "Parece chatarra, y se va a la tienda con la chatarra. Fethis Alor, un comerciante de Roca del Cuervo, te paga quinientas por cada uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1115.155,
+  "t1": 1125.164,
+  "tipo": "video",
+  "texto": "Ya no los hacen, y él tiene un comprador. Treinta y tres, por quinientas. Dieciséis mil quinientas monedas, en baratijas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1125.164,
+  "t1": 1132.836,
+  "tipo": "video",
+  "texto": "Hay dos en la mina, uno en El Baluarte, otro en la mansión de Morvayn, y otro en casa del herrero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1132.836,
+  "t1": 1143.228,
+  "tipo": "video",
+  "texto": "Y hay uno en la casa del propio Fethis. Se lo sacas de su caja, sales a la calle, se lo ofreces, y te da quinientas monedas por su colgante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1143.228,
+  "t1": 1150.708,
+  "tipo": "video",
+  "texto": "Y todavía te felicita: dice que eres bastante útil, para ser alguien que no es de aquí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1150.708,
+  "t1": 1157.343,
+  "tipo": "video",
+  "texto": "Y el número uno. El Pergamino antiguo. Ya contamos que vale cero, y que Urag,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1157.343,
+  "t1": 1164.417,
+  "tipo": "video",
+  "texto": "el bibliotecario, te da dos mil por él. Lo que no contamos es la humillación que viene después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1164.417,
+  "t1": 1174.241,
+  "tipo": "video",
+  "texto": "Se lo ofreces, y cree que es una broma de Enthir. Luego lo ve, te paga, y te promete que te recordarán durante generaciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1174.241,
+  "t1": 1184.126,
+  "tipo": "video",
+  "texto": "Y un día empiezas Dawnguard, y lo necesitas otra vez. Vuelves a la biblioteca, y te recibe así: por fin has entrado en razón, ¿eh?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1184.126,
+  "t1": 1192.561,
+  "tipo": "video",
+  "texto": "Te pide cuatro mil. Te quejas, y te contesta que, si no te gusta, compres tus Pergaminos antiguos en otra parte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1192.561,
+  "t1": 1201.781,
+  "tipo": "video",
+  "texto": "Si lo convences, baja a tres mil. Y si eres el archimago, es decir, su jefe, le puedes ordenar que sean dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1201.781,
+  "t1": 1209.405,
+  "tipo": "video",
+  "texto": "Acepta, y se queja de que así no hay negocio que aguante. Piénsalo. Eres la máxima autoridad del Colegio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1209.405,
+  "t1": 1217.06,
+  "tipo": "video",
+  "texto": "el edificio es tuyo, y lo mejor que consigues es quedar a mano. El Gato Andino nos escribió desde la cordillera,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1217.06,
+  "t1": 1224.404,
+  "tipo": "video",
+  "texto": "y firma como archimago de los Andes. Un abrazo, Gato. A ti también te cobra dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1224.404,
+  "t1": 1234.659,
+  "tipo": "video",
+  "texto": "Ha sido un placer hacer negocios contigo, te dice al final. Y por una vez, un mercader dice la verdad. ¿Cuál de los veinte ya vendiste?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1234.659,
+  "t1": 1245.006,
+  "tipo": "video",
+  "texto": "Pon el número abajo. Los leo todos, y prometo reírme poco. Maximiliano se acaba de suscribir, y pregunta si soy pariente de Radio Yermo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1245.006,
+  "t1": 1252.767,
+  "tipo": "video",
+  "texto": "porque la voz es muy parecida. Gracias, Maximiliano. Somos familia. A él le tocó la bomba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1252.767,
+  "t1": 1259.275,
+  "tipo": "video",
+  "texto": "Es nuestro canal hermano, todo Fallout, y ahí también venden cosas que no deberían.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1259.275,
+  "t1": 1269.375,
+  "tipo": "video",
+  "texto": "Suscríbete. Y la próxima vez que Belethor te sonría, cierra la bolsa. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

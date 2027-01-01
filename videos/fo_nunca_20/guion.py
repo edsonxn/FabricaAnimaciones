@@ -222,7 +222,7 @@ ESCENAS = [
         "En un hotel en ruinas, el Statesman, hay un esqueleto, y junto a él una cinta. Habla un hombre. Mi queridísimo rayito de luna, dice. Perdón por haberte dejado así. Papá te quiere mucho. Adiós.",
         "No la abandonó. Estaba tratando de volver.",
         "Si no atas los cabos, esa cinta se queda contigo, y ella sigue enojada con un muerto. Si se la llevas, lo reconoce. Es su voz, dice. De verdad es él. Y te regala su metralleta, porque ya no la va a necesitar.",
-        "[deadpan] Se pasó la vida buscando tesoros. Y el suyo lo traías tú en la mochila.",
+        "[deadpan] Buscó tesoros toda su vida. Y el suyo lo traías tú en la mochila.",
     ]},
     {"id": "p3", "frases": [
         "Número tres. Poner el cuarto núcleo.",

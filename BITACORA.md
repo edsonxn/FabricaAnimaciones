@@ -501,3 +501,4 @@ Al terminar un video o sesión: actualiza `videos/<v>/ESTADO.md` (etapa + siguie
 - 1-ene-2027 12:24 · Nadie Lee la Misión: `novela_vancleef` (uDC679Exohc) PÚBLICO desde las 12:00 (comprobado por API) y prueba A/B «En curso…» en Studio.
 - 1-ene-2027 13:55 · Crónicas de Tamriel: `tes_desaparecidos` REPARADO (clips nítidos §R92, sin empujes §R94) = PqQ0CGxezRY, programado dom 3-ene-2027 12:07 CDMX con 5 miniaturas, pista EN, anuncios, pantalla final y A/B; cW67fin4xes queda privado sin fecha.
 - 1-ene-2027 14:33 · Expediente 141: `cod_armas_secretas` REPARADO (clips nítidos, corte directo) = M_fFx9_WRik, programado lun 4-ene-2027 13:00 CDMX; sustituye a hzxFDU2goyI (privado sin fecha, sin borrar).
+- 1-ene-2027 15:35 · Crónicas de Warcraft: `wow_atajos` REPARADO (fotos de 39 % a 5 %, corte directo) = 8nOXGqlcuXI, programado lun 4-ene-2027 9:00 CDMX; sustituye a 7dxNNa8Tuds (privado sin fecha, sin borrar).

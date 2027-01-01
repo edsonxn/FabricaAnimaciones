@@ -113,3 +113,71 @@ PLAN["p12_3"] = [_f("guiver_b", 2.2, 6, "el guiverno"), _f("grifo", 4, 7.3, "el 
 PLAN["p9_4"] = [_f("auber", 1, 4, "Auberdine, en Kalimdor")]; PLAN["p2_4"].insert(3, _b("042", .5, 3.5, "Cuna del Invierno, entre los pinos"))
 _cambia("cierre_0", ("FOTO_grifo_b", 4), [_f("grifo_b", 3.5, 6, "el grifo")]); PLAN["cierre_0"].append((VA, 218.3, 221.8, "los dos barcos en sus muelles: el pasillo"))
 PLAN["cierre_1"].insert(1, _f("grifo_c", 0, 4, "el jinete del grifo")); ANCLAS["cierre_1"] = {3: "aprende el camino"}
+
+# ---- 1-ene 12:40 (§R92): clips reales en lugar de fotos. Guiverno, Maraudon y Gnomeregan traen franjas negras: solo se recortan ellas
+GV, FA = "G6Y5vRFKM4k", "T9yfN-4dIo8"; _CG = (.128, .1285, .872, .8715); _CL = (.145, .1445, .855, .8525)
+def _g(a, b, ve): return (GV, a, b, ve, _CG)
+def _ma(a, b, ve): return (MA, a, b, "Maraudon: " + ve, _CL)
+def _gn(a, b, ve): return (GN, a, b, "Gnomeregan: " + ve, _CL)
+_REAL = {
+ "gancho_1": ([(FA, 50.5, 54.4, "de fantasma, sobre la cadena de Roca Negra"), (FA, 68.2, 71.5, "de fantasma, en la tumba de Forjador")], {}),
+ "p12_0": ([_g(13, 16.9, "vuelo de ruta en guiverno"), _g(20, 23.9, "el guiverno, sobre la sabana")], None),
+ "p12_2": ([_g(28, 31.9, "el guiverno, entre las palmeras"), _g(36, 39.9, "el guiverno, sobre el río")], None),
+ "p12_3": ([_g(43, 46.9, "el guiverno, junto a la montaña"), _g(50, 53.9, "el guiverno, entre las torres"), _f("grifo", 4, 7.3, "el grifo"), _g(62, 65.9, "el guiverno llega a la ciudad")], {3: "El grifo sí"}),
+ "p9_1": ([(CO, 100, 103.9, "a bordo del barco de la Alianza"), (CO, 107, 109.2, "la orilla, desde el barco"), (CO, 110.5, 114, "los pasajeros en cubierta"), (CO, 116.5, 119.9, "el barco, mar adentro")], {2: "Este es solo"}),
+ "p9_3": ([(CO, 150.5, 154.4, "el barco de la Alianza, lleno"), (CO, 160, 163.9, "los acantilados, desde el barco")], None),
+ "p9_4": ([(CO, 168.5, 172, "el barco sigue su ruta")], None),
+ "p7_0": ([_gn(40.4, 44.4, "el pasillo de la entrada"), _gn(48.6, 50.4, "las pasarelas")], {}),
+ "p7_1": ([_gn(117.3, 121, "el Electrocutor 6000, en plena pelea"), _gn(121.6, 125.4, "la sala del jefe")], None),
+ "p7_3": ([_gn(90, 93.2, "los dormitorios"), _gn(52.2, 56.1, "el túnel de los engranes"), _gn(105.4, 109.2, "la sala de lanzamiento")], None),
+ "p7_4": ([_gn(79.6, 83.5, "pasillo tras pasillo"), _gn(83.6, 87.4, "pasillo tras pasillo"), _gn(133.2, 136.6, "las rampas")], None),
+ "p5_0": ([_ma(178.8, 182.6, "los cristales morados"), _ma(182.8, 185, "la cueva de los cristales")], None),
+ "p5_1": ([_ma(194.5, 198.4, "el túnel"), _ma(276.6, 280.5, "las aguas del fondo"), _ma(284.6, 288.2, "la cascada, camino a Theradras")], {2: "la princesa"}),
+ "p5_2": ([_ma(206.5, 210.4, "los enemigos del camino"), _ma(214.5, 218.4, "las ruinas"), _ma(220, 223.9, "la sala morada"), _ma(228, 230.4, "el grupo sigue")], {3: "Luego ayudas"}),
+ "p5_4": ([_ma(232.5, 236.4, "el grupo, peleando"), _ma(240, 243.9, "el grupo cruza el agua"), _ma(250, 253.9, "el grupo en la roca")], None),
+ "p6_1": ([(FA, 40, 43.9, "el portón de la Montaña Roca Negra, de fantasma"), (FA, 63, 66.9, "la tumba de Forjador, de fantasma"), (OI, 13, 16.9, "dentro de la Montaña Roca Negra")], None),
+ "p2_0": ([(FA, 45, 48.9, "de fantasma, todo gris"), (FA, 55, 58.9, "de fantasma, sobre la cadena")], None),
+ "p1_2": ([(VA, 88, 91.4, "las torres de Valanaar en el aire"), (VA, 69.7, 72, "el barco, junto a las terrazas de Valanaar"), (DA, 83, 86.9, "el barco llega al muelle de Dalaran"), (VA, 123.2, 126.4, "el letrero de Mulgore: llega el barco")], {3: "El del muelle este", 4: "oeste va a Mulgore"}),
+ "p1_4": ([(DA, 92.5, 96.4, "sube al barco en Dalaran"), (VA, 80.5, 83.5, "el barco entra a Valanaar"), (VA, 231.6, 234.9, "cruza el muelle hacia el otro barco"), (VA, 142, 145.9, "el siguiente barco, ya sobre Mulgore")], {2: "Bajas en la isla", 3: "Cruzas", 4: "el siguiente barco"}),
+}
+def _pon(D):
+    for k, (L, an) in D.items():
+        PLAN[k] = L
+        if an is not None: ANCLAS[k] = an
+        elif k in ANCLAS: del ANCLAS[k]
+_pon(_REAL)
+
+# segunda vuelta (1-ene 12:50): lo que ya estaba bajado y era mejor que una foto (en BANDA_010/124 el jugador es un fantasma dentro de Roca Negra)
+B26, B43, B10, B124, B136 = "BANDA_026", "BANDA_043", "BANDA_010", "BANDA_124", "BANDA_136"
+PLAN["gancho_1"] += [(B136, .3, 4.2, "un fantasma ante las puertas de Roca Negra")]
+PLAN["p2_0"] += [(FA, 59, 61.9, "de fantasma, por la cadena de Roca Negra")]
+PLAN["p5_1"].insert(0, _ma(190.7, 194.4, "la bajada")); ANCLAS["p5_1"] = {3: "la princesa"}
+PLAN["p5_4"].append(_ma(254.1, 257.9, "el grupo sigue bajando"))
+PLAN["p7_4"].append(_gn(125.5, 127.4, "otro pasillo"))
+PLAN["p2_2"] = [(B10, 1.2, 5, "un espíritu corre por Roca Negra"), (B124, .3, 3.9, "un espíritu, dentro de la mazmorra"), (B43, 5, 8.9, "la nieve de Cuna del Invierno"), (B26, 4.6, 8.5, "Cuna del Invierno, de noche")]
+PLAN["cierre_0"] = [_g(70, 72.4, "un vuelo de ruta"), _f("piedra_b", 4, 6, "la piedra de encuentro"), (CO, 172.1, 174.6, "el barco de la Alianza"), _gn(109.3, 111, "la sala de Gnomeregan"), (FA, 72, 74, "de fantasma"), (VA, 118, 119.8, "la isla Zephras: las columnas"), (VA, 218.3, 221.8, "los dos barcos en sus muelles: el pasillo")]
+ANCLAS["cierre_0"] = {2: "un brujo", 3: "un barco", 4: "dos llaves", 5: "dos fantasmas", 6: "y una isla"}
+PLAN["cierre_1"] = [_g(74, 77.9, "vuelo de ruta"), _g(79.5, 83.4, "el guiverno, sobre la ciudad"), (VA, 133.2, 137, "el barco sobre Mulgore"), (VA, 171.6, 175, "el barco llega al muelle")]
+
+# tercera vuelta (1-ene 13:05): hojas miradas. Fuera pantallas de carga, zooms de chat y círculos dibujados; Maraudon se corre a la izquierda
+# para no cortar el minimapa; entran Tanaris (TA), Vista Eterna (HY) y los Claros del Río (CR), recién bajados
+_CL2 = (.115, .1445, .825, .8525)
+def _m2(a, b, ve): return (MA, a, b, "Maraudon: " + ve, _CL2)
+for _k in ("p5_0", "p5_1", "p5_2", "p5_4"): PLAN[_k] = [(x[0], x[1], x[2], x[3], _CL2) if x[0] == MA else x for x in PLAN[_k]]
+PLAN["p5_1"][0] = _m2(263.3, 267, "el grupo baja"); PLAN["p5_2"][2] = _m2(221.7, 225.6, "la sala morada")
+PLAN["p7_0"] = [_gn(41.7, 44.5, "el pasillo de la entrada"), _gn(48.6, 51.6, "las pasarelas")]
+PLAN["p7_1"] = [_gn(117.3, 121, "el Electrocutor 6000, en plena pelea"), _gn(127.6, 131.4, "los pasillos, en combate")]
+PLAN["p7_3"] = [_gn(90, 93.2, "los dormitorios"), _gn(52.2, 54.4, "el túnel de los engranes"), _gn(68.2, 70.1, "una pelea en la caverna"), _gn(105.4, 109.2, "la sala de lanzamiento")]
+PLAN["p3_1"] = [(OR, 38.5, 41.8, "sale del taller de ingeniería"), (HY, 101.3, 105.2, "Vista Eterna, pueblo goblin"), (TA, 100.7, 104.6, "el barco goblin, frente a Tanaris"), (HY, 126.6, 130.5, "las casas de Vista Eterna")]
+PLAN["p3_2"] = [_f("gadget", 0, 4, "Gadgetzan desde arriba"), (TA, 96.7, 100.6, "la costa de Tanaris, desde el barco"), (L2, 12, 15.5, "entra a Vista Eterna"), (L2, 15.6, 17.9, "dentro de Vista Eterna"), (TA, 82.2, 85.7, "la costa de Tanaris"), (TA, 53, 56, "en la cubierta del barco")]
+PLAN["p3_3"] = [(L2, 18, 20.4, "los puestos de Vista Eterna"), (HY, 105.3, 109.2, "la puerta de Vista Eterna"), (L2, 39.3, 42.4, "las calles de Vista Eterna"), (L2, 20.5, 22.4, "los puestos de Vista Eterna, de cerca")]
+PLAN["p3_4"] = [(HY, 109.3, 113.1, "sale a Cuna del Invierno"), (HY, 140.8, 144.5, "las calles de Vista Eterna, montado"), (HY, 151.5, 154.5, "Vista Eterna, con las bolsas abiertas")]
+PLAN["p8_0"] = [(CR, .3, 4.2, "el camino de Crestagrana"), (CR, 33.5, 37.4, "entra a los Claros del Río"), (CR, 48.5, 52.4, "los Claros del Río"), (CR, 54, 57.9, "los Claros del Río, por el camino")]
+PLAN["p8_2"] = [("L:wow_premios_ocultos/scene-020", 1, 3.9, "la playa de Tanaris, al mar"), (TA, 46.2, 50.1, "el barco llega al muelle")]
+PLAN["cierre_0"][3] = _gn(66.2, 67.9, "la caverna"); PLAN["cierre_0"][5] = (VA, 116.9, 118.7, "la isla Zephras: las columnas")
+# 1-ene 13:10, tras mirar las hojas: óvalo verde, ventana de talentos y cubierta del barco repetida
+PLAN["p5_1"][0] = _m2(264.7, 267.9, "el grupo baja"); PLAN["p3_4"][1] = (HY, 142.5, 145.6, "las calles de Vista Eterna, montado")
+PLAN["p3_1"][2] = (TA, 56.2, 59, "el barco llega a la costa de Tanaris")
+# ---- 1-ene 13:30: un segundo menos de foto de Gadgetzan (tope 5 %, R92)
+_cambia("p3_2", ("FOTO_gadget", 0), [_f("gadget", 0, 2.6, "Gadgetzan desde arriba"), ("V_vp_xNu2tI", 92.5, 93.9, "la costa de Tanaris, al llegar")])
+ANCLAS["p3_2"] = {4: 'El otro es', 6: 'Sí, el primero'}

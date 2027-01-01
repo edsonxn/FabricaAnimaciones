@@ -1,0 +1,730 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.29,
+  "tipo": "video",
+  "texto": "En World of Warcraft Forever hay un sitio donde cambias de continente caminando. Te bajas de un barco volador, cruzas de un muelle a otro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.29,
+  "t1": 19.408,
+  "tipo": "video",
+  "texto": "y el siguiente te deja del otro lado del mundo. Hay una llave que te ahorra media mazmorra, y para conseguirla tienes que estar muerto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 19.408,
+  "t1": 25.329,
+  "tipo": "video",
+  "texto": "Y hay un abalorio que te lleva a Tanaris sin haber tocado un barco en tu vida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.329,
+  "t1": 36.585,
+  "tipo": "video",
+  "texto": "Los creadores del juego hicieron el viaje largo a propósito. Dicen que el camino es parte de la aventura. Se nota que ellos no van tarde a la mazmorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.585,
+  "t1": 42.625,
+  "tipo": "video",
+  "texto": "Estos son doce atajos para saltarte ese camino. Casi todos sirven para las dos facciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.625,
+  "t1": 50.725,
+  "tipo": "video",
+  "texto": "Y el primero lo puedes tener hoy mismo. Número doce: Volador frecuente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.725,
+  "t1": 62.847,
+  "tipo": "video",
+  "texto": "Es un talento de Legado, así que no depende de tu clase. Todas las rutas de vuelo te cuestan la mitad. Y además, la montura vuela un veinte por ciento más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 62.847,
+  "t1": 67.547,
+  "tipo": "video",
+  "texto": "El descuento es lo que todos leen. La velocidad es lo que vale.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.547,
+  "t1": 76.739,
+  "tipo": "video",
+  "texto": "Piensa cuántas veces vas a volar en una semana, y quítale una parte a cada viaje. Es el único atajo de la lista que funciona solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.739,
+  "t1": 87.93,
+  "tipo": "video",
+  "texto": "Lo tomas una vez, y no vuelves a pensar en él. El grifo sí. El grifo ahora trabaja más rápido y cobra la mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.93,
+  "t1": 94.482,
+  "tipo": "video",
+  "texto": "Número once: el brujo. Y esto va para quien viene de otras versiones del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.482,
+  "t1": 102.692,
+  "tipo": "video",
+  "texto": "Afuera de las mazmorras hay unas piedras de encuentro. Las ves, te acercas, haces clic, y no invocan a nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.692,
+  "t1": 111.37,
+  "tipo": "video",
+  "texto": "En Forever están de adorno. Quien sí te trae es un brujo de nivel veinte o más. Gasta un fragmento de alma,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.37,
+  "t1": 120.314,
+  "tipo": "video",
+  "texto": "abre el portal, y dos compañeros le ayudan a sostenerlo. Así que, para armar un grupo, no busques primero al tanque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.314,
+  "t1": 128.101,
+  "tipo": "video",
+  "texto": "Busca tres personas que ya estén en la puerta, y que una sea brujo. Los demás llegan solos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.101,
+  "t1": 140.43,
+  "tipo": "video",
+  "texto": "Saimon nos mandó un abrazo desde Brasil. Gracias, Saimon. Es la invocación más larga que hemos recibido, y no gastó ni un fragmento de alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 140.43,
+  "t1": 145.204,
+  "tipo": "video",
+  "texto": "Número diez: La Garganta de Fuego, sin llave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.204,
+  "t1": 157.098,
+  "tipo": "video",
+  "texto": "Casi todos conocen la entrada de Loch Modan. Tiene una reja. Y esa reja te pide una llave que solo consigue la Alianza, o un pícaro que sepa abrir cerraduras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 157.098,
+  "t1": 162.758,
+  "tipo": "video",
+  "texto": "Pero hay otra manera, y está abierta todo el día. En las Tierras Inhóspitas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.758,
+  "t1": 170.031,
+  "tipo": "video",
+  "texto": "vete hasta el borde oeste, al sur de Kargath. Ahí hay un paso estrecho entre las rocas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.031,
+  "t1": 180.705,
+  "tipo": "video",
+  "texto": "Lo cruzas, y ya estás en la Garganta. Sin llave, sin pícaro y sin pedir permiso. Sirve para las dos facciones. La reja se queda ahí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.705,
+  "t1": 187.802,
+  "tipo": "video",
+  "texto": "cerrada, cuidando una zona que tiene la puerta de atrás abierta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 187.802,
+  "t1": 196.402,
+  "tipo": "video",
+  "texto": "Número nueve. Jorge nos reclamó que aquí casi todo es exclusivo de la Horda, y casi nada de la Alianza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.402,
+  "t1": 205.903,
+  "tipo": "video",
+  "texto": "Jorge, tienes razón, y lo arreglamos hoy. Este es solo para la Alianza. Es un barco que va en sentido contrario al que tú necesitas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.903,
+  "t1": 214.353,
+  "tipo": "video",
+  "texto": "Sale del puerto de Menethil, para en Costasur, sigue a Auberdine, y regresa a Menethil. Siempre en ese orden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.353,
+  "t1": 224.355,
+  "tipo": "video",
+  "texto": "Nunca al revés. De Menethil a Costasur es una sola parada, y te ahorras cruzar a pie los Humedales y las Tierras Altas de Arathi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.355,
+  "t1": 232.79,
+  "tipo": "video",
+  "texto": "Pero de Costasur a Menethil no hay regreso directo. Te lleva primero a Auberdine. En otro continente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.79,
+  "t1": 239.74,
+  "tipo": "video",
+  "texto": "Así que el atajo es este: mira hacia dónde gira el barco antes de subirte. Quien no lo sabe,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.74,
+  "t1": 250.17,
+  "tipo": "video",
+  "texto": "sale a comprar pan a la esquina, y vuelve por Kalimdor. Número ocho, para las dos facciones: los Claros del Río.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.17,
+  "t1": 257.782,
+  "tipo": "video",
+  "texto": "Casi todo el mundo los trata como una zona para hacer misiones. Míralos como un cruce de caminos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.782,
+  "t1": 268.287,
+  "tipo": "video",
+  "texto": "Tocan cuatro zonas a la vez. Las Montañas Crestagrana, las Tierras Inhóspitas, el Pantano de las Penas y las Estepas Ardientes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.287,
+  "t1": 274.367,
+  "tipo": "video",
+  "texto": "Y además hay un barco que llega desde Tanaris. O sea que terminas tus misiones en el desierto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.367,
+  "t1": 285.119,
+  "tipo": "video",
+  "texto": "te subes, y bajas en medio de los Reinos del Este, con cuatro zonas a un lado. Antes, para ir de una a otra, había que rodear media montaña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.119,
+  "t1": 292.052,
+  "tipo": "video",
+  "texto": "Ahora atraviesas un río. vanfors nos escribió, en ruso, que casi todos los",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.052,
+  "t1": 300.292,
+  "tipo": "video",
+  "texto": "objetos de la otra lista los encontró así, vagando por el mundo. Gracias, vanfors. Este video es para los demás:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.292,
+  "t1": 310.216,
+  "tipo": "video",
+  "texto": "los que se pierden y no encuentran nada. Número siete: la Llave de taller, para Gnomeregan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 310.216,
+  "t1": 318.202,
+  "tipo": "video",
+  "texto": "La suelta el Electrocutor seis mil, uno de los jefes de adentro. Cae más o menos dos de cada tres veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.202,
+  "t1": 325.392,
+  "tipo": "video",
+  "texto": "Con ella abres la puerta de atrás, y entras directo a la mitad de la mazmorra. Te saltas toda la primera parte,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.392,
+  "t1": 334.869,
+  "tipo": "video",
+  "texto": "que es donde los grupos se pierden, se caen, y se pelean por quién conocía el camino. Si alguien del grupo ya la tiene, entran todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.869,
+  "t1": 342.495,
+  "tipo": "video",
+  "texto": "Pregunta antes de empezar. Es la única vez que «¿alguien trae llave?» no es una pregunta tonta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.495,
+  "t1": 350.415,
+  "tipo": "video",
+  "texto": "Y la primera vez, pues sí, te toca el recorrido completo. Para tener el atajo, antes hay que sufrir el camino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.415,
+  "t1": 362.521,
+  "tipo": "video",
+  "texto": "Como casi todo en esta mazmorra. Número seis: la Llave de Forjatiniebla. Es la llave maestra de Profundidades de Roca Negra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.521,
+  "t1": 370.556,
+  "tipo": "video",
+  "texto": "Y quien te la da no habla con los vivos. Se llama Franclorn Forjador, y es un fantasma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.556,
+  "t1": 376.464,
+  "tipo": "video",
+  "texto": "Está dentro de la Montaña Roca Negra. Si llegas vivo, no te dice nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 376.464,
+  "t1": 385.423,
+  "tipo": "video",
+  "texto": "Tienes que morirte cerca, y volver a buscarlo en forma de espíritu. Entonces sí te habla, y te ofrece la misión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.423,
+  "t1": 397.23,
+  "tipo": "video",
+  "texto": "Te manda a matar a Finoso Virunegro, y a recuperar un martillo que se llama Ferrovil. A cambio, la llave. Con ella abres las puertas que separan media mazmorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 397.23,
+  "t1": 403.63,
+  "tipo": "video",
+  "texto": "Arnoldo nos contó que va a jugar en modo Extremo, con un paladín humano. Con miedo, dice,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.63,
+  "t1": 415.43,
+  "tipo": "video",
+  "texto": "pero sin aburrirse. Arnoldo, gracias por escribir. Y sáltate este número. En Extremo, este atajo se usa una sola vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 415.43,
+  "t1": 420.299,
+  "tipo": "video",
+  "texto": "Número cinco: el Cetro de Celebras, para Maraudon.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.299,
+  "t1": 428.988,
+  "tipo": "video",
+  "texto": "Maraudon es enorme. Y lo que casi todos quieren está hasta el fondo, donde vive la princesa Theradras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 428.988,
+  "t1": 436.128,
+  "tipo": "video",
+  "texto": "El cetro se arma con dos piezas, la vara y el diamante, y las dos salen dentro de la mazmorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 436.128,
+  "t1": 447.517,
+  "tipo": "video",
+  "texto": "Luego ayudas a Celebras el Redimido a juntarlas, y te lo quedas. A partir de ahí, abres un portal, y apareces en las Cascadas del Canto de la Tierra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.517,
+  "t1": 456.075,
+  "tipo": "video",
+  "texto": "Del otro lado de todo lo que no querías caminar. Y no es solo para ti. El portal lo usa el grupo entero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.075,
+  "t1": 465.371,
+  "tipo": "video",
+  "texto": "Por eso, quien tiene el cetro nunca pasa mucho rato buscando grupo. El grupo lo busca a él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.371,
+  "t1": 472.951,
+  "tipo": "video",
+  "texto": "Número cuatro, solo para la Horda: el Transpondedor goblin. Un teletransporte desde Bahía del Botín,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.951,
+  "t1": 482.415,
+  "tipo": "video",
+  "texto": "hasta la entrada de Gnomeregan. Sin él, para un orco, llegar a esa mazmorra es cruzar tierra de enanos con cara de turista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.415,
+  "t1": 490.435,
+  "tipo": "video",
+  "texto": "Se empieza en Orgrimmar, desde el nivel veinticinco. Habla con Nogg, y acepta la misión de las guerras de la plataforma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.435,
+  "t1": 497.816,
+  "tipo": "video",
+  "texto": "No hace falta terminarla. Con tenerla basta. Después habla con Sovik, que está ahí junto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 497.816,
+  "t1": 504.778,
+  "tipo": "video",
+  "texto": "Él te manda con Scooty, el ingeniero jefe, en Bahía del Botín. Y Scooty te da el aparato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 504.778,
+  "t1": 513.469,
+  "tipo": "video",
+  "texto": "Un aviso: cada quien necesita el suyo. Si solo lo trae uno, se va solo. Y no te pide ser ingeniero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 513.469,
+  "t1": 522.93,
+  "tipo": "video",
+  "texto": "Te subes a la plataforma, y confías en un goblin. Que, bien pensado, da más miedo que Gnomeregan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 522.93,
+  "t1": 530.456,
+  "tipo": "video",
+  "texto": "Número tres, desde el nivel cincuenta y cinco y para cualquier clase. Este es nuevo de Forever.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 530.456,
+  "t1": 541.216,
+  "tipo": "video",
+  "texto": "Los ingenieros siempre han tenido sus propios teletransportes, y siempre los han presumido. Pues en Forever hay dos abalorios de esos que ya puede usar cualquiera,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.216,
+  "t1": 549.42,
+  "tipo": "video",
+  "texto": "aunque no sepa ni apretar un tornillo. Uno se llama Transportador de campo para tontos, y te lleva a Gadgetzan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.42,
+  "t1": 557.4,
+  "tipo": "video",
+  "texto": "El otro es el Desgarrador de emergencia, y te lleva a Vista Eterna. Sí, el primero se llama así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 557.4,
+  "t1": 567.826,
+  "tipo": "video",
+  "texto": "Es la manera en que un ingeniero te dice: de nada. Se buscan en la subasta. Tienen tres cargas, y hay que esperar cuatro horas entre una y otra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.826,
+  "t1": 575.573,
+  "tipo": "video",
+  "texto": "Úsalos para cuando ya gastaste tu piedra de hogar. La última vez que miramos, andaban por los veintitantos oros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.573,
+  "t1": 583.791,
+  "tipo": "video",
+  "texto": "Y casi nadie en el nivel sesenta los llevaba puestos. Y como jano nos corrigió que la bolsa roja, la de la otra lista,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.791,
+  "t1": 593.33,
+  "tipo": "video",
+  "texto": "pide nivel cincuenta y cinco, lo digo despacio. Este abalorio pide nivel cincuenta y cinco. La bolsa roja, también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.33,
+  "t1": 602.93,
+  "tipo": "video",
+  "texto": "Lo dijimos en aquel video, jano, y fue lo primero que dijimos de la bolsa. Pero nunca sobra que alguien lo repita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.93,
+  "t1": 612.226,
+  "tipo": "video",
+  "texto": "Número dos. El atajo más raro de todos, porque lo maneja un muerto, y solo le sirve a otro muerto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.226,
+  "t1": 618.616,
+  "tipo": "video",
+  "texto": "Las Cavernas del Túmulo son una banda con dos entradas. Una está en Cuna del Invierno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.616,
+  "t1": 627.146,
+  "tipo": "video",
+  "texto": "La otra, en el Monte Hyjal. Si tu grupo muere adentro, los espíritus tienen que correr de regreso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.146,
+  "t1": 633.637,
+  "tipo": "video",
+  "texto": "Pero ahora, cerca de la entrada de Cuna del Invierno, hay un guardián fantasma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 633.637,
+  "t1": 643.594,
+  "tipo": "video",
+  "texto": "Hablas con él, siendo espíritu, y te manda directo a la entrada de Hyjal. Sin cruzar la nieve. Llegó en un parche, sin hacer ruido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 643.594,
+  "t1": 655.43,
+  "tipo": "video",
+  "texto": "Así que en cada banda hay dos clases de jugadores: los que hablan con el fantasma, y los que llegan cuando ya repartieron la comida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.43,
+  "t1": 661.222,
+  "tipo": "video",
+  "texto": "Y número uno, para las dos facciones: el puente de la Isla Zephras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 661.222,
+  "t1": 670.937,
+  "tipo": "video",
+  "texto": "Zephras es la isla donde empiezan los cielonatos. Casi todos creen que, si no eres uno de ellos, ahí no hay nada para ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.937,
+  "t1": 679.767,
+  "tipo": "video",
+  "texto": "Pero en su pueblo, Valanaar, paran dos barcos voladores. El del muelle este viene de Dalaran, en las Montañas de Alterac.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 679.767,
+  "t1": 686.992,
+  "tipo": "video",
+  "texto": "El del muelle oeste va a Mulgore. Lee otra vez el mapa. Uno está en los Reinos del Este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 686.992,
+  "t1": 694.047,
+  "tipo": "video",
+  "texto": "El otro está en Kalimdor. Y entre los dos, lo único que hay es una caminata por el pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 694.047,
+  "t1": 703.047,
+  "tipo": "video",
+  "texto": "Te subes en Dalaran. Bajas en la isla. Cruzas de un muelle al otro. Y el siguiente barco te deja en el otro continente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 703.047,
+  "t1": 713.852,
+  "tipo": "video",
+  "texto": "Funciona en los dos sentidos, y con cualquier raza. Y los barcos pasan cada pocos minutos. Una advertencia. El barco acepta a los dos bandos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.852,
+  "t1": 723.358,
+  "tipo": "video",
+  "texto": "Los guardias que te esperan abajo no prometieron nada. Si eres de la Alianza y te bajas en Mulgore, no te quedes a saludar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.358,
+  "t1": 728.998,
+  "tipo": "video",
+  "texto": "Durante años, cambiar de continente fue elegir un puerto, y esperar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.998,
+  "t1": 737.84,
+  "tipo": "video",
+  "texto": "Ahora hay un pueblo a la mitad del cielo, y casi todos lo ven como una zona de principiantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 737.84,
+  "t1": 749.881,
+  "tipo": "video",
+  "texto": "Doce atajos: un talento, un brujo, un barco testarudo, dos llaves, dos fantasmas, y una isla que en realidad es un pasillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.881,
+  "t1": 755.101,
+  "tipo": "video",
+  "texto": "Si solo te vas a quedar con uno, que sea Volador frecuente, porque trabaja desde hoy.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 755.101,
+  "t1": 764.55,
+  "tipo": "video",
+  "texto": "Y si te quedas con dos, aprende el camino de Zephras. Dime cuál no conocías. Y si tú tienes uno que no salió, escríbelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 764.55,
+  "t1": 773.45,
+  "tipo": "video",
+  "texto": "Los mejores van en la próxima lista. Con lo que te vas a ahorrar en viajes, tienes tiempo para los diez premios ocultos. Te los dejo aquí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 773.45,
+  "t1": 781.875,
+  "tipo": "video",
+  "texto": "Suscríbete, y nos vemos en la próxima crónica. Nos vemos en Azeroth.",
+  "clip_s": 8
+ }
+]

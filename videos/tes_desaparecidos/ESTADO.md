@@ -74,3 +74,7 @@
 - 31-dic 20:27 `at_p6` (478,0-515,4 s) escrita, en la fila para cuadros; `at_intro` diseñada en reserva. `_QUITA` ya trae las dos (mis efectos se van solos al existir el mp4). Cartel 6 «Falta en: su granja» es CORRECTO (UESP, diálogo de Christer: «left the farm on errands and never came back»); él está dentro de Guardia Brumosa.
 
 - 31-dic 21:02: p6 (Fjola) ya va con gameplay real (bdmUKclM9TE: Christer, torre, «Bandit Leader», «Fjola's Wedding Band Added»), revisado en previews/p6_medios.jpg; respaldo del plan _plan_clips.bak31b.py. 110 de 111 beats; falta scene-001 (Helgen).
+
+- 31-dic 21:19: voz EN revisada con Whisper (99 frases): inglés; las 8 alarmas (p5_0 p6_0 p8_0 p9_0 p10_0 p11_0 p15_0) son nombres propios sueltos, falsas alarmas. Falta mezclarla tras la mezcla en español.
+
+- 31-dic 21:27: p14 redibujada puesta (mp4+_sfx+anclas de v2; la vieja en atlas/salida/v1/). Faltan p13 p12 p11 p6. Pedida at_intro (0-7,6 s) porque scene-001 no baja.

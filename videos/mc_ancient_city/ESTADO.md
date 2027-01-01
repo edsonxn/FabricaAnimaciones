@@ -70,3 +70,5 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - 31-dic 21:19: 74/74 beats con clip, promesas miradas ✔ (previews/prom_a.jpg, prom_b.jpg); youtube.json rehecho con 3 miniaturas A/B (atlas_a «LOOK BELOW»). Falta imagen de la mansión (413,6-419,4). En la fila: fx -> mezcla -> niveles -> hoja (_mezcla.log). Sigue: chequeo, MASTER, mezcla ES, subir.
 
 - 31-dic 21:25: 48 sonidos 3D tapaban la voz: bajados con _bajas.json (factor por sonido) y a mano sensor/ocho_notas/portal_abre; las demo_* SÍ se oyen (fx_voz.wav, -14 a -20 dB en final). Mezcla nueva + chequeo en la fila (_mezcla2.log); hoja fx en _hojafx.log.
+
+- 31-dic 21:30: hoja fx (previews/fx_01-04.jpg) mirada ✔; «SOUND KILLS YOU» (474 s) bajado a y=.5 porque chocaba con RECREATION.

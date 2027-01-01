@@ -246,7 +246,7 @@ FX = [
     mc(MC.captura(_WIKI("MCD2_titulo_shirrako.png", 1.15), ojos=False, x=.77, y=.26, ancho=760), "It was in another game", ("Minecraft Dungeons Two|fin", .5), [], "foto dungeons ii"),   # 31-dic: el juego real, sobre T13
     mc(C.notas(y=.84, paso=.26), "a row of eight note blocks", ("the portal wakes up|fin", .3), ["from red to purple"], "ocho notas"),
     mc(T_("THE KEY WAS A SONG", None, y=.08, color=MC.AMARILLO, esc=11), "the key was a song", ("the key was a song|fin", .7), [], "titulo cancion"),
-    mc(T_("SOUND KILLS YOU", "and it's the only way out", y=.33, esc=11), "And sound is also", ("the only way out|fin", -.6), [], "titulo sonido"),
+    mc(T_("SOUND KILLS YOU", "and it's the only way out", y=.5, esc=11), "And sound is also", ("the only way out|fin", -.6), [], "titulo sonido"),
     mc(MC.captura(_WIKI("MCD2_Sift_ambience_1.png"), ojos=False, x=.5, y=.49, ancho=900), "there's a whole dimension", ("where sculk comes from|fin", .4), [], "foto del sift"),   # 31-dic: captura oficial, sobre la recreación de T13
     mc(T_("THE SIFT", "where sculk comes from", y=.08, color=MC.AMARILLO, esc=13), "It's called the Sift", ("where sculk comes from|fin", .4), [], "titulo sift"),
     # ---- nombre

@@ -1,8 +1,8 @@
 # 15 DESAPARECIDOS de Skyrim que NUNCA fuiste a buscar — ESTADO
 - canal: cronicas_tamriel · dom 3-ene-2027 12:07 CDMX (18:07Z); límite del MASTER: sáb 2 en la noche, si no lun 4
 - estilo: secuencia yt § Tamriel → docs/estilo_secuencia_yt.md; Atlas 20-30 % al inicio
-- etapa: guion ✔ · voz ✔ 99/99 · tiempos ✔ (845,6 s) · efectos ✔ 103 colocados y mirados en su cuadro final · música ✔ · clips y tomas 3D en curso (31-dic 14:50)
-- siguiente: clips → tomas Atlas (gancho + 15, 14, 13, 11/10, 8) → `_QUITA` de efectos.py → miniaturas → MASTER
+- etapa: TERMINADO ✔ · SUBIDO 31-dic 23:22 `https://youtu.be/cW67fin4xes`, se publica dom 3-ene 12:07 CDMX · miniaturas ×5 ✔ · pista EN ✔ · anuncios + mid-roll ✔ · pantalla final ✔ · A/B armada
+- siguiente: dom 3-ene 12:07 comprobar público, A/B «En curso» y pista EN «Publicados»; proponer comentario fijado
 
 ## En curso
 **CLIPS Y PEGATINAS (subagente, 31-dic 20:05) — ◐ 87 de 99 frases con clip visto (5 son solo fondo bajo tarjeta o pegatina: p11_4, p7_4, p6_4, p5_4, p5_3) · 94 de 111 beats en `medios/`, 5 a medias, 12 sin nada.** `colocar` deja como hueco la frase que repetiría > 2 s (4 s si es fondo); `colocar todo` la acepta.
@@ -85,4 +85,6 @@
 
 - ◐ 31-dic 22:40: las 8 tomas Atlas PUESTAS (p6 incluida; 26,6 %). Promesas vistas ✔ (previews/promesas_01-05.jpg, arreglos.jpg): cuchara y carta movidas, Wulf sin lupa, Varona y Torolf añadidos. En la fila: fx --sin-montaje → mezcla → _nivel_fx (_nivel.log). Sigue: bajas → fx hoja → chequeo → MASTER → pista EN → subir (dom 3 12:07).
 
-- 31-dic 22:55: nueve sonidos bajados a ≥ 7 dB de la voz; en la fila: fx → mezcla → `_nivel_fx` → fx hoja → chequeo (logs `_mezcla.log`, `_nivel.log`, `_hoja.log`, `_chequeo.log`). Si la PC se suspendió y falta alguno, repetir desde ahí. Sigue: MASTER → pista EN → subir (dom 3 12:07).
+- 31-dic 22:42: nueve sonidos bajados a ≥ 7 dB de la voz; en la fila: fx → mezcla → `_nivel_fx` → fx hoja → chequeo (logs `_mezcla.log`, `_nivel.log`, `_hoja.log`, `_chequeo.log`). Si la PC se suspendió y falta alguno, repetir desde ahí. Sigue: MASTER → pista EN → subir (dom 3 12:07).
+- 31-dic 22:53: `chequeo` ✔. Avisos de `idioma_voz` en intro_0, p1_4, p4_0, p4_3 y p5_4 = FALSAS ALARMAS comprobadas (`_oye_idioma.py`: el texto sale exacto en español incluso forzando inglés; log `_oye_idioma.log`). En turno: fx → video_paralelo → final → verificar → pista EN (`_master.log`).
+- 31-dic 23:15: MASTER ✔ 23:05 mirado entero; quitada la franja negra del clip de Carrera Blanca (_plan_clips CIN) y rehaciendo 200-211 y 235-251 s (`_master2.log`); `salida/audio_en.m4a` ✔; ruso agregado a `_youtube.py`, miniatura_ru en Flow. El vano negro de la celda de Fjola es la puerta (a propósito). SIGUE: subir dom 3 12:07 (18:07Z) + Studio.

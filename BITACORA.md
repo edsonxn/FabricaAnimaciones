@@ -495,3 +495,4 @@ Al terminar un video o sesión: actualiza `videos/<v>/ESTADO.md` (etapa + siguie
 - 31-dic-2026 13:24 · Neon Swamp Files: `gta_short_3612` (Wj0mCMm_XLA) PÚBLICO, primer Short del canal; inglés + pistas propias en español, alemán y ruso. · Expediente 141: Vt3DPRDCxMg público a su hora (13:04).
 - 31-dic-2026 14:23 · Radio Yermo: `fo_misiones_crueles` (STUHvaBO0As) SUBIDO y programado sáb 2-ene-2027 12:05 CDMX; 18:55, 6 idiomas con su miniatura, subtítulos, anuncios + mid-roll («Adecuado») y A/B armada.
 - 31-dic-2026 22:13 · Mapped in Blocks: `mc_ancient_city` (Dcy4LaQz3fY) SUBIDO y programado sáb 2-ene-2027 08:00 CDMX; 10:36, 21 idiomas, subtítulos, pista propia en español.
+- 31-dic-2026 23:22 · Crónicas de Tamriel: `tes_desaparecidos` (cW67fin4xes) SUBIDO y programado dom 3-ene-2027 12:07 CDMX; 14:25, 6 idiomas con miniatura, pista propia en inglés, anuncios + mid-roll, pantalla final y A/B armada.

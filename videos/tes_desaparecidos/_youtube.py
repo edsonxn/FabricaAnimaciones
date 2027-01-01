@@ -11,24 +11,24 @@ FUENTES = ["Haming", "Varona_Nelas", "Sapphire_(person)", "Lynly_Star-Sung", "Gr
            "Derkeethus", "Angeline_Morrard", "Firir", "Valdr", "Wyndelius_Gatharian", "Leifnarr"]
 
 CAP = {  # id de escena → (es, en, pt, ar, id)
-    'intro': ('15 desaparecidos que nunca fuiste a buscar', '15 missing people you never looked for', '15 desaparecidos que você nunca procurou', '15 مفقودًا لم تبحث عنهم قط', '15 orang hilang yang tak pernah kamu cari'),
-    'p15': ('#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr'),
-    'p14': ('#14 Wyndelio', '#14 Wyndelius', '#14 Wyndelius', '#14 Wyndelius', '#14 Wyndelius'),
-    'p13': ('#13 Los cazadores de Valdr', "#13 Valdr's hunters", '#13 Os caçadores de Valdr', '#13 صيادو Valdr', '#13 Para pemburu Valdr'),
-    'p12': ('#12 Firir', '#12 Firir', '#12 Firir', '#12 Firir', '#12 Firir'),
-    'p11': ('#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard'),
-    'p10': ('#10 Derkeeto', '#10 Derkeethus', '#10 Derkeethus', '#10 Derkeethus', '#10 Derkeethus'),
-    'p9': ('#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine'),
-    'p8': ('#8 Torkild', '#8 Torkild', '#8 Torkild', '#8 Torkild', '#8 Torkild'),
-    'p7': ('#7 Savela', '#7 Savela', '#7 Savela', '#7 Savela', '#7 Savela'),
-    'p6': ('#6 Fjola', '#6 Fjola', '#6 Fjola', '#6 Fjola', '#6 Fjola'),
-    'p5': ('#5 Graciano Cerelio', '#5 Gratian Caerellius', '#5 Gratian Caerellius', '#5 Gratian Caerellius', '#5 Gratian Caerellius'),
-    'p4': ('#4 Svidi', '#4 Svidi', '#4 Svidi', '#4 Svidi', '#4 Svidi'),
-    'campana': ('Una pausa corta', 'A short break', 'Uma pausa curta', 'استراحة قصيرة', 'Jeda sebentar'),
-    'p3': ('#3 El padre de Zafiro', "#3 Sapphire's father", '#3 O pai de Sapphire', '#3 والد Sapphire', '#3 Ayah Sapphire'),
-    'p2': ('#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas'),
-    'p1': ('#1 El niño de Helgen', '#1 The boy from Helgen', '#1 O menino de Helgen', '#1 صبي Helgen', '#1 Anak dari Helgen'),
-    'cierre': ('El tablero con los 15 (para captura)', 'All 15 on one board (screenshot it)', 'Os 15 em um quadro (tire um print)', 'الخمسة عشر في لوحة واحدة', 'Semua 15 dalam satu papan (screenshot saja)'),
+    'intro': ('15 desaparecidos que nunca fuiste a buscar', '15 missing people you never looked for', '15 desaparecidos que você nunca procurou', '15 مفقودًا لم تبحث عنهم قط', '15 orang hilang yang tak pernah kamu cari', '15 пропавших, которых вы не искали'),
+    'p15': ('#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr', '#15 Leifnarr'),
+    'p14': ('#14 Wyndelio', '#14 Wyndelius', '#14 Wyndelius', '#14 Wyndelius', '#14 Wyndelius', '#14 Wyndelius'),
+    'p13': ('#13 Los cazadores de Valdr', "#13 Valdr's hunters", '#13 Os caçadores de Valdr', '#13 صيادو Valdr', '#13 Para pemburu Valdr', '#13 Охотники Вальдра'),
+    'p12': ('#12 Firir', '#12 Firir', '#12 Firir', '#12 Firir', '#12 Firir', '#12 Firir'),
+    'p11': ('#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard', '#11 Fura Morrard'),
+    'p10': ('#10 Derkeeto', '#10 Derkeethus', '#10 Derkeethus', '#10 Derkeethus', '#10 Derkeethus', '#10 Derkeethus'),
+    'p9': ('#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine', '#9 Isabelle Rolaine'),
+    'p8': ('#8 Torkild', '#8 Torkild', '#8 Torkild', '#8 Torkild', '#8 Torkild', '#8 Torkild'),
+    'p7': ('#7 Savela', '#7 Savela', '#7 Savela', '#7 Savela', '#7 Savela', '#7 Savela'),
+    'p6': ('#6 Fjola', '#6 Fjola', '#6 Fjola', '#6 Fjola', '#6 Fjola', '#6 Fjola'),
+    'p5': ('#5 Graciano Cerelio', '#5 Gratian Caerellius', '#5 Gratian Caerellius', '#5 Gratian Caerellius', '#5 Gratian Caerellius', '#5 Gratian Caerellius'),
+    'p4': ('#4 Svidi', '#4 Svidi', '#4 Svidi', '#4 Svidi', '#4 Svidi', '#4 Svidi'),
+    'campana': ('Una pausa corta', 'A short break', 'Uma pausa curta', 'استراحة قصيرة', 'Jeda sebentar', 'Короткая пауза'),
+    'p3': ('#3 El padre de Zafiro', "#3 Sapphire's father", '#3 O pai de Sapphire', '#3 والد Sapphire', '#3 Ayah Sapphire', '#3 Отец Сапфир'),
+    'p2': ('#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas', '#2 Varona Nelas'),
+    'p1': ('#1 El niño de Helgen', '#1 The boy from Helgen', '#1 O menino de Helgen', '#1 صبي Helgen', '#1 Anak dari Helgen', '#1 Мальчик из Хелгена'),
+    'cierre': ('El tablero con los 15 (para captura)', 'All 15 on one board (screenshot it)', 'Os 15 em um quadro (tire um print)', 'الخمسة عشر في لوحة واحدة', 'Semua 15 dalam satu papan (screenshot saja)', 'Все 15 на одной доске (сделайте скриншот)'),
 }
 
 
@@ -98,6 +98,15 @@ IN = dict(
     cap="BAB", fue="SUMBER:", mus="MUSIK: soundtrack resmi The Elder Scrolls V: Skyrim (Jeremy Soule).",
     gp="GAMEPLAY DARI: ", gp2=". Terima kasih kepada semua kreator.")
 
+RU = dict(
+    intro="В самой первой сцене Skyrim мальчик смотрит, как мимо проезжает ваша телега с пленниками. Через несколько минут прилетает дракон. "
+          "Этот мальчик жив, и за все эти годы вы ни разу не пошли его искать. Перед вами 15 пропавших жителей Skyrim: у каждого есть имя, "
+          "семья и тот, кто до сих пор о нём спрашивает. Где они, что случилось и что изменится, если вы их найдёте.",
+    cierre="Кого из пятнадцати вы пойдёте искать сегодня? Озвучка на испанском и английском; мы читаем все комментарии.",
+    promo=f"Думали, так бывает только в Fallout? Наш второй канал RADIO YERMO весь о Fallout (на испанском) → {YERMO}",
+    cap="ГЛАВЫ", fue="ИСТОЧНИКИ:", mus="МУЗЫКА: официальный саундтрек The Elder Scrolls V: Skyrim (Jeremy Soule).",
+    gp="Игровые клипы: ", gp2=". Спасибо всем авторам.")
+
 
 def desc(T, k, fuentes, gracias=None):
     partes = [T["intro"]]
@@ -134,6 +143,7 @@ Y = {
         "pt-BR": {"titulo": "15 DESAPARECIDOS de Skyrim que você NUNCA procurou", "descripcion": recorta(PT, 2), "miniatura": "salida/miniatura_pt.jpg"},
         "ar": {"titulo": "15 مفقودًا في Skyrim لم تبحث عنهم قط", "descripcion": recorta(AR, 3), "miniatura": "salida/miniatura_ar.jpg"},
         "id": {"titulo": "15 ORANG HILANG di Skyrim yang tak pernah kamu cari", "descripcion": recorta(IN, 4), "miniatura": "salida/miniatura_id.jpg"},
+        "ru": {"titulo": "15 ПРОПАВШИХ в Skyrim, которых вы НЕ ИСКАЛИ", "descripcion": recorta(RU, 5), "miniatura": "salida/miniatura_ru.jpg"},
     },
 }
 json.dump(Y, open("youtube.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

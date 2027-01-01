@@ -136,7 +136,7 @@ FX = [
        ("hay una Eydis", -.2), ("Y no puedes entregarle", -.2),
        [("hay una Eydis", 0), ("Le dice a su hijo", 0), ("está en la guerra", 0), ("El juego nunca confirma", -.4), ("Saca tú la cuenta", .1)], "hilo Eydis", y=.50),
     caso(12, "Y no puedes entregarle", ("no hay nada", -.2), dur=6.0),
-    rel(("devolverle a una señora", .2), "cucharon", "Su cucharón", "Esto sí se puede", dur=4.6, x=.80, y=.50, tam=500),
+    rel(("devolverle a una señora", .2), "cucharon", "Su cucharón", "Esto sí se puede", dur=4.6, x=.87, y=.50, tam=430),
 
     # ================= 11 · FURA
     aviso("Número once. Fura Morrard", 11, "Fura Morrard"),

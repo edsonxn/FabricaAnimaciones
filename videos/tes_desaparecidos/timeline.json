@@ -6172,7 +6172,7 @@
     },
     {
      "key": "p6_2",
-     "texto": "Subes, limpias la torre, y llegas a la jefa. En pantalla dice: líder de los bandidos. Muchos la atacan, y luego buscan a la mujer por toda la fortaleza.",
+     "texto": "Subes, limpias la torre, y llegas a la jefa. En pantalla dice: líder bandido. Muchos la atacan, y luego buscan a la mujer por toda la fortaleza.",
      "t0": 489.558,
      "t1": 501.478,
      "words": [
@@ -6242,19 +6242,9 @@
        "e": 495.218
       },
       {
-       "w": "de",
-       "s": 495.218,
-       "e": 495.498
-      },
-      {
-       "w": "los",
-       "s": 495.498,
-       "e": 495.638
-      },
-      {
-       "w": "bandidos.",
-       "s": 495.638,
-       "e": 496.238
+       "w": "bandido.",
+       "s": 495.358,
+       "e": 496.258
       },
       {
        "w": "Muchos",

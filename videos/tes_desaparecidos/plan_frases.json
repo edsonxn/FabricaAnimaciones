@@ -2,12 +2,42 @@
  "intro_0": [
   {
    "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
-   "desde": 90,
-   "hasta": 200,
-   "nota": "POR MIRAR: carreta entrando a Helgen y el niño en el porche con su padre",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 90.2,
+   "hasta": 93.1,
+   "nota": "la carreta de presos entra a Helgen",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
    "clip": "bodega/intro_0_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 93.3,
+   "hasta": 96.2,
+   "nota": "el niño (Haming) en el escalón y su padre en el porche, al pasar la carreta",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/intro_0_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 109.4,
+   "hasta": 111,
+   "nota": "los presos en la carreta",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/intro_0_3.mp4",
    "recorte": [
     0,
     0,
@@ -19,11 +49,11 @@
  "intro_1": [
   {
    "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
-   "desde": 200,
-   "hasta": 420,
-   "nota": "POR MIRAR: llega Alduin sobre Helgen",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 348.6,
+   "hasta": 351.6,
+   "nota": "Alduin aterriza en la torre de Helgen",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
    "clip": "bodega/intro_1_1.mp4",
    "recorte": [
     0,
@@ -33,18 +63,18 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
-   "desde": 0,
-   "hasta": 3.6,
-   "nota": "Helgen en pleno ataque: el niño agachado y Hadvar",
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 503.7,
+   "hasta": 506,
+   "nota": "el niño corre con Alduin detrás",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
    "clip": "bodega/intro_1_2.mp4",
    "recorte": [
-    0.23,
-    0.04,
+    0,
+    0,
     1,
-    0.81
+    1
    ]
   },
   {
@@ -78,20 +108,111 @@
    ]
   }
  ],
- "intro_2": [],
- "intro_3": [
+ "intro_2": [
   {
-   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: Wyndelio como fantasma",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/intro_3_1.mp4",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-018_1798128226",
+   "desde": 0.1,
+   "hasta": 4,
+   "nota": "Skyrim: a caballo hacia el pueblo (fondo de la animación)",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "clip": "bodega/intro_2_1.mp4",
    "recorte": [
     0,
     0,
     1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-018_1798128226",
+   "desde": 4,
+   "hasta": 6.3,
+   "nota": "Skyrim: la cámara gira hacia Carrera Blanca",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "clip": "bodega/intro_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-018_1798128226",
+   "desde": 6.3,
+   "hasta": 8.7,
+   "nota": "Skyrim: Carrera Blanca a lo lejos (fondo de la animación)",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "clip": "bodega/intro_2_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
+ "intro_3": [
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 274.2,
+   "hasta": 275.8,
+   "nota": "Wyndelio como fantasma, de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/intro_3_1.mp4",
+   "recorte": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 20,
+   "hasta": 24,
+   "nota": "Tel Mithryn, donde vive Varona (todo intro_3 va tapado por at_gancho)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/intro_3_2.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 88.2,
+   "hasta": 90.4,
+   "nota": "un engendro de ceniza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/intro_3_3.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 92.3,
+   "hasta": 93.5,
+   "nota": "el cadáver de Varona en la ceniza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/intro_3_4.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
     1
    ]
   },
@@ -101,23 +222,8 @@
    "hasta": 558,
    "nota": "POR MIRAR: Fjola, jefa de los bandidos",
    "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/intro_3_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
-   "desde": 0,
-   "hasta": 31,
-   "nota": "POR MIRAR: Tel Mithryn / Varona",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/intro_3_3.mp4",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/intro_3_5.mp4",
    "recorte": [
     0,
     0,
@@ -128,13 +234,28 @@
  ],
  "intro_4": [
   {
-   "url": "https://www.youtube.com/watch?v=ccBQZVpVvAE",
-   "desde": 20,
-   "hasta": 144,
-   "nota": "POR MIRAR: robar dentro de una casa",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-102_1798129220",
+   "desde": 0,
+   "hasta": 3.3,
+   "nota": "saqueando un cofre (+ pegatina cuchara)",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-102_1798129220.mp4",
    "clip": "bodega/intro_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-102_1798129220",
+   "desde": 3.3,
+   "hasta": 6.6,
+   "nota": "llevándose lo del cofre (+ pegatina cuchara)",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-102_1798129220.mp4",
+   "clip": "bodega/intro_4_2.mp4",
    "recorte": [
     0,
     0,
@@ -146,29 +267,89 @@
  "p15_0": [
   {
    "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
-   "desde": 0,
-   "hasta": 189,
-   "nota": "POR MIRAR: cadáver de Leifnarr en el cuarto de tortura",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 126.4,
+   "hasta": 127.7,
+   "nota": "el cuerpo de Leifnarr en el suelo (sin la cabeza en cuadro)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
    "clip": "bodega/p15_0_1.mp4",
    "recorte": [
     0,
+    0.36,
+    0.64,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 118.4,
+   "hasta": 119.9,
+   "nota": "el cuarto donde está Leifnarr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/p15_0_2.mp4",
+   "recorte": [
     0,
-    1,
+    0.36,
+    0.64,
     1
    ]
   }
  ],
  "p15_1": [
   {
-   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
-   "desde": 0,
-   "hasta": 352,
-   "nota": "POR MIRAR: Grosta en el Aserradero de Duramen",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 0.0,
+   "hasta": 3.5,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
    "clip": "bodega/p15_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 3.5,
+   "hasta": 7.0,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 7.0,
+   "hasta": 10.5,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_1_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 10.5,
+   "hasta": 14.0,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_1_4.mp4",
    "recorte": [
     0,
     0,
@@ -180,11 +361,11 @@
  "p15_2": [
   {
    "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
-   "desde": 0,
-   "hasta": 189,
-   "nota": "POR MIRAR: Hondonada del Timón Roto, cadena y pared falsa",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 49.4,
+   "hasta": 52.7,
+   "nota": "bandidos en su campamento de la cueva",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
    "clip": "bodega/p15_2_1.mp4",
    "recorte": [
     0,
@@ -194,13 +375,58 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=H9eBD3yOCW8",
-   "desde": 0,
-   "hasta": 420,
-   "nota": "POR MIRAR: lo mismo, alternativa",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 55,
+   "hasta": 58.4,
+   "nota": "el jefe de los bandidos ataca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
    "clip": "bodega/p15_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 7.6,
+   "hasta": 11.2,
+   "nota": "entrada de la Hondonada del Timón Roto",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/p15_2_3.mp4",
+   "recorte": [
+    0.06,
+    0.06,
+    0.94,
+    0.94
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 87,
+   "hasta": 89.2,
+   "nota": "la cadena: «Pull Chain»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/p15_2_4.mp4",
+   "recorte": [
+    0.2,
+    0.2,
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 90.6,
+   "hasta": 94.6,
+   "nota": "se abre la pared y aparece el cuarto escondido",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/p15_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -211,13 +437,58 @@
  ],
  "p15_3": [
   {
-   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
-   "desde": 0,
-   "hasta": 352,
-   "nota": "POR MIRAR: se le da la noticia a Grosta",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 0.0,
+   "hasta": 3.5,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
    "clip": "bodega/p15_3_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 3.5,
+   "hasta": 7.0,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 7.0,
+   "hasta": 10.5,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
+   "desde": 10.5,
+   "hasta": 14.0,
+   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "clip": "bodega/p15_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -228,13 +499,28 @@
  ],
  "p15_4": [
   {
-   "url": "https://www.youtube.com/watch?v=H9eBD3yOCW8",
-   "desde": 0,
-   "hasta": 420,
-   "nota": "POR MIRAR: cadáver de Leifnarr",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 121.8,
+   "hasta": 125.4,
+   "nota": "«Completed: Find Leifnarr»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
    "clip": "bodega/p15_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    0.84,
+    0.84
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 141.4,
+   "hasta": 144.6,
+   "nota": "el cuarto de tortura",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/p15_4_2.mp4",
    "recorte": [
     0,
     0,
@@ -246,11 +532,11 @@
  "p14_0": [
   {
    "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: Wyndelio fantasma",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 272.9,
+   "hasta": 275.9,
+   "nota": "Wyndelio fantasma se levanta de la mesa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p14_0_1.mp4",
    "recorte": [
     0,
@@ -263,12 +549,42 @@
  "p14_1": [
   {
    "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: Paraje de Ivar, Wilhelm y entrada del túmulo",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 146.5,
+   "hasta": 150.3,
+   "nota": "Paraje de Ivar y el túmulo al fondo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p14_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 150.3,
+   "hasta": 153.8,
+   "nota": "se entra al Túmulo del Hogar Velado",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 38,
+   "hasta": 41.5,
+   "nota": "Wilhelm, el posadero, cuenta lo del túmulo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -280,12 +596,87 @@
  "p14_2": [
   {
    "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: el fantasma ataca, poción, puerta de la garra",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 274.6,
+   "hasta": 275.8,
+   "nota": "el fantasma ataca, de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p14_2_1.mp4",
+   "recorte": [
+    0.2,
+    0.1,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 287.9,
+   "hasta": 288.6,
+   "nota": "la poción: «Appear spectral for 30 seconds»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_2_2.mp4",
+   "recorte": [
+    0.35,
+    0.15,
+    1,
+    0.8
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 290.6,
+   "hasta": 292.7,
+   "nota": "la poción morada sobre la mesa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_2_3.mp4",
+   "recorte": [
+    0.45,
+    0,
+    1,
+    0.55
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 296.4,
+   "hasta": 297.6,
+   "nota": "la poción sobre la mesa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_2_4.mp4",
+   "recorte": [
+    0.3,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 554,
+   "hasta": 557.6,
+   "nota": "la garra de zafiro",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_2_5.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 559,
+   "hasta": 562.4,
+   "nota": "la puerta de la garra",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_2_6.mp4",
    "recorte": [
     0,
     0,
@@ -297,12 +688,57 @@
  "p14_3": [
   {
    "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: diario de Wyndelio",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 289.8,
+   "hasta": 292.8,
+   "nota": "el diario de Wyndelio en la mesa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p14_3_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 293.3,
+   "hasta": 295.2,
+   "nota": "se abre el diario",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 458,
+   "hasta": 461.5,
+   "nota": "se le entrega el diario a Wilhelm",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 474.6,
+   "hasta": 478,
+   "nota": "«Completed: Bring Wyndelius's Journal to Wilhelm»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -314,12 +750,27 @@
  "p14_4": [
   {
    "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 0,
-   "hasta": 600,
-   "nota": "POR MIRAR: Wyndelio muerto",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 279.2,
+   "hasta": 281.4,
+   "nota": "el fantasma cae",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p14_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 281.8,
+   "hasta": 284.9,
+   "nota": "Wyndelio muerto: «Search Wyndelius Gatharian»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p14_4_2.mp4",
    "recorte": [
     0,
     0,
@@ -663,13 +1114,58 @@
  ],
  "p12_3": [
   {
-   "url": "https://www.youtube.com/watch?v=cfvaKiAXQyk",
-   "desde": 0,
-   "hasta": 330,
-   "nota": "POR MIRAR: Viejo Hroldan, Eydis y Skuli",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
+   "desde": 0.0,
+   "hasta": 3.0,
+   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
    "clip": "bodega/p12_3_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
+   "desde": 3.0,
+   "hasta": 6.0,
+   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "clip": "bodega/p12_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
+   "desde": 6.0,
+   "hasta": 8.9,
+   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "clip": "bodega/p12_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
+   "desde": 8.9,
+   "hasta": 11.9,
+   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "clip": "bodega/p12_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -710,21 +1206,52 @@
    ]
   }
  ],
- "p12_5": [],
- "p11_0": [
+ "p12_5": [
   {
-   "url": "https://www.youtube.com/watch?v=YiYf9Obxj1A",
-   "desde": 98,
-   "hasta": 142,
-   "nota": "POR MIRAR: Angeline en su botica",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p11_0_1.mp4",
+   "url": "https://www.youtube.com/watch?v=94I44JiU-cY",
+   "desde": 361.5,
+   "hasta": 365.5,
+   "nota": "la nota rota abierta sobre el cadáver",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/94I44JiU-cY@270-372.mp4",
+   "clip": "bodega/p12_5_1.mp4",
    "recorte": [
     0,
     0,
     1,
     1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=94I44JiU-cY",
+   "desde": 366,
+   "hasta": 369.5,
+   "nota": "la nota rota de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/94I44JiU-cY@270-372.mp4",
+   "clip": "bodega/p12_5_2.mp4",
+   "recorte": [
+    0.28,
+    0.12,
+    0.8,
+    0.64
+   ]
+  }
+ ],
+ "p11_0": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 0,
+   "hasta": 3.7,
+   "nota": "Carrera Blanca a lo lejos, adonde la mandó la Legión",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "clip": "bodega/p11_0_1.mp4",
+   "recorte": [
+    0.075,
+    0.075,
+    0.925,
+    0.925
    ]
   }
  ],
@@ -733,7 +1260,7 @@
    "url": "https://www.youtube.com/watch?v=YiYf9Obxj1A",
    "desde": 98,
    "hasta": 142,
-   "nota": "POR MIRAR: Angeline en su botica 1:38-2:22",
+   "nota": "POR MIRAR: Angeline 1:38-2:22",
    "estado": "por mirar",
    "en_disco": "",
    "clip": "bodega/p11_1_1.mp4",
@@ -760,18 +1287,33 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=578q0fGqg1Y",
-   "desde": 1716.9,
-   "hasta": 1720.9,
-   "nota": "Carrera Blanca, subida a Jorrvaskr",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 0,
+   "hasta": 3.7,
+   "nota": "Carrera Blanca entera, a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-074.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
    "clip": "bodega/p11_1_3.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.075,
+    0.075,
+    0.925,
+    0.925
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 3.7,
+   "hasta": 7.4,
+   "nota": "Carrera Blanca entera, a lo lejos",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "clip": "bodega/p11_1_4.mp4",
+   "recorte": [
+    0.075,
+    0.075,
+    0.925,
+    0.925
    ]
   }
  ],
@@ -795,7 +1337,7 @@
    "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
    "desde": 307.9,
    "hasta": 311.5,
-   "nota": "calle de Soledad, casas altas",
+   "nota": "calle de Soledad, casas altas (todo p11_2 va tapado por at_p11)",
    "estado": "visto",
    "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
    "clip": "bodega/p11_2_2.mp4",
@@ -807,30 +1349,43 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=P4Id4COjzgI",
-   "desde": 695.6,
-   "hasta": 698.4,
-   "nota": "Soledad, calle hacia el mercado",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 0,
+   "hasta": 3.7,
+   "nota": "Carrera Blanca a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-013.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
    "clip": "bodega/p11_2_3.mp4",
    "recorte": [
-    0,
-    0.12,
-    0.88,
-    1
+    0.075,
+    0.075,
+    0.925,
+    0.925
    ]
-  }
- ],
- "p11_3": [
+  },
   {
-   "url": "https://www.youtube.com/watch?v=YiYf9Obxj1A",
-   "desde": 15,
-   "hasta": 142,
-   "nota": "POR MIRAR: convencer a Aldis y noticia a Angeline",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p11_3_1.mp4",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 3.7,
+   "hasta": 7.4,
+   "nota": "Carrera Blanca a lo lejos",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "clip": "bodega/p11_2_4.mp4",
+   "recorte": [
+    0.075,
+    0.075,
+    0.925,
+    0.925
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
+   "desde": 304.1,
+   "hasta": 307.9,
+   "nota": "calle de Soledad entrando por el arco",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "clip": "bodega/p11_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -839,16 +1394,139 @@
    ]
   }
  ],
- "p11_4": [],
+ "p11_3": [
+  {
+   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
+   "desde": 304.1,
+   "hasta": 307.9,
+   "nota": "calle de Soledad entrando por el arco",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "clip": "bodega/p11_3_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
+   "desde": 307.9,
+   "hasta": 311.5,
+   "nota": "calle de Soledad, casas altas",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "clip": "bodega/p11_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-073_1798253437",
+   "desde": 3.7,
+   "hasta": 7.4,
+   "nota": "Carrera Blanca a lo lejos, adonde la mandó la Legión",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "clip": "bodega/p11_3_3.mp4",
+   "recorte": [
+    0.075,
+    0.075,
+    0.925,
+    0.925
+   ]
+  }
+ ],
+ "p11_4": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-078_1798559659",
+   "desde": 0,
+   "hasta": 4,
+   "nota": "fondo neutro bajo la tarjeta: caminando por el bosque",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-078_1798559659.mp4",
+   "clip": "bodega/p11_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-078_1798559659",
+   "desde": 4,
+   "hasta": 8,
+   "nota": "fondo neutro bajo la tarjeta: caminando por el bosque",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-078_1798559659.mp4",
+   "clip": "bodega/p11_4_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-078_1798559659",
+   "desde": 8,
+   "hasta": 10.7,
+   "nota": "fondo neutro bajo la tarjeta: caminando por el bosque",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-078_1798559659.mp4",
+   "clip": "bodega/p11_4_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
  "p11_5": [
   {
-   "url": "https://www.youtube.com/watch?v=ye94uvQWfOg",
-   "desde": 0,
-   "hasta": 214,
-   "nota": "POR MIRAR: Aldis entrenando soldados",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_botica",
+   "desde": 0.0,
+   "hasta": 2.9,
+   "nota": "foto del juego: Soledad, la botica",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
    "clip": "bodega/p11_5_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_botica",
+   "desde": 2.9,
+   "hasta": 5.7,
+   "nota": "foto del juego: Soledad, la botica",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
+   "clip": "bodega/p11_5_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_botica",
+   "desde": 5.7,
+   "hasta": 8.6,
+   "nota": "foto del juego: Soledad, la botica",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
+   "clip": "bodega/p11_5_3.mp4",
    "recorte": [
     0,
     0,
@@ -860,59 +1538,74 @@
  "p10_0": [
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 372,
-   "hasta": 420,
-   "nota": "POR MIRAR: Derkeeto en el foso (muy azul)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 698,
+   "hasta": 701,
+   "nota": "Derkeeto de frente",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_0_1.mp4",
+   "recorte": [
+    0.15,
+    0.25,
+    0.68,
+    0.78
+   ]
+  }
+ ],
+ "p10_1": [
+  {
+   "url": "https://www.youtube.com/watch?v=94I44JiU-cY",
+   "desde": 321,
+   "hasta": 323.5,
+   "nota": "cueva con agua",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/94I44JiU-cY@270-372.mp4",
+   "clip": "bodega/p10_1_1.mp4",
    "recorte": [
     0,
     0,
     1,
     1
    ]
-  }
- ],
- "p10_1": [
-  {
-   "url": "https://www.youtube.com/watch?v=8GSSKXa3X0U",
-   "desde": 2.2,
-   "hasta": 6.0,
-   "nota": "Cruce de Agua Oscura: el campamento de mineros",
-   "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-030.mp4",
-   "clip": "bodega/p10_1_1.mp4",
-   "recorte": [
-    0.11,
-    0,
-    0.89,
-    0.78
-   ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=8GSSKXa3X0U",
-   "desde": 8.8,
-   "hasta": 12.3,
-   "nota": "Cruce de Agua Oscura: tiendas",
+   "url": "https://www.youtube.com/watch?v=94I44JiU-cY",
+   "desde": 297,
+   "hasta": 300,
+   "nota": "un falmer",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-030.mp4",
+   "en_disco": "bodega/_crudo/94I44JiU-cY@270-372.mp4",
    "clip": "bodega/p10_1_2.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 315,
-   "hasta": 372,
-   "nota": "POR MIRAR: cueva falmer y foso",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 339.6,
+   "hasta": 343,
+   "nota": "la reja en el piso, encima del foso",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
    "clip": "bodega/p10_1_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 395,
+   "hasta": 397.2,
+   "nota": "la reja del foso: «Unlock Gate» (bajo at_p10)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p10_1_4.mp4",
    "recorte": [
     0,
     0,
@@ -924,11 +1617,11 @@
  "p10_2": [
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 333,
-   "hasta": 420,
-   "nota": "POR MIRAR: reja 5:33, urna, Derkeeto 6:12",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 403.8,
+   "hasta": 406.8,
+   "nota": "la urna junto a la reja",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
    "clip": "bodega/p10_2_1.mp4",
    "recorte": [
     0,
@@ -936,34 +1629,109 @@
     1,
     1
    ]
-  }
- ],
- "p10_3": [
+  },
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 670,
-   "hasta": 705,
-   "nota": "POR MIRAR: Derkeeto fuera de la cueva",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p10_3_1.mp4",
+   "desde": 407.4,
+   "hasta": 410.4,
+   "nota": "la llave dentro de la urna: «Darkwater Pit Key»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p10_2_2.mp4",
    "recorte": [
     0,
     0,
     1,
     1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 701.8,
+   "hasta": 705,
+   "nota": "Derkeeto libre, afuera",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
+   "clip": "bodega/p10_2_3.mp4",
+   "recorte": [
+    0.15,
+    0.25,
+    0.68,
+    0.78
+   ]
+  }
+ ],
+ "p10_3": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-019_1798128253",
+   "desde": 0,
+   "hasta": 3.3,
+   "nota": "forzando una cerradura con ganzúas",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-019_1798128253.mp4",
+   "clip": "bodega/p10_3_1.mp4",
+   "recorte": [
+    0.02,
+    0,
+    0.88,
+    0.86
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 395,
+   "hasta": 397.2,
+   "nota": "la reja del foso: «Unlock Gate»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p10_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-019_1798128253",
+   "desde": 3.3,
+   "hasta": 6.5,
+   "nota": "forzando una cerradura con ganzúas",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-019_1798128253.mp4",
+   "clip": "bodega/p10_3_3.mp4",
+   "recorte": [
+    0.02,
+    0,
+    0.88,
+    0.86
    ]
   }
  ],
  "p10_4": [
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 670,
-   "hasta": 705,
-   "nota": "POR MIRAR: Derkeeto de seguidor",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 696.5,
+   "hasta": 698,
+   "nota": "Derkeeto, su seguidor",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_4_1.mp4",
+   "recorte": [
+    0.15,
+    0.25,
+    0.68,
+    0.78
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-053_1798254691",
+   "desde": 0,
+   "hasta": 3.6,
+   "nota": "el perro Vigilancia sentado de frente",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-053_1798254691.mp4",
+   "clip": "bodega/p10_4_2.mp4",
    "recorte": [
     0,
     0,
@@ -972,48 +1740,48 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=WfyOt-Cy6R8",
-   "desde": 514.9,
-   "hasta": 518.9,
-   "nota": "el perro Vigilancia de frente, se le ve la cara",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-050_1798253872",
+   "desde": 2.2,
+   "hasta": 6,
+   "nota": "el perro Vigilancia estirándose",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-053.mp4",
-   "clip": "bodega/p10_4_2.mp4",
-   "recorte": [
-    0.05,
-    0.1,
-    0.75,
-    0.8
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=rPswnDhVKY8",
-   "desde": 9.0,
-   "hasta": 12.6,
-   "nota": "Vigilancia sobre un muro de Markarth",
-   "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-050.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-050_1798253872.mp4",
    "clip": "bodega/p10_4_3.mp4",
    "recorte": [
     0,
     0,
+    0.86,
+    0.86
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-053_1798254691",
+   "desde": 3.6,
+   "hasta": 7.2,
+   "nota": "el perro Vigilancia sentado de frente",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-053_1798254691.mp4",
+   "clip": "bodega/p10_4_4.mp4",
+   "recorte": [
+    0,
+    0,
     1,
     1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=J20iIYk_JRk",
-   "desde": 48.0,
-   "hasta": 51.6,
-   "nota": "Vigilancia sentado de frente",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-050_1798253872",
+   "desde": 7,
+   "hasta": 10.4,
+   "nota": "el perro Vigilancia estirándose",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-054.mp4",
-   "clip": "bodega/p10_4_4.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-050_1798253872.mp4",
+   "clip": "bodega/p10_4_5.mp4",
    "recorte": [
-    0.25,
-    0.3,
-    0.85,
-    0.9
+    0,
+    0,
+    0.86,
+    0.86
    ]
   },
   {
@@ -1023,7 +1791,7 @@
    "nota": "POR MIRAR: Meeko",
    "estado": "por mirar",
    "en_disco": "",
-   "clip": "bodega/p10_4_5.mp4",
+   "clip": "bodega/p10_4_6.mp4",
    "recorte": [
     0,
     0,
@@ -1034,44 +1802,59 @@
  ],
  "p10_5": [
   {
-   "url": "https://www.youtube.com/watch?v=8GSSKXa3X0U",
-   "desde": 60.0,
-   "hasta": 64.0,
-   "nota": "Annekke en su tienda, Cruce de Agua Oscura",
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 688.7,
+   "hasta": 691.2,
+   "nota": "la puerta de la cueva por fuera",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-029.mp4",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_5_1.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=8GSSKXa3X0U",
-   "desde": 6.0,
-   "hasta": 8.8,
-   "nota": "Cruce de Agua Oscura: hoguera y vecinos",
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 344,
+   "hasta": 346.8,
+   "nota": "dentro de la cueva",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-030.mp4",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
    "clip": "bodega/p10_5_2.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 393,
+   "hasta": 395,
+   "nota": "el pasillo hasta la reja",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p10_5_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p9_0": [
   {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
-   "desde": 378,
-   "hasta": 400,
-   "nota": "POR MIRAR: cadáver de Isabelle",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 389.3,
+   "hasta": 392.7,
+   "nota": "cadáver de Isabelle en la cueva",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_0_1.mp4",
    "recorte": [
     0,
@@ -1084,12 +1867,42 @@
  "p9_1": [
   {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
-   "desde": 115,
-   "hasta": 150,
-   "nota": "POR MIRAR: Ranmir bebiendo 2:10",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 439.4,
+   "hasta": 442.4,
+   "nota": "Hibernalia y su taberna nevadas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 452,
+   "hasta": 454,
+   "nota": "dentro de la taberna, Ranmir al fondo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 129,
+   "hasta": 133,
+   "nota": "Ranmir bebiendo solo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@115-150.mp4",
+   "clip": "bodega/p9_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -1101,11 +1914,11 @@
  "p9_2": [
   {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
-   "desde": 291,
-   "hasta": 305,
-   "nota": "POR MIRAR: Vex 4:51-5:05",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 283.6,
+   "hasta": 286,
+   "nota": "la taberna del Gremio de Ladrones",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_2_1.mp4",
    "recorte": [
     0,
@@ -1113,16 +1926,46 @@
     1,
     1
    ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 288,
+   "hasta": 292,
+   "nota": "Vex de lado, con su nombre",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 296,
+   "hasta": 300,
+   "nota": "Vex de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_2_3.mp4",
+   "recorte": [
+    0.3,
+    0.14,
+    0.8,
+    0.64
+   ]
   }
  ],
  "p9_3": [
   {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
-   "desde": 363,
-   "hasta": 400,
-   "nota": "POR MIRAR: Cueva de Hob 6:03, carta 6:32",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 370.3,
+   "hasta": 374,
+   "nota": "entrada de la Cueva de Hob",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_3_1.mp4",
    "recorte": [
     0,
@@ -1130,39 +1973,129 @@
     1,
     1
    ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 404.2,
+   "hasta": 407.2,
+   "nota": "la carta de Isabelle",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_3_2.mp4",
+   "recorte": [
+    0.12,
+    0.03,
+    0.92,
+    0.83
+   ]
   }
  ],
  "p9_4": [
   {
-   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/BUSCAR",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-087_1798129052",
    "desde": 0,
-   "hasta": 4,
-   "nota": "POR MIRAR: espada VINCULADA en la mano (en nHiT_AB9jJ4 73-76 hay un ARCO vinculado: no vale); respaldo: tarjeta de Kiki",
-   "estado": "por mirar",
-   "en_disco": "",
+   "hasta": 2.6,
+   "nota": "espada vinculada en la mano",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-087_1798129052.mp4",
    "clip": "bodega/p9_4_1.mp4",
+   "recorte": [
+    0.25,
+    0.12,
+    0.9,
+    0.77
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 384.2,
+   "hasta": 388,
+   "nota": "espada vinculada en la mano, bajando una escalera",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p9_4_2.mp4",
    "recorte": [
     0,
     0,
     1,
     1
    ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 334.4,
+   "hasta": 337.4,
+   "nota": "espada vinculada en la mano",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p9_4_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-087_1798129052",
+   "desde": 6.2,
+   "hasta": 7.2,
+   "nota": "espada vinculada en la mano",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-087_1798129052.mp4",
+   "clip": "bodega/p9_4_4.mp4",
+   "recorte": [
+    0.25,
+    0.12,
+    0.9,
+    0.77
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 400.2,
+   "hasta": 403.6,
+   "nota": "la carta: «My dearest Ranmir»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_4_5.mp4",
+   "recorte": [
+    0.12,
+    0.03,
+    0.92,
+    0.83
+   ]
   }
  ],
  "p9_5": [
   {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
-   "desde": 451,
-   "hasta": 490,
-   "nota": "POR MIRAR: Ranmir al final",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 457,
+   "hasta": 461,
+   "nota": "Ranmir recibe la carta",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_5_1.mp4",
    "recorte": [
     0,
     0,
     1,
     1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
+   "desde": 470,
+   "hasta": 473,
+   "nota": "Ranmir de cerca, sigue bebiendo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
+   "clip": "bodega/p9_5_2.mp4",
+   "recorte": [
+    0.25,
+    0.25,
+    0.8,
+    0.8
    ]
   }
  ],
@@ -1436,29 +2369,59 @@
  "p7_0": [
   {
    "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
-   "desde": 0,
-   "hasta": 616,
-   "nota": "POR MIRAR: Selveni; de Savela NO existe imagen (no aparece en el juego)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 408.5,
+   "hasta": 411.5,
+   "nota": "Selveni, la madre, en la telaraña (de Savela no existe imagen)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_0_1.mp4",
    "recorte": [
+    0.2,
     0,
-    0,
-    1,
-    1
+    0.8,
+    0.6
    ]
   }
  ],
  "p7_1": [
   {
    "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
-   "desde": 0,
-   "hasta": 616,
-   "nota": "POR MIRAR: Selveni en la telaraña",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 405.3,
+   "hasta": 408,
+   "nota": "Selveni pegada a la telaraña",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 375,
+   "hasta": 377.6,
+   "nota": "las arañas de la cueva",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 420.6,
+   "hasta": 424.4,
+   "nota": "Selveni ya suelta, entre la telaraña rota",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -1470,17 +2433,17 @@
  "p7_2": [
   {
    "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
-   "desde": 0,
-   "hasta": 616,
-   "nota": "POR MIRAR: Selveni contando lo suyo",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 448,
+   "hasta": 452,
+   "nota": "Selveni cuenta que la acusaron (diálogo «You're a necromancer?»)",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_2_1.mp4",
    "recorte": [
+    0.2,
     0,
-    0,
-    1,
-    1
+    0.8,
+    0.6
    ]
   },
   {
@@ -1497,6 +2460,36 @@
     1,
     1
    ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 436,
+   "hasta": 439.4,
+   "nota": "Selveni hablando",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_2_3.mp4",
+   "recorte": [
+    0.2,
+    0,
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 474.4,
+   "hasta": 477.6,
+   "nota": "Selveni: «cuando encuentre a mi hija»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_2_4.mp4",
+   "recorte": [
+    0.2,
+    0,
+    0.8,
+    0.6
+   ]
   }
  ],
  "p7_3": [
@@ -1504,7 +2497,7 @@
    "url": "https://www.youtube.com/watch?v=LyOt979dv7g",
    "desde": 0,
    "hasta": 420,
-   "nota": "POR MIRAR: orfanato por dentro",
+   "nota": "POR MIRAR: orfanato de Riften",
    "estado": "por mirar",
    "en_disco": "",
    "clip": "bodega/p7_3_1.mp4",
@@ -1516,31 +2509,137 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=b6gfQ6jMyV4",
-   "desde": 49.0,
-   "hasta": 52.4,
-   "nota": "guardia de Riften",
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-088_1798253606",
+   "desde": 0,
+   "hasta": 3.4,
+   "nota": "el mapa del juego, zona de Riften",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-064.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-088_1798253606.mp4",
    "clip": "bodega/p7_3_2.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-088_1798253606",
+   "desde": 3.4,
+   "hasta": 6.9,
+   "nota": "el mapa del juego, zona de Riften",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-088_1798253606.mp4",
+   "clip": "bodega/p7_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 10,
+   "hasta": 14,
+   "nota": "el mapa entero",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_3_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
- "p7_4": [],
+ "p7_4": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-033_1798128488",
+   "desde": 0,
+   "hasta": 3.8,
+   "nota": "fondo neutro bajo la tarjeta: entrando a Carrera Blanca",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-033_1798128488.mp4",
+   "clip": "bodega/p7_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-033_1798128488",
+   "desde": 3.8,
+   "hasta": 7.6,
+   "nota": "fondo neutro bajo la tarjeta: Carrera Blanca",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-033_1798128488.mp4",
+   "clip": "bodega/p7_4_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-048_1798129858",
+   "desde": 0,
+   "hasta": 3.4,
+   "nota": "fondo neutro bajo la tarjeta: camino de piedra",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-048_1798129858.mp4",
+   "clip": "bodega/p7_4_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
  "p7_5": [
   {
    "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
-   "desde": 0,
-   "hasta": 616,
-   "nota": "POR MIRAR: salida de la cueva",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 541,
+   "hasta": 545,
+   "nota": "Selveni llega a la salida de la cueva",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_5_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 571.2,
+   "hasta": 574,
+   "nota": "Selveni a contraluz en la salida",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_5_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 574.4,
+   "hasta": 577.4,
+   "nota": "ya no está: «Completed: Help Selveni Nethri escape the cave»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_5_3.mp4",
    "recorte": [
     0,
     0,
@@ -1552,11 +2651,11 @@
  "p6_0": [
   {
    "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
-   "desde": 0,
-   "hasta": 558,
-   "nota": "POR MIRAR: Fjola",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 202.5,
+   "hasta": 205.8,
+   "nota": "la torre este de Guardia Brumosa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_0_1.mp4",
    "recorte": [
     0,
@@ -1569,12 +2668,42 @@
  "p6_1": [
   {
    "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
-   "desde": 0,
-   "hasta": 558,
-   "nota": "POR MIRAR: Christer y Guardia Brumosa por fuera",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 136,
+   "hasta": 138.8,
+   "nota": "Christer de pie en la entrada",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 479,
+   "hasta": 482.6,
+   "nota": "Christer, cara de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_1_2.mp4",
+   "recorte": [
+    0.28,
+    0.02,
+    0.72,
+    0.46
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 186.5,
+   "hasta": 190.3,
+   "nota": "Guardia Brumosa entre los pinos",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -1586,12 +2715,72 @@
  "p6_2": [
   {
    "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
-   "desde": 0,
-   "hasta": 558,
-   "nota": "POR MIRAR: torre y «Bandit Leader»",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 196.8,
+   "hasta": 200.3,
+   "nota": "la azotea de la torre al ir subiendo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_2_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 206.5,
+   "hasta": 209.6,
+   "nota": "la puerta de la torre este",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 228,
+   "hasta": 231.8,
+   "nota": "ella, y el juego la llama «Bandit Leader»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_2_3.mp4",
+   "recorte": [
+    0.3,
+    0.05,
+    0.9,
+    0.65
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 367,
+   "hasta": 370.6,
+   "nota": "las celdas de la fortaleza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_2_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 422.5,
+   "hasta": 425.6,
+   "nota": "otra reja de la fortaleza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -1603,12 +2792,119 @@
  "p6_3": [
   {
    "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
-   "desde": 0,
-   "hasta": 558,
-   "nota": "POR MIRAR: Fjola habla y da el anillo",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 236,
+   "hasta": 239.6,
+   "nota": "Fjola, cara de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_3_1.mp4",
+   "recorte": [
+    0.52,
+    0.06,
+    0.84,
+    0.38
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 250,
+   "hasta": 253.4,
+   "nota": "Fjola habla de brazos cruzados",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_3_2.mp4",
+   "recorte": [
+    0.3,
+    0.05,
+    0.9,
+    0.65
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 265,
+   "hasta": 268.4,
+   "nota": "Fjola, cara de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_3_3.mp4",
+   "recorte": [
+    0.52,
+    0.06,
+    0.84,
+    0.38
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 294.8,
+   "hasta": 298.4,
+   "nota": "«Fjola's Wedding Band Added»: te da su anillo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_3_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 487,
+   "hasta": 490.8,
+   "nota": "se le dice a Christer: «She's dead, but I found this»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_3_5.mp4",
+   "recorte": [
+    0.25,
+    0.05,
+    0.95,
+    0.75
+   ]
+  }
+ ],
+ "p6_4": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-005_1798253850",
+   "desde": 0,
+   "hasta": 3.1,
+   "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "clip": "bodega/p6_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-005_1798253850",
+   "desde": 3.1,
+   "hasta": 6.2,
+   "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "clip": "bodega/p6_4_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-005_1798253850",
+   "desde": 6.2,
+   "hasta": 9.3,
+   "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "clip": "bodega/p6_4_3.mp4",
    "recorte": [
     0,
     0,
@@ -1617,16 +2913,45 @@
    ]
   }
  ],
- "p6_4": [],
  "p6_5": [
   {
    "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
-   "desde": 0,
-   "hasta": 558,
-   "nota": "POR MIRAR: Christer al final",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 491.5,
+   "hasta": 494.5,
+   "nota": "Christer se queda con la noticia",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_5_1.mp4",
+   "recorte": [
+    0.28,
+    0.02,
+    0.72,
+    0.46
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 498.3,
+   "hasta": 501,
+   "nota": "Christer se da la vuelta y se va",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_5_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdmUKclM9TE",
+   "desde": 537.5,
+   "hasta": 541.3,
+   "nota": "Fjola en las escaleras: «He won't bother you again»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
+   "clip": "bodega/p6_5_3.mp4",
    "recorte": [
     0,
     0,
@@ -1638,11 +2963,11 @@
  "p5_0": [
   {
    "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
-   "desde": 455,
-   "hasta": 468,
-   "nota": "POR MIRAR: esqueleto de Graciano 7:41",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 456.4,
+   "hasta": 459.9,
+   "nota": "el esqueleto de Graciano: «Search Gratian Caerellius»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/yD9NAzKU2Lc@445-575.mp4",
    "clip": "bodega/p5_0_1.mp4",
    "recorte": [
     0,
@@ -1655,12 +2980,42 @@
  "p5_1": [
   {
    "url": "https://www.youtube.com/watch?v=urzFU81__OE",
-   "desde": 0,
-   "hasta": 260,
-   "nota": "POR MIRAR: Crescio cavando en la mina",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 111.2,
+   "hasta": 114.9,
+   "nota": "dentro de la mina de Roca del Cuervo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
    "clip": "bodega/p5_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 0,
+   "hasta": 3,
+   "nota": "Crescio en la mina, de pie",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_1_2.mp4",
+   "recorte": [
+    0.38,
+    0.08,
+    0.86,
+    0.56
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 20,
+   "hasta": 21.6,
+   "nota": "Crescio y Aphia en la mina",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -1671,13 +3026,73 @@
  ],
  "p5_2": [
   {
-   "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
-   "desde": 445,
-   "hasta": 575,
-   "nota": "POR MIRAR: túmulo, cuerpo 7:41, energía roja 8:11, puerta 8:40",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 114.9,
+   "hasta": 117.9,
+   "nota": "galerías de la mina",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
    "clip": "bodega/p5_2_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 141,
+   "hasta": 144.6,
+   "nota": "el paso tapiado con tablas dentro de la mina",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
+   "desde": 451.2,
+   "hasta": 455,
+   "nota": "el túmulo Bloodskal, y al fondo los restos de Graciano",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/yD9NAzKU2Lc@445-575.mp4",
+   "clip": "bodega/p5_2_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
+   "desde": 482.9,
+   "hasta": 485.6,
+   "nota": "el esqueleto sobre la piedra",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/yD9NAzKU2Lc@445-575.mp4",
+   "clip": "bodega/p5_2_4.mp4",
+   "recorte": [
+    0,
+    0.14,
+    0.86,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
+   "desde": 505,
+   "hasta": 508.6,
+   "nota": "la puerta del túmulo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/yD9NAzKU2Lc@445-575.mp4",
+   "clip": "bodega/p5_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -1688,12 +3103,12 @@
  ],
  "p5_3": [
   {
-   "url": "https://www.youtube.com/watch?v=AEgCPjeN77A",
-   "desde": 0,
-   "hasta": 60,
-   "nota": "POR MIRAR: Morrowind Bloodmoon, Roca del Cuervo (fuera de _tramos.txt: buscar segundos)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 10.2,
+   "hasta": 13.8,
+   "nota": "fondo neutro bajo la tarjeta: mapa del juego, la isla de Solstheim y Roca del Cuervo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
    "clip": "bodega/p5_3_1.mp4",
    "recorte": [
     0,
@@ -1701,18 +3116,45 @@
     1,
     1
    ]
-  }
- ],
- "p5_4": [],
- "p5_5": [
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 54.4,
+   "hasta": 57.3,
+   "nota": "fondo neutro bajo la tarjeta: la costa de Solstheim",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p5_3_2.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
   {
    "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 15,
+   "hasta": 18.4,
+   "nota": "fondo neutro bajo la tarjeta: mapa del juego: «Retrieve Gratian Caerellius's Journal»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AEgCPjeN77A",
    "desde": 0,
-   "hasta": 260,
-   "nota": "POR MIRAR: la mina y Crescio",
+   "hasta": 60,
+   "nota": "POR MIRAR: Morrowind Bloodmoon, Roca del Cuervo (fuera de _tramos.txt: buscar segundos)",
    "estado": "por mirar",
    "en_disco": "",
-   "clip": "bodega/p5_5_1.mp4",
+   "clip": "bodega/p5_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -1721,14 +3163,108 @@
    ]
   }
  ],
+ "p5_4": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-039_1798559083",
+   "desde": 0,
+   "hasta": 3.8,
+   "nota": "fondo neutro bajo la tarjeta: mamuts junto al río",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-039_1798559083.mp4",
+   "clip": "bodega/p5_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-039_1798559083",
+   "desde": 3.8,
+   "hasta": 7.6,
+   "nota": "fondo neutro bajo la tarjeta: mamuts junto al río",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-039_1798559083.mp4",
+   "clip": "bodega/p5_4_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-039_1798559083",
+   "desde": 7.6,
+   "hasta": 10.4,
+   "nota": "fondo neutro bajo la tarjeta: mamut de cerca",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-039_1798559083.mp4",
+   "clip": "bodega/p5_4_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
+ "p5_5": [
+  {
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 162.4,
+   "hasta": 165.2,
+   "nota": "la caja fuerte de la Compañía del Imperio Oriental",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_5_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=urzFU81__OE",
+   "desde": 171.4,
+   "hasta": 174.4,
+   "nota": "la caja fuerte de la Compañía, de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
+   "clip": "bodega/p5_5_2.mp4",
+   "recorte": [
+    0.25,
+    0.2,
+    0.85,
+    0.8
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yD9NAzKU2Lc",
+   "desde": 476.4,
+   "hasta": 480.4,
+   "nota": "los restos de Graciano con su lámpara",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/yD9NAzKU2Lc@445-575.mp4",
+   "clip": "bodega/p5_5_3.mp4",
+   "recorte": [
+    0.1,
+    0.2,
+    0.9,
+    1
+   ]
+  }
+ ],
  "p4_0": [
   {
-   "url": "https://www.youtube.com/watch?v=PBqEp0CVdZ0",
-   "desde": 0,
-   "hasta": 89,
-   "nota": "POR MIRAR: Svidi / Lynly",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 103.2,
+   "hasta": 106.1,
+   "nota": "Svidi (Lynly) sentada en la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p4_0_1.mp4",
    "recorte": [
     0,
@@ -1740,13 +3276,43 @@
  ],
  "p4_1": [
   {
-   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
-   "desde": 0,
-   "hasta": 106,
-   "nota": "POR MIRAR: Sibbi en su celda",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_riften",
+   "desde": 0.0,
+   "hasta": 3.1,
+   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
    "clip": "bodega/p4_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_riften",
+   "desde": 3.1,
+   "hasta": 6.1,
+   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
+   "clip": "bodega/p4_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_riften",
+   "desde": 6.1,
+   "hasta": 9.2,
+   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
+   "clip": "bodega/p4_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -1757,13 +3323,73 @@
  ],
  "p4_2": [
   {
-   "url": "https://www.youtube.com/watch?v=M-WQSqRlLJA",
-   "desde": 0,
-   "hasta": 81,
-   "nota": "POR MIRAR: Lynly canta en Vilemyr",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 1.3,
+   "hasta": 5,
+   "nota": "la posada Vilemyr, donde se esconde",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p4_2_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 23.2,
+   "hasta": 26.6,
+   "nota": "la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 143.9,
+   "hasta": 146.4,
+   "nota": "Paraje de Ivar, la posada por fuera",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_2_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 103.2,
+   "hasta": 104.7,
+   "nota": "Svidi (Lynly) sentada en la posada, de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_2_4.mp4",
+   "recorte": [
+    0.2,
+    0.2,
+    0.72,
+    0.72
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 446.3,
+   "hasta": 449.9,
+   "nota": "se entra a la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -1774,13 +3400,43 @@
  ],
  "p4_3": [
   {
-   "url": "https://www.youtube.com/watch?v=PBqEp0CVdZ0",
-   "desde": 0,
-   "hasta": 89,
-   "nota": "POR MIRAR: delatarla",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 11.2,
+   "hasta": 14.8,
+   "nota": "el mapa del juego: «Ivarstead»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
    "clip": "bodega/p4_3_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 105.2,
+   "hasta": 108.8,
+   "nota": "el jugador se va de la posada",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_3_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
+   "desde": 146.5,
+   "hasta": 150,
+   "nota": "Paraje de Ivar, nadie en el camino",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "clip": "bodega/p4_3_3.mp4",
    "recorte": [
     0,
     0,
@@ -1791,13 +3447,43 @@
  ],
  "p4_4": [
   {
-   "url": "https://www.youtube.com/watch?v=4BxR8hJ6w6I",
-   "desde": 0,
-   "hasta": 240,
-   "nota": "POR MIRAR: Sibbi paga",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
+   "desde": 0.0,
+   "hasta": 2.7,
+   "nota": "foto del juego: la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
    "clip": "bodega/p4_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
+   "desde": 2.7,
+   "hasta": 5.3,
+   "nota": "foto del juego: la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
+   "clip": "bodega/p4_4_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
+   "desde": 5.3,
+   "hasta": 8.0,
+   "nota": "foto del juego: la posada Vilemyr",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
+   "clip": "bodega/p4_4_3.mp4",
    "recorte": [
     0,
     0,
@@ -1808,13 +3494,28 @@
  ],
  "campana_0": [
   {
-   "url": "https://www.youtube.com/watch?v=wwKpfT2e8GE",
-   "desde": 192.0,
-   "hasta": 195.6,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-005_1798253982",
+   "desde": 0.6,
+   "hasta": 3.6,
    "nota": "paisaje de Skyrim con caballo",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-028.mp4",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253982.mp4",
    "clip": "bodega/campana_0_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-005_1798253982",
+   "desde": 5,
+   "hasta": 8,
+   "nota": "paisaje de Skyrim con caballo",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253982.mp4",
+   "clip": "bodega/campana_0_2.mp4",
    "recorte": [
     0,
     0,
@@ -1825,33 +3526,48 @@
  ],
  "campana_1": [
   {
-   "url": "https://www.youtube.com/watch?v=wwKpfT2e8GE",
-   "desde": 195.6,
-   "hasta": 199.6,
-   "nota": "caballo de cerca",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-001_1798127976",
+   "desde": 0,
+   "hasta": 4,
+   "nota": "jinete solo en la nieve",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-028.mp4",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-001_1798127976.mp4",
    "clip": "bodega/campana_1_1.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=578q0fGqg1Y",
-   "desde": 1720.9,
-   "hasta": 1725.3,
-   "nota": "Carrera Blanca, escalones de Jorrvaskr",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-001_1798127976",
+   "desde": 4.4,
+   "hasta": 8.4,
+   "nota": "jinete que se aleja en la nieve",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-074.mp4",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-001_1798127976.mp4",
    "clip": "bodega/campana_1_2.mp4",
    "recorte": [
     0,
     0,
     1,
     1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zn4r_lUYxpE",
+   "desde": 186.3,
+   "hasta": 189,
+   "nota": "viajero en un camino de montaña",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zn4r_lUYxpE@0-189.mp4",
+   "clip": "bodega/campana_1_3.mp4",
+   "recorte": [
+    0,
+    0,
+    0.82,
+    0.82
    ]
   }
  ],
@@ -2140,16 +3856,16 @@
  "p2_0": [
   {
    "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
-   "desde": 0,
-   "hasta": 31,
-   "nota": "POR MIRAR: Tel Mithryn",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 3.4,
+   "hasta": 7,
+   "nota": "Tel Mithryn, la torre hongo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_0_1.mp4",
    "recorte": [
     0,
-    0,
-    1,
+    0.06,
+    0.94,
     1
    ]
   }
@@ -2157,12 +3873,57 @@
  "p2_1": [
   {
    "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
-   "desde": 0,
-   "hasta": 31,
-   "nota": "POR MIRAR: Tel Mithryn 0:00-0:31 y Neloth 2:05",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 12.2,
+   "hasta": 16,
+   "nota": "Tel Mithryn, las casas hongo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_1_1.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-035_1798252585",
+   "desde": 0,
+   "hasta": 3.7,
+   "nota": "Neloth en Tel Mithryn, de frente",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-035_1798252585.mp4",
+   "clip": "bodega/p2_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-040_1798252732",
+   "desde": 2.5,
+   "hasta": 4.1,
+   "nota": "el diario del juego: «Reluctant Steward», encontrar a Varona",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-040_1798252732.mp4",
+   "clip": "bodega/p2_1_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-038_1798252668",
+   "desde": 0,
+   "hasta": 3.6,
+   "nota": "la ceniza de Solstheim, hongos gigantes",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
+   "clip": "bodega/p2_1_4.mp4",
    "recorte": [
     0,
     0,
@@ -2173,45 +3934,120 @@
  ],
  "p2_2": [
   {
-   "url": "https://www.youtube.com/watch?v=BMeWP1AqLCE",
-   "desde": 0,
-   "hasta": 68,
-   "nota": "POR MIRAR: cuerpo de Varona y engendros",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 79.2,
+   "hasta": 82.4,
+   "nota": "el camino entre la ceniza, hongos gigantes",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_2_1.mp4",
    "recorte": [
     0,
-    0,
-    1,
+    0.06,
+    0.94,
     1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=00bGHac-Ndg",
-   "desde": 0,
-   "hasta": 185,
-   "nota": "POR MIRAR: alternativa con más luz",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 82.6,
+   "hasta": 86.4,
+   "nota": "el camino entre la ceniza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_2_2.mp4",
    "recorte": [
     0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 88.2,
+   "hasta": 90.9,
+   "nota": "un engendro de ceniza ataca: «Ash Spawn Immolator»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_2_3.mp4",
+   "recorte": [
     0,
-    1,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 92.3,
+   "hasta": 93.5,
+   "nota": "el cadáver de Varona en el camino",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_2_4.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
     1
    ]
   }
  ],
  "p2_3": [
   {
-   "url": "https://www.youtube.com/watch?v=00bGHac-Ndg",
-   "desde": 0,
-   "hasta": 185,
-   "nota": "POR MIRAR: Varona",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 18,
+   "hasta": 22,
+   "nota": "Tel Mithryn, las puertas redondas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_3_1.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 22,
+   "hasta": 26,
+   "nota": "Tel Mithryn, la rampa de la torre",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_3_2.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 28,
+   "hasta": 31.4,
+   "nota": "Tel Mithryn desde la rampa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_3_3.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-038_1798252668",
+   "desde": 3.6,
+   "hasta": 7.1,
+   "nota": "se sale de Tel Mithryn por la ceniza",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
+   "clip": "bodega/p2_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -2223,12 +4059,42 @@
  "p2_4": [
   {
    "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
-   "desde": 125,
-   "hasta": 140,
-   "nota": "POR MIRAR: Neloth 2:05-2:20",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 127.3,
+   "hasta": 129.7,
+   "nota": "Neloth oye que Varona está muerta",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_4_1.mp4",
+   "recorte": [
+    0.28,
+    0.02,
+    0.74,
+    0.48
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 138.9,
+   "hasta": 142.4,
+   "nota": "Neloth pide otra mayordoma",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_4_2.mp4",
+   "recorte": [
+    0.28,
+    0.02,
+    0.74,
+    0.48
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-035_1798252585",
+   "desde": 3.7,
+   "hasta": 7.3,
+   "nota": "Neloth, de frente",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-035_1798252585.mp4",
+   "clip": "bodega/p2_4_3.mp4",
    "recorte": [
     0,
     0,
@@ -2239,13 +4105,43 @@
  ],
  "p2_5": [
   {
-   "url": "https://www.youtube.com/watch?v=BMeWP1AqLCE",
-   "desde": 0,
-   "hasta": 68,
-   "nota": "POR MIRAR: cuerpo de Varona",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 92.2,
+   "hasta": 93.4,
+   "nota": "el cadáver de Varona, de cerca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_5_1.mp4",
+   "recorte": [
+    0.28,
+    0.2,
+    0.78,
+    0.7
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 93.7,
+   "hasta": 95,
+   "nota": "se registra a Varona Nelas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_5_2.mp4",
+   "recorte": [
+    0.42,
+    0.06,
+    0.98,
+    0.62
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/_respaldo/scene-038_1798252668",
+   "desde": 7.1,
+   "hasta": 9.2,
+   "nota": "el camino entre la ceniza donde murió",
+   "estado": "visto",
+   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
+   "clip": "bodega/p2_5_3.mp4",
    "recorte": [
     0,
     0,
@@ -2288,13 +4184,28 @@
    ]
   },
   {
+   "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
+   "desde": 27.6,
+   "hasta": 31.2,
+   "nota": "Haming de cerca: recuerda a sus padres",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
+   "clip": "bodega/p1_1_2.mp4",
+   "recorte": [
+    0.13,
+    0,
+    0.87,
+    0.74
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
    "desde": 90,
    "hasta": 200,
    "nota": "POR MIRAR: la carreta pasa y el niño está con su padre",
    "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p1_1_2.mp4",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/p1_1_3.mp4",
    "recorte": [
     0,
     0,
@@ -2305,13 +4216,58 @@
  ],
  "p1_2": [
   {
-   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
-   "desde": 200,
-   "hasta": 560,
-   "nota": "POR MIRAR: Alduin, Torolf herido y Haming corriendo",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
+   "desde": 0,
+   "hasta": 4,
+   "nota": "Helgen en pleno ataque del dragón: Hadvar y el niño",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_2_1.mp4",
+   "recorte": [
+    0.23,
+    0.04,
+    1,
+    0.81
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-029_1798128390",
+   "desde": 1.2,
+   "hasta": 4.9,
+   "nota": "dentro del fuerte de Helgen: «Completed: Enter the Keep»",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-029_1798128390.mp4",
+   "clip": "bodega/p1_2_2.mp4",
+   "recorte": [
+    0.13,
+    0.02,
+    0.87,
+    0.76
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-029_1798128390",
+   "desde": 4.9,
+   "hasta": 8.6,
+   "nota": "«Escape Helgen»",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-029_1798128390.mp4",
+   "clip": "bodega/p1_2_3.mp4",
+   "recorte": [
+    0.13,
+    0.02,
+    0.87,
+    0.76
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 506.6,
+   "hasta": 509.6,
+   "nota": "la cabeza de Alduin entre las llamas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/p1_2_4.mp4",
    "recorte": [
     0,
     0,
@@ -2322,28 +4278,13 @@
  ],
  "p1_3": [
   {
-   "url": "https://www.youtube.com/watch?v=4uplWn0fBBM",
-   "desde": 0,
-   "hasta": 150,
-   "nota": "POR MIRAR: Choza de Froki por fuera",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p1_3_1.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
    "desde": 46,
    "hasta": 48,
    "nota": "Haming en la choza",
    "estado": "visto",
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
-   "clip": "bodega/p1_3_2.mp4",
+   "clip": "bodega/p1_3_1.mp4",
    "recorte": [
     0.13,
     0,
@@ -2358,12 +4299,42 @@
    "nota": "el abuelo Froki",
    "estado": "visto",
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
+   "clip": "bodega/p1_3_2.mp4",
+   "recorte": [
+    0.13,
+    0,
+    0.87,
+    0.74
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
+   "desde": 60.8,
+   "hasta": 63.4,
+   "nota": "Froki sentado a la mesa",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_3_3.mp4",
    "recorte": [
     0.13,
     0,
     0.87,
     0.74
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4uplWn0fBBM",
+   "desde": 0,
+   "hasta": 150,
+   "nota": "POR MIRAR: Choza de Froki por fuera",
+   "estado": "por mirar",
+   "en_disco": "",
+   "clip": "bodega/p1_3_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -2463,31 +4434,107 @@
  ],
  "p1_6": [
   {
-   "url": "https://www.youtube.com/watch?v=MYKoEHp30aM",
-   "desde": 106.6,
-   "hasta": 110.6,
-   "nota": "pelea con un dragón en la nieve",
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-061_1798559501",
+   "desde": 0,
+   "hasta": 3.9,
+   "nota": "un dragón volando encima, en pelea",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-033.mp4",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-061_1798559501.mp4",
    "clip": "bodega/p1_6_1.mp4",
    "recorte": [
-    0.11,
     0,
-    0.89,
-    0.78
+    0,
+    1,
+    1
    ]
   }
  ],
- "cierre_0": [],
+ "cierre_0": [
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-015_1798130451",
+   "desde": 0,
+   "hasta": 3.6,
+   "nota": "sales a caminar por La Grieta",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-015_1798130451.mp4",
+   "clip": "bodega/cierre_0_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-015_1798130451",
+   "desde": 3.6,
+   "hasta": 7.2,
+   "nota": "sales a caminar por La Grieta",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-015_1798130451.mp4",
+   "clip": "bodega/cierre_0_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
  "cierre_1": [
   {
-   "url": "https://www.youtube.com/watch?v=wwKpfT2e8GE",
-   "desde": 200.6,
-   "hasta": 204.2,
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-016_1798558646",
+   "desde": 0.2,
+   "hasta": 3.4,
    "nota": "paisaje de Skyrim",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-028.mp4",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-016_1798558646.mp4",
    "clip": "bodega/cierre_1_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-016_1798558646",
+   "desde": 3.4,
+   "hasta": 6.6,
+   "nota": "paisaje de Skyrim",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-016_1798558646.mp4",
+   "clip": "bodega/cierre_1_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-016_1798558646",
+   "desde": 6.6,
+   "hasta": 9.6,
+   "nota": "paisaje de Skyrim",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-016_1798558646.mp4",
+   "clip": "bodega/cierre_1_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-057_1798559244",
+   "desde": 1,
+   "hasta": 4.1,
+   "nota": "un caballo en la montaña",
+   "estado": "visto",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-057_1798559244.mp4",
+   "clip": "bodega/cierre_1_4.mp4",
    "recorte": [
     0,
     0,
@@ -2498,12 +4545,12 @@
  ],
  "cierre_2": [
   {
-   "url": "https://www.youtube.com/watch?v=dO_gtvPeRt4",
-   "desde": 807.2,
-   "hasta": 810.6,
-   "nota": "Fallout 4: caminando por el yermo",
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-057_1798559244",
+   "desde": 4.1,
+   "hasta": 7.4,
+   "nota": "fondo neutro bajo la tarjeta: el jinete sigue en la montaña",
    "estado": "visto",
-   "en_disco": "../fo_misiones_crueles/medios/scene-111.mp4",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-057_1798559244.mp4",
    "clip": "bodega/cierre_2_1.mp4",
    "recorte": [
     0,
@@ -2513,12 +4560,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=DwMXJGm_5xY",
-   "desde": 448.2,
-   "hasta": 451.8,
-   "nota": "Fallout 4: remolque y neón de noche",
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-107_1798560010",
+   "desde": 0,
+   "hasta": 2.4,
+   "nota": "Fallout 4: dentro de la servoarmadura",
    "estado": "visto",
-   "en_disco": "../fo_misiones_crueles/medios/scene-083.mp4",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-107_1798560010.mp4",
    "clip": "bodega/cierre_2_2.mp4",
    "recorte": [
     0,
@@ -2528,12 +4575,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=avEeK46nIEM",
-   "desde": 1384.5,
-   "hasta": 1388.1,
-   "nota": "Fallout 4 Far Harbor: muelle y capitana Avery",
+   "url": "https://www.youtube.com/watch?v=L:tes_enemigos_mal/_respaldo/scene-107_1798560010",
+   "desde": 2.4,
+   "hasta": 4.7,
+   "nota": "Fallout 4: dentro de la servoarmadura",
    "estado": "visto",
-   "en_disco": "../fo_misiones_crueles/medios/scene-120.mp4",
+   "en_disco": "../tes_enemigos_mal/medios/_respaldo/scene-107_1798560010.mp4",
    "clip": "bodega/cierre_2_3.mp4",
    "recorte": [
     0,
@@ -2545,12 +4592,12 @@
  ],
  "cierre_3": [
   {
-   "url": "https://www.youtube.com/watch?v=4uplWn0fBBM",
-   "desde": 0,
-   "hasta": 150,
-   "nota": "POR MIRAR: Choza de Froki por fuera",
-   "estado": "por mirar",
-   "en_disco": "",
+   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-018_1798128226",
+   "desde": 0.1,
+   "hasta": 3.2,
+   "nota": "a caballo por la montaña (en intro_2 lo tapa at_gancho)",
+   "estado": "visto",
+   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
    "clip": "bodega/cierre_3_1.mp4",
    "recorte": [
     0,
@@ -2572,6 +4619,36 @@
     0,
     0.87,
     0.74
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
+   "desde": 36.2,
+   "hasta": 39.4,
+   "nota": "Haming en la choza",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
+   "clip": "bodega/cierre_3_3.mp4",
+   "recorte": [
+    0.13,
+    0,
+    0.87,
+    0.74
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4uplWn0fBBM",
+   "desde": 0,
+   "hasta": 150,
+   "nota": "POR MIRAR: Choza de Froki por fuera",
+   "estado": "por mirar",
+   "en_disco": "",
+   "clip": "bodega/cierre_3_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],

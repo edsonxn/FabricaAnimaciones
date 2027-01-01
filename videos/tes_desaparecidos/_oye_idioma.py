@@ -1,11 +1,20 @@
-# Coteja los avisos de idioma: la frase ENTERA y la oración con su contexto, con idioma LIBRE (sin decirle que es español)
-import librosa,json
+# -*- coding: utf-8 -*-
+"""Comprueba las oraciones marcadas por idioma_voz: cada una sola y con su vecina, con idioma libre y forzado a español (en turno)."""
+import json, os, sys, difflib, re
+os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.stdout.reconfigure(encoding="utf-8")
+import numpy as np, librosa
 from faster_whisper import WhisperModel
-wm=WhisperModel('large-v3',device='cuda',compute_type='int8_float16'); I=json.load(open('videos/tes_desaparecidos/voz/idioma.json',encoding='utf8'))
-for k in 'intro_0 p1_4 p4_0 p4_3 p5_4 p1_1'.split():
-    y,sr=librosa.load(f'videos/tes_desaparecidos/voz/final/{k}.wav',sr=16000)
-    S,i=wm.transcribe(y,language=None,beam_size=5); print(k,'ENTERA',i.language,round(i.language_probability,2),' '.join(s.text for s in S),flush=True)
-    for q in I[k]:
-        if q['p']<.8:
-            t=y[int(max(0,q['t0']-.1)*sr):int((q['t1']+.1)*sr)]; S,i=wm.transcribe(t,language=None,beam_size=5)
-            print('   SOLA',i.language,round(i.language_probability,2),' '.join(s.text for s in S),flush=True)
+M = WhisperModel("large-v3", device="cuda", compute_type="int8_float16", local_files_only=True)
+I = json.load(open("voz/idioma.json", encoding="utf-8"))
+for k in sys.argv[1:]:
+    w, _ = librosa.load(f"voz/final/{k}.wav", sr=16000)
+    S = I[k] if isinstance(I[k], list) else next(v for v in I[k].values() if isinstance(v, list))
+    for s in S:
+        if s["p"] >= .8: continue
+        for nom, a, b in (("sola", s["t0"] - .1, s["t1"] + .15), ("con aire", s["t0"] - 4, s["t1"] + 4)):
+            x = w[int(max(0, a) * 16000):int(b * 16000)].astype("float32")
+            for L in (None, "es", "en"):
+                g, inf = M.transcribe(x, language=L, temperature=0, condition_on_previous_text=False, beam_size=5)
+                g = list(g); lp = np.mean([q.avg_logprob for q in g]) if g else -9
+                top = [(q, round(v, 2)) for q, v in (inf.all_language_probs or [])[:3]]
+                print(k, nom, L or "libre", inf.language, round(float(lp), 2), top, "|", " ".join(q.text.strip() for q in g)[:170])

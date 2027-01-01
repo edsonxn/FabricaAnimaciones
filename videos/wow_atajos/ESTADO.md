@@ -36,3 +36,4 @@
 - 31-dic (Tlacuache): 10 de 17 tomas 3D montadas con sus letreros (`capa2d.py`, CAPA por toma, tiempos de `atlas/tomas/_eventos2d.json`); revisadas con `_hoja_tomas.py` (72 cuadros). Los letreros de G1, P12A, P11A, P10C, P8B, P6A y P5A ya están escritos y entran solos al dibujarse; mirarlos entonces.
 
 - 31-dic 21:25: 17/17 tomas Atlas dibujadas; P12A y P10C miradas con letreros ✔. G1 y P8C se redibujan (personaje que brota): mirarlas al salir con _hoja_una.py.
+- [x] 31-dic 21:50 17 de 17 tomas 3D cerradas; G1 y P8C nuevas miradas con letreros ✔ (Kalimdor/Reinos del Este ahora salen antes de las nubes). Faltan clips.

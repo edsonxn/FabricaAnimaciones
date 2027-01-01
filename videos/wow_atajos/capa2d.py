@@ -17,7 +17,7 @@ import mg_viaje as VJ  # noqa: E402
 ORO, ROJO, AZUL, VERDE = A.ORO, (206, 52, 40), (70, 130, 230), (90, 190, 80)
 ARR = (960, 140)
 CAPA = {
-    "G1": [(3.4, 2.3, (470, 150), "KALIMDOR"), (3.4, 2.3, (1450, 150), "REINOS DEL ESTE"), (6.0, 2.2, "valanaar", "ISLA ZEPHRAS"), (11.34, 2.0, "barco_este", "ALTERAC")],
+    "G1": [(2.75, 2.0, (470, 150), "KALIMDOR"), (2.75, 2.0, (1450, 150), "REINOS DEL ESTE"), (6.0, 2.2, "valanaar", "ISLA ZEPHRAS"), (11.34, 2.0, "barco_este", "ALTERAC")],
     "G2": [(2.08, 2.9, ARR, "EL VIAJE LARGO, A PROPÓSITO"), (9.0, 2.1, "espera1", "LOS DE LA PUERTA", "siguen esperando")],
     "P12A": [(1.96, 2.2, ARR, "MITAD DE PRECIO", "", VERDE), (4.62, 1.9, "grifo", "+20 % DE VELOCIDAD", "", VERDE)],
     "P12B": [(2.77, 3.4, ARR, "UNA SEMANA, SIETE VIAJES")],

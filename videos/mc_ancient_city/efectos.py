@@ -243,12 +243,12 @@ FX = [
     mc(R("SIGN LANGUAGE", "so nobody makes a sound", "item/bell.png", y=.20), "invented a sign language", ("without making a sound|fin", .4), [], "rotulo señas"),   # 31-dic: el libro tapaba a los illagers hablando por señas (T12)
     # ---- portal
     mc(MC.linea_tiempo([(.17, "2022", "the frame", MC.BLANCO), (.83, "2026", "it opens", MC.AMARILLO)], x0=.14, x1=.86, y=.72, esc=7), "after four years of silence", ("It wasn't here|fin", .1), ["after four years", "finally turned it on"], "linea 2022-2026"),
-    mc(MC.captura(_WIKI("MCD2_Screenshot_5.png", 1.25), ojos=False, x=.70, y=.42, ancho=940), "It was in another game", ("Minecraft Dungeons Two|fin", .5), [], "foto dungeons ii"),   # 31-dic: el juego real, sobre T13
+    mc(MC.captura(_WIKI("MCD2_Screenshot_5.png", 1.25), ojos=False, x=.77, y=.26, ancho=760), "It was in another game", ("Minecraft Dungeons Two|fin", .5), [], "foto dungeons ii"),   # 31-dic: el juego real, sobre T13
     mc(C.notas(y=.84, paso=.26), "a row of eight note blocks", ("the portal wakes up|fin", .3), ["from red to purple"], "ocho notas"),
-    mc(T_("THE KEY WAS A SONG", None, y=.16, color=C.TURQUESA, esc=11), "the key was a song", ("the key was a song|fin", .7), [], "titulo cancion"),
-    mc(T_("SOUND KILLS YOU", "and it's the only way out", y=.18, esc=11), "And sound is also", ("the only way out|fin", .5), [], "titulo sonido"),
-    mc(MC.captura(_WIKI("MCD2_Sift_ambience_1.png"), ojos=False, x=.74, y=.68, ancho=860), "there's a whole dimension", ("where sculk comes from|fin", .4), [], "foto del sift"),   # 31-dic: captura oficial, sobre la recreación de T13
-    mc(T_("THE SIFT", "where sculk comes from", y=.20, color=C.TURQUESA, esc=15), "It's called the Sift", ("where sculk comes from|fin", .4), [], "titulo sift"),
+    mc(T_("THE KEY WAS A SONG", None, y=.08, color=MC.AMARILLO, esc=11), "the key was a song", ("the key was a song|fin", .7), [], "titulo cancion"),
+    mc(T_("SOUND KILLS YOU", "and it's the only way out", y=.33, esc=11), "And sound is also", ("the only way out|fin", -.6), [], "titulo sonido"),
+    mc(MC.captura(_WIKI("MCD2_Sift_ambience_1.png"), ojos=False, x=.5, y=.49, ancho=900), "there's a whole dimension", ("where sculk comes from|fin", .4), [], "foto del sift"),   # 31-dic: captura oficial, sobre la recreación de T13
+    mc(T_("THE SIFT", "where sculk comes from", y=.08, color=MC.AMARILLO, esc=13), "It's called the Sift", ("where sculk comes from|fin", .4), [], "titulo sift"),
     # ---- nombre
     mc(MC.etiqueta("Singer", y=.16, esc=12, opaco=215), "These are the singers", ("They're peaceful|fin", .4), [], "etiqueta singer"),
     mc(C.codigo(["sfx_mob_healthyWarden_idle.ogg", "sfx_mob_healthyWarden_sing_singleNoteF-"], "healthyWarden", "healthy warden", "THE SINGER'S OWN SOUND FILES", y=.21), "that name is in the files", ("It's healthy warden|fin", 1.0), ["It isn't singer", "It's healthy warden"], "codigo healthy warden"),

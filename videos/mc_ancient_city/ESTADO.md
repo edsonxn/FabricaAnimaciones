@@ -75,3 +75,4 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 
 - 31-dic 21:38: **MASTER EN LA FILA** (`_master.log`: fx → mezcla → video en paralelo n=4 → final → verificar → voz ES). Si se cortó por la suspensión, volver a formar lo que falte.
 - Cuota Atlas 74 % ✔ (faltaba copiar `atlas/final/_lista.json` a `atlas/tomas/`). Textos en 21 idiomas: `idiomas_extra.py` + `_youtube.py`; 19 usan `salida/miniatura_sintexto.jpg` (la hace el agente de miniaturas). Decisión: sin foto de la woodland mansion si no baja (el nombre ya sale en pantalla); `Z07oNUv9-Bk` descartado (casi negro, subtítulos).
+- [x] 31-dic 21:45 8 clips del cuarto secreto cambiados por jE67im87Xa0 (claros, mirados en previews/nuevos.jpg); 74/74. Falta previews/citas_audio.mp3, se saca del MASTER.

@@ -1373,6 +1373,17 @@ Notas de Edson al capítulo 1 («Siete costillas»). Todo opt-in; `atlas.js` y `
 - **Ventana de misión** (`nucleo/mg_mision_juego.py`): piezas originales del juego y cursor que acepta. Solo con texto real de la misión, nunca de relleno.
 - **Repaso antes de renderizar:** `repaso_aj.py arma | hojas` saca un cuadro por plano de todas las escenas y arma las hojas.
 
+### 15.5 ESCENARIO COMPLETO: fondo, interiores, vida y rutas (27-dic-2026 · RGC §R87) — OBLIGATORIO antes de dirigir
+Lista por escenario, con un cuadro real hacia cada lado que use la cámara:
+- **Fondo:** exportar también las casillas VECINAS del terreno (no solo la del lugar), con sus cerros y árboles; si aun así queda horizonte pelón, siluetas de montaña de la zona con neblina. `lugar.py` puede dejar fuera piezas con `fuera=(…)`: revisar qué se quitó y que no deje un hueco (así perdió su interior la entrada de las Minas).
+- **Sin cielo entre los árboles (Edson, 28-dic-2026; OBLIGATORIO en Nadie Lee la Misión, `docs/img_asi_no_cielo.jpg`):** los bosques del juego son ralos y por debajo de las copas se cuela el cielo aunque estén todos los árboles reales. Se cierra con tres cinturones de modelos de la MISMA zona alrededor de la acción: copas enormes (cada ~15 yd), árboles medianos y pinos (cada 7-9) y arbustos sueltos (cada 8; más juntos parecen barda), de 26-33 yd hasta 110-150, más neblina del color del bosque para que se separen las capas. Función lista: `bosque(...)` en `videos/novela_comica_prueba/lugar_c.py` (`limpio` = zona de acción, `conos` = vista que no se tapa, `sol` = lado sin copas para no apagar la escena); cuesta ~200 mil triángulos. Medidor: `python nucleo/atlas3d/hueco_cielo.py toma.json [--cuadros …] [--hoja x.jpg]`, tope 3 % del cuadro. Medido en la prueba: de 31 % a 0 %.
+- **Roca de cueva:** malla con salientes y textura nítida del juego, en café-gris; faroles que la rocen de lado; vigas y pasarelas pegadas. Una mancha lisa azul se lee como cielo nocturno.
+- **Bocas y huecos:** detrás de cada puerta, ventana, casco roto o techo abierto se pone lo que de verdad hay ahí. Nunca un degradado.
+- **Fauna y utilería viva:** animación de reposo del modelo, desfasada; fuego, humo, vapor y telas en movimiento.
+- **Rutas:** comprobador en CPU de cuerpos y pies contra la geometría, en todos los cuadros; validarlo primero con un caso que se sepa malo.
+- **Gestos:** tira de 6-8 cuadros por segundo de cada gesto DESDE la cámara del plano (un brazo que va a la nuca desaparece visto de frente); el comprobador avisa de muñecas y codos detrás o dentro del torso.
+- **Objeto en la mano:** se comprueba el agarre en un cuadro a 1080p con luz real, al subir, arriba y al bajar (no basta la tira); y que siga en la mano en el plano siguiente.
+- **Orden:** escenario aprobado → rutas sin choques → tomas → revisor aparte → render.
 ### 15.4 Albion «vestir»: escenario, elenco, cámara y nombres del mapa (26-dic-2026 · Ajolote · `nucleo/atlas3d/albion/vestir.py`, `vestir.js`, `vestuario_tomas.js`)
 Se aplica encima de una toma de Albion ya hecha: `E = vestir.viste(E, 'T1')`. No toca tiempos ni acciones y todas las piezas son del juego. Ejemplo y qué conviene en cada toma: `videos/_kit_atlas3d/ajolote/2026-12-26_albion/COMO_USARLO.md`.
 - **`alb_viste {toma, paleta?, ajuste?, sombras?, silueta?, plata?}`**: cinco paletas (`salon`, `boveda`, `tarde`, `yermo`, `noche`), siempre luz fría contra cálida. La receta de cada toma vive en `vestuario_tomas.js`. Herramientas para una toma nueva: `mueble`, `grupo` (almacén, taberna, armería, ruina, campamento…), `lumbre`, `rayo`, `motas`, `terreno`, `cielo`, `quita`, `mueve`, `regula` (baja las luces de la toma), `gira` (voltea a los de espaldas) y `protagonista` (luz de cara que lo sigue).
@@ -1380,3 +1391,113 @@ Se aplica encima de una toma de Albion ya hecha: `E = vestir.viste(E, 'T1')`. No
 - **`E.elenco = {papel: 'pj3/…'}`**: cambia el traje de un papel sin tocar la toma. **`E.reposo = 1`**: baja los brazos abiertos cuando cuelgan; no toca un gesto con la mano arriba.
 - **`alb_elenco {gente}`**: hoja para ver los trajes juntos antes de repartirlos.
 - **Trampas:** los libreros van con `ry 90` (con −90 se ven por detrás) · los muros del castillo tienen la cara desplazada: se corrigen con `mueve` · un aro que suma luz desaparece sobre arena clara, ahí va como pintura · hay trajes de pechera sin botas: ponerlas con `zap` en `elenco_v2.py` · las piezas de mujer traen 31 huesos y se emparejan por huella.
+### 15.6 KIT CÓMICO: comedia exagerada con efectos (28-dic-2026 · Tlacuache + Ajolote · `capas_comica.js`, `capas_comica_fx.js`, `comica_post.py` en `nucleo/atlas3d/`)
+Para gags de Nadie Lee la Misión al ritmo del Capitán Grim (se copia el oficio, nunca un chiste, un personaje ni un cuadro suyo). Edson, 28-dic: «le faltan efectos para verse mejor como el video de referencia». Ejemplo completo: `videos/novela_comica_prueba/` (`base.py` = luz y revelado, `toma.py` = actuación y efectos, `post.py` = golpes de cámara, `mezcla.py` = sonido; `FX=0` lo hace sin efectos para comparar). Módulos, en este orden: `capas_accion`, `capas_vancleef`, `capas_pro`, `materiales_novela`, `capas_comica`, `capas_comica_fx`.
+
+**Qué hace que la referencia se vea bien (en este orden):** 1) luz: brillo suave en lo claro, contraste alto, fondo más oscuro que el personaje; 2) lente: fondo desenfocado en todo acercamiento; 3) el golpe dura 2-4 cuadros y luego TODO se congela; 4) plano abierto quieto contra cara pegada a la cámara; 5) la interfaz del juego como remate. Los adornos van al final.
+
+**Revelado** (`L["rev"]` en `base.py`): `ap` desenfoque en px por plano (abierto 5-7, medio 9-11, acercamiento 14), `bloom` .8-.9 con `umbral` .55, `con` 1.2, `vin` .5, sombras azules y luces cálidas. `exp` con claves baja a .6-.8 mientras hay aura: así la luz del efecto manda. `corta((t, v), …)` da un valor por plano sin transición.
+
+**Actor** (`comico`): todo con claves (reloj de cada animación, aplastar, vuelco, huesos). Nuevo: `borde: [color, fuerza]` (filo de luz que lo despega del fondo, 1.5-1.8) y `sombra: [radio, opacidad]` (contacto con el piso). Fantasmas: `fantasma`, sin `borde`.
+
+| Efecto 3D | Para qué | Claves |
+|---|---|---|
+| `fx_aura` | se cree héroe: llamarada, luz, chispas y piedras que flotan | `actor, k [[t, 0-1]], color, color2, alto, ancho, brillo, luz, frente, hueco, chispas, piedras` (plano abierto: `hueco .75, frente .05`, o se come al personaje) |
+| `fx_estela` | cinta de luz de un arma que sigue su punta real | `actor, cosa` (cuál de `lleva`)`, t [[a, b]], dura, color, color2, k, de` |
+| `fx_onda` | anillo en el piso, cráter de tierra y piedras que saltan | `lista [{t, x, y, z, r, dur, piedras, fuerza, grieta, queda, tam, color, tierra}]` |
+| `fx_gota` | sudor que resbala por la frente | `actor, lista [{t, dur, der, arr, fre, baja, r}]` (yardas desde la cabeza, vistas por la cámara) |
+| `fx_aire` | polvo brillante y hojas con viento | `x, y, z, radio, alto, motas, hojas, viento, color, sube` |
+| `fx_haces` | rayos de sol o de luna entre los árboles | `lista [{x, y, z, ancho, largo, inc, op, a}], color, k` (op ≤ .17; más se ve como reflector) |
+| `fx_resplandor` | luz puntual con claves | `actor` o `x, y, z`; `int, color, dist` |
+
+| Golpe de cámara (`comica_post.Efectos`, sin volver a dibujar el 3D) | Cuándo |
+|---|---|
+| `golpe` acercón que rebota con estallido | todo choque; fuerza según el peso (.3 la espada, 1.25 el manotazo) |
+| `impacto` 2 cuadros de tinta | UNA vez por gag, en EL madrazo. Nunca parpadeos seguidos |
+| `lineas` líneas de concentración | cuando presume o carga poder |
+| `barrido` latigazo montado en el corte | cambios de lugar o susto; no en todos los cortes |
+| `velocidad`, `destello`, `oscuro`, `congela` | carrera, chispazo, apagar el mundo, peso del golpe |
+
+**Regla de comedia:** el efecto grande va donde el personaje SE CREE grande y se apaga en seco donde falla (aura, torbellino y música al tope → sale un «1» chiquito). Si todo brilla, nada da risa. En la cara inocente, el silencio y la fila de fantasmas no hay efectos de golpe.
+**Lo que enseñó el crítico a ciegas (28-dic; escogió la versión con efectos):** el dato del remate (el «1») va GRANDE, separado del cuerpo, ~1 s y sin ningún efecto alrededor · un personaje jorobado visto de espaldas parece decapitado: que ya venga volteando cuando entra el corte · el que sale volando se ve irse, hacerse chiquito y acabar en un brillito · nadie se queda 2 s sin gesto (el ángel suspira y niega) · se acaba en una REACCIÓN de cerca (el gnomo voltea a cámara con la fila detrás), nunca en el plano abierto.
+**Sonido:** cada efecto con el suyo, del juego (`exp/son_fx.py` baja por número de archivo: carga sagrada, Avatar, Torbellino, Ola de choque, Atronar), y se corta con el efecto.
+**Trampas:** los tipos `aura` y `gota` ya existen en `atlas.js` con otro sentido: por eso el `fx_` · los `fx_` con `actor` van DESPUÉS de su `comico` · las piedras del aura se esconden a menos de 2.4 yd de la cámara (se atravesaban) · el corte de cámara se ve un cuadro antes de lo escrito: las ventanas `ve` empiezan .05 antes · no poner `estrella` encima de un `impacto` · probar los golpes sobre un video ya hecho con `ve_imp.py`, sin GPU.
+**Antes de dar por bueno:** `borrador.sh` (540p, unos 3 min de máquina) mide el cielo, saca tiras por gesto y dos hojas sin nombre (antes y después) para el crítico a ciegas.
+
+**Modelos de VANILLA para la comedia (Edson, 28-dic: «los de vanilla dan más risa»).** La cara vieja y tiesa, pegada a la lente, ES el chiste; los modelos nuevos actúan demasiado bien.
+1. `python nucleo/atlas3d/wowexport/classic.py` abre la copia propia de wow.export con Classic Era y deja lista la pestaña de personajes.
+2. `videos/novela_comica_prueba/exp/vanilla.py ver|saca <clave>` viste y exporta jugadores (cara, pelo y armadura en `exp/elenco.json`) con 40 animaciones; `vanilla2.py`, criaturas y armas. ~3-5 MB cada uno.
+3. Cerrar al final: `python nucleo/atlas3d/wowexport/puente.py cerrar`. Nunca pedirle la lista completa de archivos por el puente: se atora; buscar nombres en `C:/tmp_gavilan/datos/Default/casc/listfile/listfile-strings.dat`.
+4. La quijada (`Jaw`) se mueve con el volumen de la voz: `voces_v2.py` → `boca(quien)`. La misma tabla de frases alimenta boca y mezcla, así nunca se desfasan.
+
+**Receta de humor (mecanismo, no chistes; `referencia_grim.md` § «Los dos videos de Edson»):** jugadores en llamada, no personajes · cada uno con UNA terquedad y seguro de tener la razón · lo épico tocado en serio para una estupidez · cara tiesa 1.5-3.5 s · corte al inútil · el desastre, lejos o en negro · los muertos siguen discutiendo · el remate lo da la interfaz con el texto exacto del juego · alguien a quien querer. Prueba antes de animar: ¿le pasó a cualquiera que jugó?
+
+**Trampa del corte (28-dic):** `cam`/`libre` ya ponen el corte de cámara medio cuadro antes; pasarle `t - 1/60` lo adelanta un cuadro entero y sale un cuadro suelto con el plano nuevo y los personajes viejos. A la cámara, el tiempo tal cual y en múltiplos de 1/30; a los actores (`ve`, `pos`, `giro`), `t - 1/60`. Se comprueba con `videos/novela_comica_prueba/cortes.py`.
+
+**Lecciones de actuación cómica (28-dic, `videos/novela_comica_prueba/toma2.py`):**
+- **Pose fija:** el `Stand` de Hogger voltea solo; `Stand#1` se queda de frente. Un golpe congelado en lo alto = `Attack1H` detenido en 0.25 s.
+- **Caminar parejo:** las posiciones llevan curva `"l"`; con la curva normal el personaje arranca y frena en cada clave.
+- **Se ve quién habla:** cámara casi de frente (unos 30° de lado) y la cabeza girada hacia ella; las hombreras de vanilla tapan media cara desde cualquier otro lado.
+- **El momento grande del personaje chico va en plano medio, nunca en el abierto.** Atrás se deja la consecuencia desenfocada (sus tres amigos tirados mientras él dice «¡Ay, gracias!»).
+- **Mantener lados entre planos:** quien estaba a la derecha sigue a la derecha, y nadie desaparece entre dos planos seguidos.
+- **Barbas de vanilla con hoyo:** al exportar, algunas barbas humanas no traen la pieza de la mejilla y se ve el fondo a través de la cara. Mirar la cabeza ampliada antes de animar; se cierra con `exp/patillas.py`.
+- **Acortar sin mover todo:** `SALTO` y `sale()` quitan un tramo de la toma en letreros y sonido sin tocar los demás tiempos.
+- **Voces:** los personajes grabados juntos (`platica.py`), y cada frase cortada por palabra (`voces_v2.py`) para que no se cuele la sílaba de la vecina.
+
+**Cómo hace reír Gorak's Guide (28-dic, seis videos vistos cuadro por cuadro: `9CjN4hxOA6o`, `9s6vLcMgDWU` Herbalism, `ICngbsdfkPA`, `U-5xU3Rn__E`, `FfKEulrqlmk`, `IHyhXS4_TF8`; se copia el mecanismo, nunca un chiste):**
+- **Arathi (1-ene, `hUDjMXh1Ycg`, 3 min medidos):** ~107 cortes, mediana 2,0 s, pero la cara tiesa aguanta 5-8 s; lo ruidoso a −11/−15 dB contra −42/−45 en lo callado, y silencio total pegado al golpe; plan perfecto contra realidad, el puesto que nadie quiere, tragedia en cadena, villanos que solo voltean a verse. Sin una sola voz grabada: pasos, golpes y gritos del juego.
+- **Una regla del juego que todos sufrieron, tomada al pie de la letra.** Una cosa ridículamente chica le gana a un gigante (el guerrero que no puede arrancar una flor). UN solo problema por video; todo lo demás son intentos.
+- **Escalera de intentos:** la mano → a jalones → el cuerpo entero → una herramienta → de cara al piso. Luego pasa otro y lo hace sin esfuerzo y FELIZ (lo más comentado del video). El final deshace el principio: mismo lugar, misma toma, premio tachado.
+- **El letrero del juego es el remate:** el mismo texto blanco sobre el objeto, siempre igual; si insiste rápido, se apilan cinco.
+- **Cámara QUIETA** (nada de acercamientos lentos): se repite el MISMO encuadre en cada intento, el objeto abajo en un tercio y el personaje llenando el resto. Fondo limpio.
+- **Ritmo del movimiento:** aguanta la pose 1-1.5 s (tiembla, voltea al cielo) → el cambio ocurre en 2-3 cuadros → se queda tirado y quieto 1 s más. Brazos y piernas exagerados, el cuerpo sale y entra de cuadro.
+- **Reacción = cara tiesa** del otro, sin moverse, 1-2 s; el cuerpo chistoso asomándose despacio por abajo del cuadro.
+- **Números:** 44-66 cortes en 85-107 s (mediana 1.2-1.7 s) con 3-4 planos largos de 5-9 s; sonido bajito casi siempre (−30 dB) y golpes a −9: el contraste es el chiste. Casi sin auras, líneas de manga ni destellos.
+
+**Comedia SIN voces: lo que se le sumó al kit con «La escolta» (28-dic, `videos/novela_escolta/`; Edson prefiere sonidos y movimiento a diálogo):**
+- **Ojos saltones** `ojos=dict(p=[x, y, z], r=)` del `comico` y claves `[t, tamaño, pupila, mira a los lados, mira arriba]`: 0 = cara pintada de vanilla, y de golpe 1.3-1.6 = susto. El chiste es que salgan y se metan en seco. Ajustarlos con `exp/cara.py` (frente y 3/4): si la pupila no se ve, van demasiado adentro de la cabeza (subir `x`).
+- **Manos que llegan** `agarra=dict(R=…, L=…)` y `mR`/`mL`: empujar, jalar, cargar, pellizcar. Los modelos sin nombre de hueso de brazo (gnolls) ya se resuelven solos. Lo que va en la mano sin girar con ella: `lleva[].firme`.
+- **`fx_miradas`** (ojos que brillan y parpadean en lo oscuro), **`fx_monedas`** (lluvia que hace montón), **`fx_lazo`** (cuerda que cuelga entre actores), **`cosa.estira`** (papel que se desenrolla, cosas que se aplastan).
+- **Un sonido como metrónomo:** el *tac* del bastón cae exacto en cada paso (`TAC`, `cicla`) y los cortes van sobre él; callarlo es el susto.
+- **Vistazo barato antes de la fila:** `exp/mira.py <toma.json> salida.jpg t…` (procesador, 10 s) y `exp/mide.py <toma.json> actor hueso t…` (dónde quedó una mano o una cabeza, para apuntar la cámara y el brazo sin adivinar).
+- **Trampas que costaron rato:** arbustos y cercas del lado de la cámara tapan TODO: `despeja()` en `lugar_e.py` · tijeretazo a una viga = pedazos flotando: se quita la pieza unida completa · huecos entre hojas o tablas: `con_telon()`, una pared con textura detrás del último árbol · `KneelLoop` deja al personaje doblado: enderezarlo con SpineLow +30 y SpineUp +26 · el `Stand` de Hogger mueve la cabeza media yarda: congelarlo con `k` en los acercamientos.
+- **Cuadro fantasma en el corte (28-dic, La escolta):** si el plano anterior termina caminando, su última clave cae DESPUÉS del corte adelantado (t−1/60) y el personaje sale doble un cuadro; `cortes.py` no lo ve. `Actor.plano` ya borra lo que sobra; en un kit propio, recortar las claves viejas con t ≥ corte. **Cámara tras el hombro:** comprobar en `exp/mira.py` que el héroe no tape a quien presenta (el lobo salió escondido). Fondo de emergencia del bosque = verde monte (`_MONTE`), nunca azul.
+
+## 16. Kit de escenarios de Runa: cuartos de Elden Ring con luz horneada (Ajolote, 29-dic-2026)
+
+**Para qué:** interiores y patios construidos (Mesa Redonda, alcoba, cuarto de D, salón, iglesia) que estén al nivel de los personajes recortados. Nació de «parece un videojuego de Nintendo 64». Módulo propio y opt-in: `nucleo/atlas3d/runa/`; ni `atlas.js` ni `capas_pro.js` cambian.
+
+**La cadena (cada paso deja un archivo y se repite solo):**
+1. `texturas_runa.py` materiales por código en `videos/_kit_atlas3d/runa/tex/` (sillar, sillar claro, losa, tabla, roble, barro, lino, lana, metal, talla), con relieve, cavidad y desgaste.
+2. `escenas_runa.py <escena>` arma la geometría (`malla.py`: muros con sillares que salen de verdad, dovelas, torno, telas simuladas con peso, relieves tallados, libros, velas).
+3. `hornear.py` (Blender, Cycles) calcula la luz por GRUPOS (`velas`, `chimenea`, `frio`, `cama`, `sol`, `cielo`) y la oclusión (`ao`); la toma sube y baja cada grupo con claves sin volver a hornear.
+4. `escenario_runa.js` pinta: `mesa_redonda_er`, `iglesia_er`, `figura_er` (personaje con la luz del cuarto, contraluz, sombra y pies que pisan), `sangre_er`.
+
+`E.modulos` = [los de la toma…, `/nucleo/atlas3d/runa/escenario_runa.js`, `/nucleo/atlas3d/capas_pro.js`], el pro siempre al final. Ejemplo completo: `videos/er_fia_atrocidades/atlas/tomas_v2.py` (convierte las tomas viejas sin tocar cámara, anclas ni rótulos).
+
+| Opción | Dónde | Qué hace |
+|---|---|---|
+| `zonas` | `mesa_redonda_er` | qué cuartos se cargan: `alcoba`, `cuarto_d`, `salon` |
+| `luz {velas, frio, chimenea, cama}` · `{sol, velas, cielo, frio}` | mesa · iglesia | fuerza de cada grupo |
+| `ambiente` (.03 mesa, .015 iglesia) | los dos | relleno parejo: levanta lo negro sin tocar velas ni sol |
+| `ao [contacto, ancha]` ([2, .5] mesa, [2.5, .5] iglesia) | los dos | oclusión horneada; `[0, 0]` la apaga |
+| `claro`, `luzPropia`, `asiento [x, z, ancho, fondo]`, `pisa` | `figura_er` | exposición del recorte, sombra sobre la cama, pies apoyados |
+
+**Oclusión (Edson, 29-dic: «métele SSAO para que se vean mejor las orillas»): dos capas.** El cuarto la lleva HORNEADA en dos tamaños (contacto 13 cm y ancha 75 cm; en la iglesia 24 y 90): no tiene ruido, halo ni parpadeo posible. Lo que se mueve (personajes, portón, sillas) usa la del módulo final: `ao .90, aoRadio .15`. `ambientacion.ao` va en 0 para no oscurecer dos veces.
+
+**Trampas que costaron rato:**
+- Rearmar una escena obliga a hornearla otra vez: las cartas de luz cambian de lugar y salen parches de otro color. Nunca rearmar mientras su horneado corre o espera en la fila.
+- Dos superficies a menos de 2 cm con `bulto` se atraviesan y dejan hoyos negros (interior de vasijas, relieve del altar).
+- Un perfil de torno con puntos muy juntos se enreda al suavizarse: franja negra. Los anillos finos van en la textura.
+- El sol entra solo por el arco gracias a una tapa invisible; el foco del sol es ancho y se apaga poco a poco, o el patio queda más oscuro que el umbral.
+- Desenfocar con `filter` del lienzo en cada trazo se come la memoria (24 GB): se dibuja una vez y se desenfoca el conjunto.
+
+**Aire, desorden y cera (29-dic, tarde):** `haz` (en `iglesia_er` y `mesa_redonda_er`: rebanadas de luz con polvo; .28 iglesia, .10 cuarto frío; más lava el cuadro) · `papeles`, `tiestos`, `hojarasca`, `suelo_suelto` en `escenas_runa.py` (lo que nadie barrió) · `cera_er` (después de `rito_fi`: poros, escurridos, hollín y mecha con brasa solo en la punta) · `vacio_er` (mar de bruma que gira despacio bajo una casa vista desde arriba; en vez de fondo liso).
+
+**Comandos:** `cuadros_v2.py <tomas>` = hoja con letreros para el revisor · `entrega_v2.py <tomas>` = 3D + letreros + comparación de cuadros y anclas contra la toma vieja · `parpadeo_v2.py <toma> [t0 t1]` = temblor de la nueva contra la vieja · `lote.py` (`al_dia`) vuelve a hornear solo los cuartos rearmados.
+
+**Lo que solo vio el revisor aparte (mirarlo siempre):** almohadas y cojines con la esquina en el aire (se asientan por su borde más bajo, no por el centro) · el recorte de una prenda trae puños sueltos y sombra pintada: se limpian antes de acostarla · un cuerpo tapado se tapa ENTERO, una cabeza de bola se lee como pelota · la tela de abajo nunca asoma por la de encima (se hunde donde está tapada) · junta de piedra = una tira de mortero del ancho de la junta (una caja entera escondida hornea negro) · dos pisos que se encuentran llevan escalón de piedra.
+
+**Lo que solo se vio en el mp4 completo (mirar SIEMPRE los cruces de puerta a 12-15 cuadros por segundo antes de entregar):** dos cuartos vecinos con el arco de la MISMA medida pelean cara contra cara y salen parches blancos (el del segundo cuarto va 8 cm más ancho por lado) · una hoja de puerta no gira más de 82° mientras la cámara cruza (se mete en la piedra) y se abre del todo cuando ya pasó, o su argolla se queda asomada en la orilla · cera: base marfil, no amarilla (con luz naranja se ve de barro), y escurridos sumados suave, nunca con `max` (deja raya negra).
+
+**Tiempos medidos (RTX 4060):** hornear alcoba 200 s, iglesia 250 s, salón 150 s, cuarto de D 100-150 s; cuadro de prueba 5 s; toma final 0,43 s por cuadro más 30 s de carga (14 s de toma = 209 s).

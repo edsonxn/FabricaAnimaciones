@@ -82,3 +82,9 @@ Episodio 1, mismo título en las tres: **A personaje** (cara en primer plano, ve
 ## Cuánto se corrige y cuánto cuesta (30-dic-2026)
 - **Edson, para lo que falta del capítulo 2: «Sí, solo lo notorio».** Se corrige lo que se ve con la escena corrida a velocidad normal; lo de 1-2 cuadros que solo sale pausando se anota y se queda (si da un tirón o parpadeo visible, sí se corrige). Para otros capítulos no lo ha dicho.
 - **Costo medido:** capítulo 1 = 22,6 min, 24 escenas, ~3 personajes por escena, 4,6 días hasta el MASTER. Capítulo 2 = 12 min, 16 escenas, ~8 personajes por escena, 4,2 días y sin terminar (casi uno en pausa). Lo caro es la gente en pantalla y las reglas nuevas con escenas ya dibujadas: desde el capítulo 3, reglas cerradas ANTES de dibujar y menos personajes por escena donde la historia lo permita.
+
+## Comedia SIN voces: referencia «The Trials of Arathi Basin» (Edson, 1-ene-2027, `youtu.be/hUDjMXh1Ycg`)
+- Pidió primero el análisis del humor y una propuesta; después, UNA escena de 30 s de ese tipo. **No se anima hasta que escoja.**
+- Medido: ~107 cortes, mediana 2,0 s; partes ruidosas a −11/−15 dB contra partes calladas a −42/−45 dB, y silencio total justo en el remate. Lo que aguanta 5-8 s quieto es la cara, no la acción.
+- Mecanismos: plan perfecto contra lo que de verdad pasa · el puesto que nadie quiere · barra del juego contra enemigos que se acercan SIN prisa · consecuencia en cadena (el que salta en una escena cae en la otra) · salto heroico en cámara lenta que acaba de cara al piso · los villanos solo voltean a verse.
+- Propuestas dadas: **A «El elevador» (Entrañas; recomendada)** · B «El cofre» (limpias el campamento y otro lo abre) · C «Sígueme, voy al baño» (ojo: el Ausente ya sale en la escena 4 de los orcos).

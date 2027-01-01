@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D)
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 C = "bodega/_crudo"; M = f"{C}/_meta.json"; os.makedirs(C, exist_ok=True)
 meta = json.load(open(M, encoding="utf-8")) if os.path.exists(M) else {}
-PAUSA = 155
+PAUSA = 75
 FMT = "bv*[height<=1080][height>=720][vcodec^=avc1]/bv*[height<=1080][vcodec^=avc1]/b[height<=1080]"
 
 
@@ -28,7 +28,8 @@ def baja(vid, T):
     for t in T: cmd += ["--download-sections", "*" + t]
     try: r = subprocess.run(cmd + ["--", vid], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
     except subprocess.TimeoutExpired: print("LENTO", vid, flush=True); return "mal"
-    if "not a bot" in (r.stderr or "") or "3436169992" in (r.stderr or "") or "403" in (r.stderr or ""): return "bot"   # 3436169992 = HTTP 403 de ffmpeg
+    if "not a bot" in (r.stderr or "") or "3436169992" in (r.stderr or "") or "403" in (r.stderr or ""):
+        print("ERROR", vid, (r.stderr or "")[-300:].strip().replace("\n", " / "), flush=True); return "bot"   # 3436169992 = HTTP 403 de ffmpeg
     c, t, d, h, f, fps = ((r.stdout.strip().splitlines() or [""])[0].split("\t") + [""] * 6)[:6]
     for q in T:
         n = f"{vid}@{q}"; p = f"{C}/{n}.mp4"

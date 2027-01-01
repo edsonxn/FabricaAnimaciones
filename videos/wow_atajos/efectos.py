@@ -344,6 +344,10 @@ for _d in FX:                       # golpes suaves bajo la voz (§R16)
             PISTAS.append(dict(sfx=_s, en=round(_d["en"] + .2, 2), vol=_v))
 PISTAS.append(dict(sfx="pasos", en=T("Cruzas", k="p1_4"), vol=.26))
 PISTAS.append(dict(sfx="wow_subir_nivel", en=T("Nos vemos en Azeroth", k="cierre_3"), vol=.25))
+_NIV = _json.load(open(os.path.join(_D, "atlas", "sfx_niveles.json"), encoding="utf-8"))      # dB propios de cada archivo (1-ene)
+def _vol_toma(ruta, v):             # ningún sonido de toma pasa de -23 dB (pasos, -26): la voz va a -12 y los efectos ≥ 7 dB debajo
+    _n = os.path.splitext(os.path.basename(ruta))[0]
+    return round(min(v * .42, 10 ** (((-26 if "paso" in _n else -23) - (2.5 if _nm == "P10B" else 0) - _NIV.get(_n, -12)) / 20)), 3)
 for _nm, (_t0, _t1) in ORD:
     _js = os.path.join(_D, "atlas", "render", _nm + "_sfx.json")
     if not os.path.exists(_js):
@@ -355,7 +359,7 @@ for _nm, (_t0, _t1) in ORD:
             import subprocess as _sp
             _sp.run(["ffmpeg", "-v", "error", "-y", "-i", _ruta, "-ar", "44100", _mp3])
         if os.path.exists(_mp3):
-            PISTAS.append(dict(sfx=_nom, en=round(_t0 + _t, 3), vol=round(_v * .5, 2)))
+            PISTAS.append(dict(sfx=_nom, en=round(_t0 + _t, 3), vol=_vol_toma(_ruta, _v)))
 if _MALAS:
     raise SystemExit("efectos: no encuentro en la voz: " + "; ".join(f"«{a}» ({b})" for a, b in _MALAS))
 

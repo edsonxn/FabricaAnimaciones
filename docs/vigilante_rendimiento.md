@@ -162,3 +162,63 @@ La misma toma con y sin turbo, y con menos muestras (piden tarjeta) · cuánto s
 Edson: «cuida esos procesos que solo estorban o ocupan cosas». El guardián solo miraba trabajos de GPU; un `yt-dlp` suelto llevaba 1 h 20 min sin bajar nada.
 Ahora `guardian_gpu.vigia_bajadas` suelta la descarga que pasa 10 min quieta o vive 30 min con menos de 30 MB (mata solo esa descarga; el script que la lanzó sigue).
 Probado con una colgada, una que sí baja y un proceso ajeno: solo cayó la colgada. Los demás procesos sueltos sin GPU siguen sin vigilancia automática.
+
+## Ronda 3 (1-ene-2027, 11:23)
+Ventana: 31-dic 11:23 → 1-ene 11:23, sin la noche suspendida. Nada aplicado. **Usé la tarjeta 52 s**, formado en `turno.py` con la fila vacía (11:24:28-11:25:20, `prueba_muestras.py`); `wow_atajos` se formó en ese mismo segundo y esperó ~1 min por mí. Medidores nuevos: `R/r3_dia.py [horas]` (reloj y espera por video), `R/r3_cortos.py [horas]` (renders por duración), `R/turbo_perdido.py <días> <videos>`.
+
+### Horas [M]
+| | Ronda 2 | Ronda 3 | |
+|---|---|---|---|
+| PC despierta | 13,4 | 15,3 | |
+| render 3D | 6,4 | 7,9 | 411 trabajos; 1,9 h son cuadros sueltos de revisión (224) |
+| verificar / chequeo | 0,3 | 1,7 | |
+| render de video | 0,0 (sin contar el de ese día) | 1,0 | |
+| montaje y efectos | 0,1 | 0,9 | |
+| idioma / seleccionar | 0,2 / 0,4 | 0,5 / 0,5 | |
+| Hueco entre turnos, mediana | 8 s | 9 s | se sostiene |
+| Hueco limpio | 4-11 min/día | 21 min/día | 247 huecos: más turnos, no turnos más lentos |
+| Fila tomada sin usar la tarjeta | 12,3 h en 7 días | 2,3 h en el día | 1,1 h con un render 3D esperando |
+| Sin ningún trabajo registrado | — | 0,2 h | |
+
+Un día no compara producción: ayer hubo cinco videos a la vez. Espera en la fila (> 60 s, reloj): novela_orcos 770 min, tes_desaparecidos 502, wow_atajos 359, er_gideon 318, cod_armas 246, mc_ancient_city 203, fo_misiones 180. Los videos esperan a la vez, así que no se suman.
+
+### 1. El turbo estorba cuando la toma lleva `pro` a 1080p con 24+ muestras (el hallazgo de la ronda)
+| Misma toma | Con turbo × 4 | Un navegador |
+|---|---|---|
+| Fallout T3 (1851 cuadros) | 489 s **y se tiró** (falló en la unión del cuadro 1800) | 416 s, completa |
+| Fallout T4 (2226) | 524 s y se tiró | 540 s, completa |
+| Fallout T5 (1927) | 562 s y se tiró | 530 s, completa |
+| WoW P9C (382) | 83 s = 0,217 s/cuadro, con arranque | 0,185 s/cuadro, sin arranque ni ffmpeg: a la par |
+
+- **Tiempo de tarjeta tirado [M]:** 29 min en 24 h (Fallout 26; `wow_atajos` P7A y P5A 3). Otros 1,5 min en `wow_premios_ocultos`, fuera de la ventana. Cálculo: turno entero menos renders buenos menos 10 s de carga por toma.
+- **Por qué:** con 4 navegadores la tarjeta va al 84-98 % y cada uno se vuelve ~4 veces más lento. Además cada unión que no coincide se repite, y al pasarse del tope se tira todo, aunque falten 50 cuadros.
+- **Dónde sí sirvió:** VanCleef `cien`, 177 → 132 s (30-dic), donde el tope era el procesador.
+- **Arreglo ya disponible, sin tocar código:** `FAB_TURBO=0` al lanzar los renders de Warcraft, Fallout, Tamriel y Runa.
+- **Parche:** `R/turbo_solo_si_paga.patch` (`turbo.py`, 5 líneas) lo decide solo; `FAB_TURBO=1` o `"conTurbo": true` en la toma lo fuerza. Riesgo bajo: el modo de un navegador es el de siempre. Costo conocido: una toma tipo VanCleef pierde su 25 % si no lleva `conTurbo`.
+- **Probado:** aplica (`git apply --check`) y la decisión en 169 tomas: las 54 de Warcraft, Fallout, Runa y Tamriel pasan a un navegador; las 28 de Minecraft y 87 de la serie no cambian. **No probado:** un render con el parche.
+
+### 2. Menos muestras en `pro`: medido por fin
+Toma P9C, un navegador, 4 instantes × 8 cuadros:
+
+| Muestras | s por cuadro | contra 24 | PSNR contra 24 |
+|---|---|---|---|
+| 24 | 0,185 | — | — |
+| 16 | 0,132 | −29 % | 45,7-46,2 dB |
+| 12 | 0,107 | −42 % | 42,9-43,9 dB |
+| 8 | 0,082 | −56 % | 42,1-44,0 dB |
+
+- Referencia: el turbo se aceptó como «imagen igual» con 45,6 dB (peor cuadro 43,6). La serie (`novela_orcos`) ya trabaja con 16.
+- Lado a lado, donde más cambia: `R/muestras/comparacion.jpg` (columnas 24, 16, 12, 8). En esos recortes no distingo 16 de 24.
+- **Falta:** es UNA toma y cuadros quietos. Sin ver parpadeo en movimiento, desenfoque de lente fuerte ni giros rápidos, que es donde las pocas muestras se notan.
+- **Ahorro [E]:** los renders finales con 24-32 muestras sumaron 215 min en 24 h; quitando lo tirado quedan ~186, y el 29 % son ~50 min en un día como ayer. Se pone en la toma (`"muestras": 16`), sin parche. Es decisión de calidad.
+
+### 3. Estado de los parches
+`idioma_solo.patch`: ya aplicado. `carril_sin_tarjeta.patch` y `panel.patch` siguen aplicando limpio; el primero espera el sí de Edson. `carril.patch` también aplica. C: tiene 90 GB libres (22,8 el 30-dic).
+
+### No se pudo medir
+Una misma toma de Warcraft completa de las dos formas, arranque incluido · 16 muestras en movimiento · los 4 trabajos de `lote.py` (35 min de tarjeta) salen sin nombre de video en el historial.
+
+### Próxima ronda
+1. Con fila vacía: 5 s de una toma con giro rápido y lente abierta a 24 y a 16 muestras, vistos en video.
+2. Si se usa `FAB_TURBO=0`: repetir `R/turbo_perdido.py` y `R/ritmo_tomas.py`.
+3. Los cuadros sueltos de revisión (1,9 h/día): cuánto es carga y cuánto dibujo; probar varias tomas en un solo navegador.

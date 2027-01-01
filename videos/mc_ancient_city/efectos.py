@@ -194,10 +194,10 @@ FX = [
     mc(T_("4 OF 4", "it comes", y=.18, color=MC.ROJO, esc=15), "The fourth time", ("The fourth time, it comes|fin", 1.4), [], "titulo 4 de 4"),
     mc(S("SOUND KILLS YOU", MC.ROJO, x=.5, y=.24, esc=11, giro=-4), "Down here, sound is what kills you", ("Down here, sound is what kills you|fin", .7), [], "sello sonido"),
     # ---- marco
-    mc(MC.escala([("WIDE", 22, "reinforced_deepslate_side"), ("TALL", 8, "reinforced_deepslate_side")], "THE FRAME", "blocks", y=.70, dur_paso=.7, ancho=1300), "Twenty-two blocks wide", ("the only road in|fin", .2), ["Twenty-two blocks", "eight blocks tall"], "escala marco"),
-    mc(MC.changelog([("PISTONS", "can't push it"), ("WITHER", "can't destroy it"), ("DRAGON", "can't either")], x=.42, y=.40, esc=6, titulo_="REINFORCED DEEPSLATE", contador=False), "Pistons can't push it", ("Not even the dragon can|fin", .4), ["Pistons can't", "The wither can't", "Not even the dragon"], "lista marco"),
+    # 31-dic fuera: la toma T3 ya dibuja 22 × 8 en 3D · mc(MC.escala([("WIDE", 22, "reinforced_deepslate_side"), ("TALL", 8, "reinforced_deepslate_side")], "THE FRAME", "blocks", y=.70, dur_paso=.7, ancho=1300), "Twenty-two blocks wide", ("the only road in|fin", .2), ["Twenty-two blocks", "eight blocks tall"], "escala marco"),
+    mc(MC.changelog([("PISTONS", "can't push it"), ("WITHER", "can't destroy it"), ("DRAGON", "can't either")], x=.5, y=.84, esc=5, titulo_="REINFORCED DEEPSLATE", contador=False), "Pistons can't push it", ("Not even the dragon can|fin", .4), ["Pistons can't", "The wither can't", "Not even the dragon"], "lista marco"),
     mc(R("OVER A MINUTE, BY HAND", "and it drops nothing", "block/reinforced_deepslate_side.png", y=.86), "It takes more than a minute", ("gives you nothing|fin", .2), [], "rotulo minuto"),
-    mc(MC.chat(["<Player1> thats a portal", "<Player2> flint and steel?", "<Player3> nothing happens"], esc=7, x=90, abajo=430), "That's a portal", ("and nothing happened|fin", .4), ["That's a portal", "tried to light it", "nothing happened"], "chat portal"),
+    mc(MC.chat(["<Player1> thats a portal", "<Player2> flint and steel?", "<Player3> nothing happens"], esc=6, x=90, abajo=90), "That's a portal", ("and nothing happened|fin", .4), ["That's a portal", "tried to light it", "nothing happened"], "chat portal"),
     mc(C.perdida("mysterious_frame", y=.36), "It had no picture", ("Mysterious frame|fin", .9), ["only the purple", "Mysterious frame"], "textura perdida"),
     mc(R("sculk_portal", "found in Minecraft: China Edition", "block/sculk.png", y=.86), "there was a second one", ("called sculk portal|fin", .5), [], "rotulo sculk portal"),
     mc(MC.cartel(["ADDING", "MYSTERY"], "dark_oak", x=.5, y=.34, esc=16, tinta=MC.BLANCO), "doing its job", ("Adding mystery|fin", .7), ["Adding mystery"], "cartel misterio"),
@@ -242,10 +242,10 @@ FX = [
     mc(T_("THE SIFT", "where sculk comes from", y=.20, color=C.TURQUESA, esc=15), "It's called the Sift", ("where sculk comes from|fin", .4), [], "titulo sift"),
     # ---- nombre
     mc(MC.etiqueta("Singer", y=.16, esc=12, opaco=215), "These are the singers", ("They're peaceful|fin", .4), [], "etiqueta singer"),
-    mc(C.codigo(["sfx_mob_healthyWarden_idle.ogg", "sfx_mob_healthyWarden_sing_singleNoteF-"], "healthyWarden", "healthy warden", "THE SINGER'S OWN SOUND FILES"), "that name is in the files", ("It's healthy warden|fin", 1.0), ["It isn't singer", "It's healthy warden"], "codigo healthy warden"),
+    mc(C.codigo(["sfx_mob_healthyWarden_idle.ogg", "sfx_mob_healthyWarden_sing_singleNoteF-"], "healthyWarden", "healthy warden", "THE SINGER'S OWN SOUND FILES", y=.21), "that name is in the files", ("It's healthy warden|fin", 1.0), ["It isn't singer", "It's healthy warden"], "codigo healthy warden"),
     mc(B.onda([("mob/warden/ambient_4.ogg", 1, "WARDEN", "diamond_block")], y=.80, lado=18, alto_b=4), ("It's healthy warden. Healthy|fin", .05), ("It's healthy warden. Healthy|fin", 3.0), [("It's healthy warden. Healthy|fin", .25)], "onda warden"),
     mc(S("A SICK ONE?", C.TURQUESA, x=.5, y=.22, esc=12, giro=-4), "A sick one", ("A sick one|fin", .8), [], "sello enfermo"),
-    mc(MC.libro("The warden, in the middle of a fight, stops. And it starts to sway.", "The Rift", esc=5, x=.72), "And the warden, in the middle", ("starts to sway|fin", .6), [], "libro warden"),
+    mc(R("THE RIFT", "mid-fight, the warden starts to sway", "item/echo_shard.png", y=.86), "And the warden, in the middle", ("starts to sway|fin", .6), [], "rotulo warden"),   # 31-dic: el libro tapaba el portal de T14
     mc(R("NEVER EXPLAINED", "Mojang left it in the files", "item/name_tag.png", y=.86), "Mojang has never explained", ("would find it|fin", .2), [], "rotulo sin explicar"),
     # ---- cara
     mc(MC.changelog([("26.4", "Added ice caves"), ("26.4", "Added icicles"), ("26.4", "Added chiseled soulshale")], x=.42, y=.44, esc=6, titulo_="DECEMBER 8, 2026", contador=False), "Hidden in the list of changes", ("find it, somewhere|fin", .3), ["Hidden in the list", "there was one block", "nothing to do with it"], "changelog soulshale"),
@@ -319,6 +319,8 @@ for _x in _TL:
         _s = _x["de"] + _t
         if any(a <= _s <= b for a, b in _SOLO):
             continue
+        if not os.path.exists(os.path.join(_RAIZ, _r)):
+            print("efectos.py: falta el sonido", _r); continue
         _nom = "3d_" + "_".join(os.path.splitext(_r)[0].replace("\\", "/").split("/")[-2:])
         _mp3 = os.path.join(_AQUI, "sfx", _nom + ".mp3")
         if not os.path.exists(_mp3):

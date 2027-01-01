@@ -72,3 +72,5 @@
 - [x] 31-dic 20:20 clips: 110 de 111 beats colocados (`medios/`). Frases sin video → fotos del juego en movimiento (`_fotos.py`, plan en `_plan_clips.py`, respaldo `_plan_clips.bak31.py`); son el RESPALDO: p6_0-3 las tapa `at_p6` (toma 3D pedida a Gavilán, 478,1-515,3 s). **Falta scene-001 (intro_0, 0-7,6 s):** mañana temprano reintentar qJo9TbU63sY y bdmUKclM9TE con `_bodega.py` ANTES que los de Minecraft; si YouTube sigue rechazando, toma 3D `at_intro` (diseñada, sin dibujar). Ver cuadros con efectos: `python _mira_t.py <seg…>`.
 
 - 31-dic 20:27 `at_p6` (478,0-515,4 s) escrita, en la fila para cuadros; `at_intro` diseñada en reserva. `_QUITA` ya trae las dos (mis efectos se van solos al existir el mp4). Cartel 6 «Falta en: su granja» es CORRECTO (UESP, diálogo de Christer: «left the farm on errands and never came back»); él está dentro de Guardia Brumosa.
+
+- 31-dic 21:02: p6 (Fjola) ya va con gameplay real (bdmUKclM9TE: Christer, torre, «Bandit Leader», «Fjola's Wedding Band Added»), revisado en previews/p6_medios.jpg; respaldo del plan _plan_clips.bak31b.py. 110 de 111 beats; falta scene-001 (Helgen).

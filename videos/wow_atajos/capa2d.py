@@ -29,7 +29,7 @@ CAPA = {
     "P9B": [(2.06, 2.5, ARR, "SIN REGRESO DIRECTO", "", ROJO), (5.47, 2.4, "auberdine", "AUBERDINE")],
     "P9C": [(2.08, 3.0, ARR, "MIRA HACIA DÓNDE GIRA EL BARCO")],
     "P8A": [(.28, 2.5, "claros", "CLAROS DEL RÍO"), (3.22, 1.7, "crestagrana", "CRESTAGRANA", "", ORO, 40), (5.18, 1.3, "inhospitas", "INHÓSPITAS", "", ORO, 40), (6.58, 3.5, "pantano", "PANTANO", "", ORO, 40), (8.48, 1.7, "estepas", "ESTEPAS", "", ORO, 40)],
-    "P8B": [(1.01, 2.4, "tanaris", "TANARIS"), (4.29, 2.2, ARR, "CLAROS DEL RÍO")],
+    "P8B": [(1.01, 2.4, "tanaris", "TANARIS"), (4.29, 2.2, ARR, "CLAROS DEL RÍO"), (7.2, 2.1, ARR, "CUATRO ZONAS A UN PASO", "", VERDE)],
     "P8C": [(2.88, 2.1, ARR, "ANTES: RODEAR MEDIA MONTAÑA", "", ROJO), (5.3, 2.1, ARR, "AHORA: TRES BRINCOS", "", VERDE)],
     "P7A": [(.46, 2.0, ARR, "LLAVE DE TALLER"), (3.48, 2.2, ARR, "ENTRAS A LA MITAD"), (6.32, 1.8, ARR, "LOS DEMÁS, DESDE EL PRINCIPIO"), (8.28, .85, ARR, "SE PIERDEN", "", ROJO), (9.18, 1.2, ARR, "SE CAEN", "", ROJO), (10.48, 1.9, ARR, "SE PELEAN", "", ROJO)],
     "P6A": [(3.58, 1.9, "espiritu", "EN ESPÍRITU"), (5.9, 1.7, "franclorn", "FRANCLORN FORJADOR")],

@@ -14,5 +14,6 @@
 - El cierre no promete nada ni usa su nombre; los datos del autor van en los textos de entrega.
 
 ## En curso
+- **19:40 (1-ene)** VOZ ✔ 15/15, idioma ✔, `timeline.json` ✔ (120,5 s: hoy 0-22 · ciudad 22-46 · guerra 46-73 · danza 73-101 · cierre 101-120,5); se alarga con respiros a 2:40-2:50 al dirigir la toma.
 - **19:23 (1-ene)** adelanto enviado a Edson: cuadros de cine y barro (`previews_adelanto.jpg`); correcciones pasadas al Ajolote. Voz: danza_2 regrabada (semillas 3 y 4), revisión en la fila (`_sel.log`).
 - 18:45 pruebas de diseño: Ajolote (subagente) en `mundo/`, avance en `mundo/ESTADO_MUNDO.md`.

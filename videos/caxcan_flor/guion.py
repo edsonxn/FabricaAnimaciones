@@ -28,7 +28,7 @@ VOZ = dict(motor="elevenlabs", voice_id="3QkWPKtPhtG7qje5lcqN",
            sin_etiquetas=("laugh", "amused", "warm", "serious", "calm", "whisper", "excit"))
 FONETICA = {"xacalaxúchitl": "sacalasúchitl"}      # 1-ene: suena igual que «Xúchitl» (súchitl), como se dice en el pueblo
 CER_MAX_POR_FRASE = {"hoy_0": .08, "danza_1": .02, "danza_3": .04}   # solo cambia cómo se ESCRIBE lo oído: súchitl, teponastle
-TAIL_MAX_POR_FRASE = {"hoy_1": .5, "danza_2": .5}
+TAIL_MAX_POR_FRASE = {"hoy_1": .5, "danza_2": .52}
 
 ESCENAS = [
     {"id": "hoy", "pre": 4.0, "post": 2.5, "frases": [

@@ -14,6 +14,7 @@
 - El cierre no promete nada ni usa su nombre; los datos del autor van en los textos de entrega.
 
 ## En curso
+- **1-ene 20:16:** `pruebas/5_noche.mp4` ✔ vista y enviada a Edson (van 3 de 5). Papel dibujándose, cantera en la fila; cine v2 con código listo, su tira de 12 cuadros formada.
 - **1-ene 20:01 · EDSON: «va ganando la de cine al amanecer pero le faltarian detalles al escenario y movimiento a la flor»** (vio 4_cine y 3_barro). El Ajolote hace `pruebas/4_cine_v2.mp4` con más detalle y vuelo vivo; noche, papel y cantera salen igual en sus turnos.
 - **Música:** encargo escrito (`LYRIA` en `guion.py`); generarla con los tiempos finales. NO usar las piezas de `caxcan_mixton` (salieron en H3B9BIiN33E; el concurso pide obra inédita).
 - **19:40 (1-ene)** VOZ ✔ 15/15, idioma ✔, `timeline.json` ✔ (120,5 s: hoy 0-22 · ciudad 22-46 · guerra 46-73 · danza 73-101 · cierre 101-120,5); se alarga con respiros a 2:40-2:50 al dirigir la toma.

@@ -287,3 +287,151 @@ PLAN.update({
  'p1c_5': [_q('022', 2, 5.9, 'Skyrim: el valle de los falmer'), _q('051', 2.5, 6.3, 'Skyrim: el hermano de Wulf'), _q('012', 6.3, 7.6, 'Skyrim: el fantasma'), _q('056', .3, 2.2, 'Skyrim')],
  'p2_6': [_g(71.2, 'Gideon', 2.6), _a(3, 'Gideon')],
 })
+# 1-ene 14:45 · llegó QiBbpaIssO0 (todas las charlas de Gideon, 1080p) y Huip3TdEOdU. Cada frase lleva la charla donde él lo dice.
+# _b(a, t) = plano abierto; _bz(a, t) = el mismo despacho de cerca (recorte .75 = 810 líneas reales, sin los subtítulos en inglés)
+_Z = (.125, .03, .875, .78)
+_b = lambda a, t, d=3.9: ("QiBbpaIssO0", a, a + d, t)
+_bz = lambda a, t, d=3.9: ("QiBbpaIssO0", a, a + d, t, _Z)
+_h = lambda a, t, d=3.9: ("Huip3TdEOdU", a, a + d, t)
+_nh = lambda a, t, d=3.9: ("eBgwPG84YFA", a, a + d, t)
+_s = lambda a, t, d=3.9: ("SaDOaZn0OQ0", a, a + d, t)
+_w = lambda a, t, d=3.9: ("_RnAiV_mGZ4", a, a + d, t)
+PLAN.update({
+ 'intro_0': [("QiBbpaIssO0", 809.55, 822.4, 'VOZ DEL JUEGO: «Ahh, I see! So Miquella was…» (816,5)')],
+ 'introb_0': [_bz(828, 'te felicita'), _b(833, 'Gideon')],
+ 'p5_6': [_b(847, 'el despacho en llamas')],
+ 'p4_1': PLAN['p4_1'] + [_bz(403.5, '«es mi hija»'), _b(408.5, 'Gideon habla de Nepheli')],
+ 'p4_3': PLAN['p4_3'] + [_b(416, 'le preguntas por ella'), _bz(423, 'por qué a ella')],
+ 'p4b_0': PLAN['p4b_0'][:4] + [_nh(34, 'Nepheli en el suelo')],
+ 'p4b_2': PLAN['p4b_2'][:2] + [_b(452, 'te da las gracias, ya no es su padre'), _bz(456, 'Gideon', 3.3)],
+ 'p4b_3': [_b(100, 'Gideon, primera charla'), _bz(104, 'Gideon'), _b(108.2, 'Gideon')],
+ 'p4b_4': [_nh(22, 'Nepheli'), _nh(26, 'Nepheli'), _b(429, 'Gideon habla de ella'), _bz(435, 'Gideon habla de ella')],
+ 'p4b_5': PLAN['p4b_5'] + [_b(442, 'Gideon')],
+ 'p3_0': PLAN['p3_0'] + [_nh(30, 'Nepheli', 3.8)],
+ 'p3c_1': PLAN['p3c_1'][:3] + [_b(546, 'se disculpa por Ensha'), _bz(550, 'se disculpa por Ensha')],
+ 'p3c_2': [_b(554.2, 'Ensha actuó por su cuenta'), _bz(562, 'Gideon'), _b(597.3, 'con el medallón completo'), _bz(601.3, 'lo recuerda por última vez')],
+ 'p3c_3': [_b(605.4, 'el funeral de Ensha'), _s(200, 'la Mesa Redonda')],
+ 'p2_1': [_b(121.5, 'miembro de la Mesa'), _bz(130, 'cómo funciona'), _b(140, 'Gideon explica'), _bz(149, 'las Grandes Runas')],
+ 'p2_2': [PLAN['p2_2'][0], _h(2324.6, 'los dos dedos', 3.4), _h(2313, 'la anciana traduce')],
+ 'p2_5': [_b(838, 'te enseña el rito'), _bz(842, 'te enseña el rito', 3.6), _h(2330.2, 'la Lectora de Dedos'), _h(2336, 'la Lectora de Dedos'), _h(2344, 'la Lectora de Dedos'), _h(2466, 'la Lectora de Dedos'), *PLAN['p2_5'][:1]],
+ 'p2_7': [_b(383.8, 'el día que te lo cuenta: los Dos Dedos'), _bz(390, 'los Dos Dedos perdieron el rumbo'), _b(396.5, 'Gideon')],
+ 'p2b_2': [_b(900.6, 'la capital en ceniza, a unos pasos del trono'), _b(904.5, 'Gideon te espera', 3.9)] + PLAN['p2b_2'][1:],
+ 'p2b_3': [_b(908.5, 'nadie debe ser Señor'), _b(912.4, 'nadie debe ser Señor', 3.5)] + PLAN['p2b_3'],
+ 'p2c_2': [_b(345, 'Gideon en la Mesa Redonda'), _bz(352, 'Gideon'), _b(360, 'Gideon'), _bz(366, 'Gideon'), _b(373, 'Gideon')],
+ 'cierre_1': [_b(778.1, 'Gideon'), _bz(782.1, 'Gideon'), _b(786.1, 'Gideon', 2.5)],
+ 'p1_3': PLAN['p1_3'] + [_b(790, 'no daba con él'), _bz(686, 'Gideon, el Árbol Hierático')],
+ 'p1b_0': [_b(824, 'le das la noticia'), _w(10, 'te felicita'), _w(32.4, 'la Ley de causalidad'), _b(806, 'tu recompensa', 3.5)],
+ 'p1b_1': PLAN['p1b_1'][:2] + [_w(39.5, 'le hablas otra vez')],
+ 'p1c_1': [_w(14, 'Gideon'), _b(794.5, '«quizá valga la pena investigarlo»'), _w(19, 'Gideon'), _bz(798.6, 'se queda pensando')],
+ 'p1c_6': [_b(238.2, 'Gideon pregunta'), _bz(242.4, 'Gideon pregunta'), _b(248.5, 'Gideon pregunta'), _b(679, 'Gideon pregunta'), _bz(689.9, 'Gideon pregunta')],
+})
+ANCLAS.update({'p3c_1': {4: 'te pide disculpas'}, 'p3c_2': {3: 'Pero cuando vuelves'}, 'p2_2': {2: 'te plantaste', 3: 'y una anciana'}, 'p1b_0': {3: 'Te entrega'}})
+PLAN['p1b_0'] += [_s(203, 'coges el premio y te vas')]; ANCLAS['p1b_0'] = {3: 'Te entrega', 5: 'Coges el premio'}
+PLAN['p3c_2'].insert(1, _bz(558.2, 'Gideon habla de Ensha', 3.7)); ANCLAS['p3c_2'] = {4: 'Pero cuando vuelves'}
+ANCLAS['p3c_2'] = {3: 'Pero cuando vuelves'}
+# 1-ene 14:50: demasiadas veces el despacho en el mismo ángulo; donde la frase no depende de Gideon, recorrido por la Mesa Redonda
+PLAN.update({
+ 'p2c_2': [_h(2194.3, 'la Mesa Redonda'), _s(206, 'los pasillos'), _bz(352, 'el que ya se lo sabía todo'), _s(214, 'los pasillos'), _h(2203, 'el pasillo de Hewg')],
+ 'p4b_3': [_s(218.5, 'la Mesa Redonda'), _bz(104, 'Gideon'), _s(223, 'la Mesa Redonda')],
+ 'cierre_1': [_h(2124, 'la chimenea de la Mesa Redonda'), _bz(782.1, 'Gideon'), _s(210, 'la Mesa Redonda', 2.5)],
+ 'p2_1': [_b(121.5, 'miembro de la Mesa'), _bz(130, 'cómo funciona'), _h(298.3, 'pelear por las runas'), _h(2317.2, 'ir a escuchar a los Dos Dedos')],
+ 'p1c_6': [_b(238.2, 'Gideon pregunta'), _s(192, 'la mesa de las espadas'), _bz(242.4, 'Gideon pregunta'), _s(228, 'la Mesa Redonda'), _bz(689.9, 'Gideon pregunta')],
+})
+PLAN['p2_2'] = [PLAN['p2_2'][0], _h(2326.7, 'los Dos Dedos', 3.6), _h(2313, 'la anciana traduce')]
+PLAN['p2_5'] = PLAN['p2_5'][:6] + [_h(2327.3, 'los Dedos tiemblan', 3.4)]; ANCLAS['p2_5'] = {7: 'Los Dedos, que ya solo'}
+PLAN['p1b_0'][-1] = _s(232, 'coges el premio y te vas'); PLAN['p2c_2'][1] = _s(204.5, 'los pasillos')
+# 1-ene 15:15 · rTz4PyJYphw (capital en ceniza, pelea con Gideon, Árbol ardiendo) y j2pqoZYSy7E (torre de Seluvis y el frasco)
+_t = lambda a, t, d=3.9: ("rTz4PyJYphw", a, a + d, t)
+_j = lambda a, t, d=3.9: ("j2pqoZYSy7E", a, a + d, t)
+PLAN.update({
+ 'p2b_2': [_b(900.6, 'aquí estaba: Gideon en la ceniza', 3.8), _t(398.3, 'la capital cubierta de ceniza'), _t(402.3, 'hacia el trono'), _b(904.5, 'Gideon te espera')],
+ 'p2b_3': [_b(908.5, 'nadie debe ser Señor', 3.8), _b(912.4, 'nadie debe ser Señor', 3.5), _t(225.8, 'Gideon pelea para impedirlo')],
+ 'p2c_0': [_t(229.8, 'la pelea con Gideon'), _t(233.8, 'la pelea con Gideon'), _t(407.3, 'la alcoba de la reina Márika')],
+ 'p2c_1': [_t(575.6, 'el Árbol arde'), *[x for x in PLAN['p2c_1'] if x[0] == 'BAN_045']],
+ 'p2b_1': [PLAN['p2b_1'][0], _h(2347, 'los Dos Dedos, rotos'), _t(571.5, 'el Árbol ardiendo'), *[x for x in PLAN['p2b_1'] if x[0].startswith('-q7O')]],
+ 'p1_1': [_t(222.2, 'la pelea en la ceniza', 3.5), _c(110, 'contra Mohg'), _c(114, 'contra Mohg'), _c(118, 'contra Mohg'), _z('013', 6.5, 'la Mesa Redonda')],
+ 'p3_1': [_j(923, 'Seluvis'), _j(954.3, 'te da el frasco'), _j(959, 'busca a Nepheli'), _j(943, 'Seluvis en su torre')],
+ 'p3b_3': [_j(904.3, 'hacia la torre de Seluvis'), _j(914, 'la torre de Seluvis'), *[x for x in PLAN['p3b_3'] if x[0] == 'RNL_035'], _j(988, 'Seluvis'), _j(1009, 'Seluvis')],
+})
+ANCLAS.update({'p2b_2': {2: 'En la capital', 4: 'De pie'}, 'p2c_0': {3: 'la voluntad de la reina'}, 'p2b_1': {3: 'Quemar el', 4: 'Y allá vas'}, 'p3_1': {2: 'te da un'}})
+PLAN['p2_5'] = PLAN['p2_5'][:2] + [_h(2331.4, 'la Lectora de Dedos'), _h(2336, 'la Lectora de Dedos'), _h(2340.2, 'la Lectora de Dedos'), _h(2466, 'la Lectora de Dedos'), _h(2327.3, 'los Dedos tiemblan', 3.4)]   # provisional: repite p2_2; cambiar cuando baje Pu8C0kStHvk 298-344
+# 1-ene 15:13 · huecos chicos que no dependen de bajar nada
+PLAN['p2c_0'] = PLAN['p2c_0'] + [_t(411.2, 'la alcoba de la reina Márika', 2.7)]
+PLAN['p2_5'] = PLAN['p2_5'][:-1] + [_h(2472, 'la Lectora de Dedos'), PLAN['p2_5'][-1]]
+PLAN['p2b_1'] = PLAN['p2b_1'][:2] + [(PLAN['p2b_1'][0][0], 22.5, 26.4, 'la Forja, antes del fuego')] + PLAN['p2b_1'][2:]
+ANCLAS['p2b_1'] = {4: 'Quemar el', 5: 'Y allá vas'}
+ANCLAS['p2_5'] = {8: 'Los Dedos, que ya solo'}
+# 1-ene 15:33 · qMPd4uoSsV0 (hechizos robados, mirados cuadro por cuadro) y Ctr0r9iuVJg (Gideon te espera; su armadura)
+_q = lambda a, t, d=3.9: ("qMPd4uoSsV0", a, a + d, t)
+_r = lambda a, t, d=3.9: ("Ctr0r9iuVJg", a, a + d, t)
+PLAN.update({
+ 'p2b_4': [_r(52, 'Gideon lanza hechizos', 3.2), _q(47.4, 'las calaveras de Rykard', 3.4), _q(21, 'la flor escarlata de Malenia', 3.9), ("3h5IIdRbqGc", 154, 157.9, 'Mohg, sangre'),
+           _r(13.5, 'Gideon habla en la ceniza'), _q(59.6, 'otra vez la flor de Malenia', 3.9), _q(41, 'hechizos de Gideon')],
+ 'p2b_2': [_b(900.6, 'aquí estaba: Gideon en la ceniza', 3.8), _t(398.3, 'la capital cubierta de ceniza'), _t(402.3, 'hacia el trono'), _r(22.2, 'Gideon te espera en la escalinata')],
+ 'p2c_0': [_r(126.2, 'cae Gideon', 2.4), _r(131, 'su armadura'), _t(407.3, 'la alcoba de la reina Márika'), _t(411.2, 'la alcoba de la reina Márika', 2.7)],
+ 'cierre_1': [PLAN['cierre_1'][0], _q(54, 'el hechizo de Gideon', 3.6), PLAN['cierre_1'][2]],
+})
+ANCLAS.update({'p2b_4': {2: 'El de Rykard', 3: 'El de Malenia', 4: 'El de Mohg', 5: 'Se ha dicho'}, 'p2c_0': {2: 'la armadura', 3: 'la voluntad de la reina'}, 'cierre_1': {2: 'Gideon te pagaría'}})
+PLAN['p2b_4'].insert(1, _r(48.2, 'la pelea con Gideon', 3.4))
+ANCLAS['p2b_4'] = {3: 'El de Rykard', 4: 'El de Malenia', 5: 'El de Mohg', 6: 'Se ha dicho'}
+PLAN['cierre_1'][2] = _s(210, 'la Mesa Redonda'); PLAN['cierre_1'].append(_r(139, 'con las cenizas en la espalda', 1.8))
+PLAN['p3b_0'] = PLAN['p3b_0'][:3] + [("NegxKs8hpVg", 71.5, 75.4, 'el cuarto de las marionetas de Seluvis')]
+ANCLAS['p3b_0'] = {2: 'Si antes le habías', 3: 'Se queja', 4: 'convertida en'}
+PLAN['p3b_0'].insert(2, ("Z5gyQoYMAPE", 53.5, 57.2, 'le das la poción a Gideon')); ANCLAS['p3b_0'] = {2: 'Si antes le habías', 4: 'Se queja', 5: 'convertida en'}
+# 1-ene 15:36 · Melina arde (d2FRpV9KrkY), lago de sangre (0TgCfhikJic), albináurico (Ogs11ER9u34) y repeticiones chicas
+_m = lambda a, t, d=3.9: ("d2FRpV9KrkY", a, a + d, t)
+_l = lambda a, t, d=3.9: ("0TgCfhikJic", a, a + d, t)
+_kn = lambda a, t, d=3.9: ("kEbyJcUMPGk", a, a + d, t)
+PLAN['p5b_0'] = [_m(1561.5, 'Melina enciende el Árbol'), _m(1596, 'el fuego del Árbol'), *PLAN['p5b_0'][1:]]
+PLAN['p5b_2'] = PLAN['p5b_2'] + [("Ogs11ER9u34", 2286.5, 2290.4, 'un albináurico de la aldea')]
+PLAN['p1_4'] = [_l(648.5, 'bajas al Palacio de Mohgwyn'), _l(527, 'el lago de sangre'), _l(533, 'el lago de sangre'), *PLAN['p1_4'][1:]]
+ANCLAS['p1_4'] = {2: 'Cruzaste el lago', 4: 'Y al fondo'}
+PLAN['p4_1'].append(("eBgwPG84YFA", 27, 30.9, 'Nepheli en la Mesa Redonda'))
+PLAN['p4_4'].insert(1, ("fYz6wYgdZfw", 8, 11.9, 'Gideon tras el escritorio'))
+PLAN['p4_0'].append(("eBgwPG84YFA", 20, 22, 'Nepheli'))
+PLAN['p4_2'].insert(2, _kn(48, 'Nepheli', 3))
+ANCLAS['p4_2'] = {2: 'Pero no es su padre', 4: 'y él la recogió'}
+PLAN['p3b_5'].insert(3, _s(214, 'la Mesa Redonda'))
+PLAN['p2b_2'].append(_r(16, 'Gideon te espera'))
+PLAN['p2_5'].append(_m(1541.5, 'el Árbol Áureo')); ANCLAS['p2_5'] = {8: 'Los Dedos, que ya solo', 9: 'Y el Árbol Áureo'}
+PLAN['p2b_4'].append(_r(56.5, 'la pelea con Gideon en la ceniza'))
+
+# ---- 1-ene 16:15 (§R95): el mismo tramo no sale dos veces en el video
+def _otra(k, n, *nuevo): PLAN[k] = [tuple(nuevo) if i == n else x for i, x in enumerate(PLAN[k])]
+_otra("p3c_0", 0, "SaDOaZn0OQ0", 169.8, 173.7, "la Mesa Redonda, junto al fuego")
+_otra("p2c_2", 3, "SaDOaZn0OQ0", 180, 183.9, "platicando en la Mesa Redonda")
+_otra("p4b_4", 1, "eBgwPG84YFA", 37.5, 39.9, "Nepheli en el suelo")
+PLAN["p4b_4"].append(("QiBbpaIssO0", 440, 443.9, "Gideon habla de ella"))
+PLAN["p1b_0"].append(("SaDOaZn0OQ0", 196, 199.9, "te vas por el pasillo"))
+PLAN["p2_5"] = [(x[0], 2323.6, 2326.6, *x[3:]) if x[1] == 2327.3 else x for x in PLAN["p2_5"]]
+
+# ---- 1-ene 17:50: llegaron 0P6s22aqOnc (Gideon dice la frase que mandamos escuchar) y U-hb0vL5sgg
+_GP, _GU = "0P6s22aqOnc", "U-hb0vL5sgg"
+PLAN["p1b_2"] = [(_GP, 45.8, 49.7, "Gideon piensa en voz alta"), (_GP, 49.7, 53.6, "Gideon: «But perhaps it would be safer to destroy it»"), (_GP, 53.6, 55.6, "Gideon: «Miquella is the one thing…»"), (_GP, 56.5, 59.4, "Gideon, de cerca")]
+PLAN["p1_2"] = [(_GP, 123.6, 127, "Gideon: «There are four more demigods yet to be located»"), *[("ZAH_073", 7.5, 11.3, x[3]) if x[0] == "ZAH_073" else x for x in PLAN["p1_2"]]]
+ANCLAS["p1_2"] = {2: "De Radahn", 3: "de Rykard", 4: "y de Morgott", 5: "Pero el que más", 6: "En el Árbol"}
+PLAN["p2_2"].append((_GU, 963, 966.9, "Gideon: eres nuestra mejor esperanza"))
+PLAN["p2_4"] = [PLAN["p2_4"][0], *PLAN["p2_4"][2:], (_GU, 945.5, 949.4, "Gideon: «Wonderful! You are a worthy fellow»")]; ANCLAS["p2_4"] = {4: "Pero cuéntaselo"}
+PLAN["cierre_0"] = [*PLAN["cierre_0"][:3], (_GU, 951, 954.9, "Gideon en su escritorio")]; ANCLAS["cierre_0"] = {4: "Aquí el informe"}
+PLAN["p1c_2"].insert(2, (_GP, 130, 133.9, "Gideon no sabía nada de eso")); ANCLAS["p1c_2"] = {3: "Pero Gideon"}
+PLAN["p3c_0"].insert(1, (_GU, 976.4, 978.9, "sales del despacho hacia la puerta")); ANCLAS["p3c_0"] = {k + (k > 1): v for k, v in (ANCLAS.get("p3c_0") or {}).items()}
+PLAN["p3_1"].append(("j2pqoZYSy7E", 962.9, 964.9, "busca a Nepheli"))
+_x = PLAN["p1_2"]; PLAN["p1_2"] = [*_x[:4], (_GP, 126.2, 129.9, "Gideon: «Miquella of the Haligtree»"), _x[4], ("ZAH_051", 0.3, 4.2, "el Árbol Hierático"), _x[5]]
+ANCLAS["p1_2"] = {2: "De Radahn", 3: "de Rykard", 4: "y de Morgott", 5: "Pero el que más", 6: "el semidiós que nunca", 7: "En el Árbol", 8: "solo quedaba"}
+
+# ---- 1-ene 17:55: llegó Malenia en movimiento (S7_XlGFe7ZE): fuera su foto, que era lo repetido
+_ML = "S7_XlGFe7ZE"
+PLAN["p2_3"] = [(_ML, 104.9, 108.8, "Malenia entre las flores") if x[0] == "FOTO_male" else x for x in PLAN["p2_3"]]
+PLAN["p2_4"] = [(_ML, 100, 103.9, "Malenia, de cerca") if x[0] == "FOTO_male" else (_ML, 252, 255.9, "Malenia al ataque") if x[0] == "ZAH_051" else (_ML, 258, 261.9, "peleando contra Malenia") if x[0] == "ZAH_052" else x for x in PLAN["p2_4"]]
+PLAN["p1_2"] = [("ZAH_051", 4.9, 8.8, "el Árbol Hierático") if x[0] == "ZAH_051" else x for x in PLAN["p1_2"]]
+PLAN["p4b_1"].append((_GU, 967, 969.9, "Gideon, que sí la mandó por ahí"))
+CAJA[_GP] = (.0325, 0, .9675, 1)      # trae barras negras de 60 px a los lados mientras habla
+# 1-ene 18:20 · dos entradas que brincaban hacia atrás al salir de la toma (no había material antes del clip)
+PLAN['p4b_0'] = [(x[0], 86.0, 89.2, *x[3:]) if x[0] == "kEbyJcUMPGk" and x[1] == 1 else x for x in PLAN['p4b_0']]
+PLAN['p3_6'] = [(x[0], 1.7, 5.6, *x[3:]) if x[0] == "RNL_040" else x for x in PLAN['p3_6']]
+# 1-ene 19:00 · YouTube cerró (3 rechazos): p1_5 con lo que hay. La bola de cabezas es captura real de la misión de Sellen (3,5 s).
+PLAN['p1_5'] = [("SEL_lus", 0, 3.9, 'Lusat'), ("SEL_sel", 0, 4.9, 'Sellen'), ("FOTO_bola", 2.5, 6.0, 'Sellen acabó en esa bola de cabezas'),
+                ("LIM_corre", 0, 3.9, 'un Sinluz cruza las Tierras Intermedias'), ("LIM_corre", 3.9, 7.6, 'sigue de largo sin contarle a nadie'), ("_RnAiV_mGZ4", 23.2, 28.4, 'los demás, contándoselo a Gideon')]
+ANCLAS['p1_5'] = {3: "termina convertida", 4: "Haspi, eres", 6: "Los demás fuimos"}
+# 1-ene 19:12 · «Y si jugaste la expansión»: se ve a Miquella en la expansión, no el charco de Mohg
+PLAN['p1c_2'][0] = ("FOTO_miqdlc", 0.5, 4.4, 'Miquella en la expansión')

@@ -26,7 +26,7 @@ SECUENCIA = dict(
     transicion="slideleft",
     fundido=0.35,
     ambiente=0.0,
-    ambiente_por={},
+    ambiente_por={"scene-001": .9, "scene-002": .9, "scene-124": .9},
     yt=dict(sufijo="Elden Ring", min_s=45, max_min=1500, alto=1080,
             evitar_canales=["Segiri", "Gamer Guru", "BonfireVN", "Jason's Video Games Source", "Visualize The Win Gaming", "gosunoob", "V&C", "LunarGaming", "Fextralife", "Lance McDonald", "IGN", "ConCon", "PowerPyx", "FP Good Game", "Erudur Gaming", "GAMER ZONE",
                             "Horizon Gaming", "Zullie the Witch", "Winter Valis", "Mage Infa", "Nate Sandhart", "Shaded Grin", "cad5150",

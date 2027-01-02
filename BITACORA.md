@@ -503,3 +503,4 @@ Al terminar un video o sesión: actualiza `videos/<v>/ESTADO.md` (etapa + siguie
 - 1-ene-2027 14:33 · Expediente 141: `cod_armas_secretas` REPARADO (clips nítidos, corte directo) = M_fFx9_WRik, programado lun 4-ene-2027 13:00 CDMX; sustituye a hzxFDU2goyI (privado sin fecha, sin borrar).
 - 1-ene-2027 15:35 · Crónicas de Warcraft: `wow_atajos` REPARADO (fotos de 39 % a 5 %, corte directo) = 8nOXGqlcuXI, programado lun 4-ene-2027 9:00 CDMX; sustituye a 7dxNNa8Tuds (privado sin fecha, sin borrar).
 - 1-ene-2027 18:30 · Crónicas de Warcraft: `wow_atajos` versión corregida (sin clips repetidos, Franclorn a la vista) = MiFDg2aHIl4, programado lun 4-ene-2027 9:00 CDMX; sustituye a 8nOXGqlcuXI (privado sin fecha, sin borrar).
+- 1-ene-2027 22:57 · Runa Caída: `er_gideon_atrocidades` subido = 1JQwhqwVeww, programado mar 5-ene-2027 12:00 CDMX; voz propia ES + EN, 5 miniaturas por idioma, anuncios, pantalla final y A/B ✔.

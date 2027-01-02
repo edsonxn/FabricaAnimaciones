@@ -57,3 +57,19 @@ ESCENAS = [
         "Si naciste en este cañón, un día te va a tocar a ti el pañolón. No lo dejes caer.",
     ]},
 ]
+
+# Musica NUEVA (la de caxcan_mixton ya salio en un video publico y el concurso pide obra inedita).
+# Generarla cuando la toma completa tenga sus tiempos definitivos (2:40-2:50).
+LYRIA = dict(
+    estilo=("Intimate cinematic score for a poetic short film about a canyon in western Mexico and one flower falling through its "
+            "history: chirimia-like folk oboe, clay flute, teponaztli and huehuetl log drums, rain stick, seed rattles, warm low "
+            "strings. A simple five-note motif for the flower returns in every section. Earthy, human, never pop, no drum kit, "
+            "no electronic beats; keep the middle calm so a narrator sits on top."),
+    escenas={
+        "hoy": ("Dawn over the canyon today: solo clay flute plays the five-note flower motif over warm quiet strings.", 3),
+        "ciudad": ("An ancient city assembles stone by stone: teponaztli pulse builds layer by layer, proud and bright.", 6),
+        "guerra": ("War and darkness: deep huehuetl heartbeat, cold low strings, the motif almost dies, one breath of silence at the end.", 5),
+        "danza": ("The flower dance survives: chirimia and huehuetl in a joyful circular dance, rattles, the motif in full bloom.", 8),
+        "cierre": ("Tender farewell: the dance softens, the clay flute plays the motif one last time and rests.", 3),
+    },
+)

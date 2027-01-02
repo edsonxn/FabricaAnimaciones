@@ -99,7 +99,7 @@ def ajustar(d, o):
 
 
 def mezclar(v, d, l):
-    for f in ("fx.wav", "fx_voz.wav", "musica.wav"):
+    for f in ("fx.wav", "fx_voz.wav", "musica.wav", "ambiente.wav"):   # ambiente = citas del juego que la voz manda oír
         if os.path.exists(os.path.join(v, "audio", f)):
             shutil.copy2(os.path.join(v, "audio", f), os.path.join(d, "audio", f))
     env = dict(os.environ, PYTHONPATH=os.path.join(R, "nucleo"), PYTHONIOENCODING="utf-8")

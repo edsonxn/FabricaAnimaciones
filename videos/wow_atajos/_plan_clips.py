@@ -181,3 +181,50 @@ PLAN["p3_1"][2] = (TA, 56.2, 59, "el barco llega a la costa de Tanaris")
 # ---- 1-ene 13:30: un segundo menos de foto de Gadgetzan (tope 5 %, R92)
 _cambia("p3_2", ("FOTO_gadget", 0), [_f("gadget", 0, 2.6, "Gadgetzan desde arriba"), ("V_vp_xNu2tI", 92.5, 93.9, "la costa de Tanaris, al llegar")])
 ANCLAS["p3_2"] = {4: 'El otro es', 6: 'Sí, el primero'}
+
+# ---- 1-ene 16:10 (Edson: «ese clip se repite un montón de veces»): pRgsxe7eRrg (Loch Modan) salía 26 planos / 61 s en 8 momentos → fuera;
+# entran Mulgore (TB), el barco de Ventormenta (BV), y del banco: playa de la bolsa roja y el paladín humano. Cada tramo sale UNA vez (python _rep.py)
+TB, BV, RQ, GQ = "7nVmZ7kHpvQ", "9DrcK9-4dTs", "RVakV_CVtGk", "uWDpryWfG_Y"
+_V, _H = "L:wow_premios_viaje/scene-", "L:wow_hardcore_reglas/scene-"
+PLAN["gancho_3"] = [(KH, 248, 251.9, "caminando por el sendero, de noche (el camino largo)"), (TB, 95, 98.9, "a lomos del lobo, por Mulgore (el camino largo)"), (TB, 110, 113.9, "sigue por el paso entre las montañas")]
+PLAN["p11_4"] = [x for x in PLAN["p11_4"] if x[0] != "pRgsxe7eRrg"]
+PLAN["p11_4"][1:1] = [(TB, 50, 53.9, "fondo neutro: los elevadores de Cima del Trueno"), (GQ, 211, 214.9, "fondo neutro: entre los cerros")]
+PLAN["p9_0"] = [(KH, 252, 255.9, "fondo neutro: Costa Oscura de noche, tierra de la Alianza"), (BV, 18, 21.9, "el barco de la Alianza en el muelle"), (BV, 42, 45.9, "el barco de la Alianza, zarpando")]
+PLAN["p8_4"] = [(KH, 54, 57.9, "fondo neutro: una zancadora rara, encontrada al pasar"), (KH, 98, 101.9, "fondo neutro: la zancadora con sus crías"), (RQ, 7, 10.9, "fondo neutro: vagando entre las rocas"), (RQ, 11.5, 15.4, "fondo neutro: el paso entre las paredes"), (GQ, 217, 220.9, "fondo neutro: otro rincón del bosque")]
+PLAN["p6_4"] = [(_H + "081", 0, 3.9, "un paladín humano, en plena pelea"), (_H + "081", 4, 7.9, "el paladín humano sigue peleando"), (_H + "083", 4, 7.9, "el paladín humano contra tres")]
+PLAN["p6_5"][2] = (_H + "001", 4, 7.5, "una pelea de mazmorra en Extremo")
+PLAN["p3_5"] = [(_V + "075", .2, 4.1, "la playa del robot: ahí empieza la bolsa roja"), (_V + "082", 2, 5.9, "la plataforma goblin frente a Tanaris"), (_V + "075", 4.3, 5.9, "el robot en la arena")]
+PLAN["p3_6"] = [(_V + "076", 4.2, 8.1, "Vista Eterna, donde se consigue"), (_V + "080", .2, 4.1, "el camino de la misión de la bolsa roja"), (_V + "074", .2, 4.1, "la pelea de la misión"), (_V + "074", 5, 8.9, "la pelea de la misión, de cerca")]
+PLAN["cierre_2"] = [(TB, 152, 155.9, "el muelle de los barcos voladores, en Cima del Trueno"), (TB, 184, 187.9, "a bordo, con Cima del Trueno al fondo")]
+PLAN["cierre_3"].insert(2, (GQ, 121, 124.9, "el barco hundido (de los premios ocultos)"))
+# repeticiones chicas: frases que daban una segunda vuelta a su primer clip
+PLAN["p4_0"] = [(x[0], x[1], 85.6, *x[3:]) if x[1] == 84.2 else x for x in PLAN["p4_0"]] + [_gn(31, 34, "dentro de Gnomeregan")]
+PLAN["p4_1"] = [(x[0], 44.2, 48, *x[3:]) if x[1] == 45 else x for x in PLAN["p4_1"]]
+PLAN["p4_3"] = [(x[0], 48.3, 52, *x[3:]) if x[1] == 48 else x for x in PLAN["p4_3"]]
+PLAN["p4_5"] = [(x[0], 40.9, 44.1, *x[3:]) if x[1] == 42.1 else x for x in PLAN["p4_5"]] + [("4LlbemDSS7Y", 5, 7.9, "POR MIRAR")]
+PLAN["p1_7"].insert(3, ("FN9hnVGRATs", 96, 99.9, "a bordo, en mitad del cielo"))
+PLAN["p7_1"].append(_gn(121.2, 124.8, "sigue la pelea"))
+PLAN["p2_1"][0] = ("t5ujsTeTkl8", 146, 149.9, "Cuna del Invierno, el camino nevado")
+PLAN["gancho_1"] = [(x[0], 68.2, 72.1, *x[3:]) if x[0] == "T9yfN-4dIo8" and x[1] == 68.2 else x for x in PLAN["gancho_1"]]
+PLAN["p4_5"] = [x for x in PLAN["p4_5"] if x[3] != "POR MIRAR"]; PLAN["p4_5"].insert(1, ("4LlbemDSS7Y", 59, 60.9, "la plataforma goblin, sigue"))
+PLAN["p1_2"].insert(3, ("BDBN-lKdJFU", 87, 89.5, "el barco, en el muelle de Dalaran")); ANCLAS["p1_2"] = {3: "El del muelle este", 5: "oeste va a Mulgore"}
+# 16:05, tras mirar la hoja: fuera un mapa, la bolsa abierta, el zoom al chat y la tarjeta perforada
+PLAN["p9_0"][1] = (BV, 24, 27.9, "el barco de la Alianza en el muelle")
+PLAN["p4_0"][-1] = _gn(32, 35.5, "los pasillos")
+PLAN["p7_1"][-1] = _gn(124, 125.4, "sigue la pelea")
+PLAN["p4_5"][-1] = (PLAN["p4_5"][-1][0], 41.6, 44.1, *PLAN["p4_5"][-1][3:])
+PLAN["p1_7"][3] = ("FN9hnVGRATs", 97, 100.9, "a bordo, en mitad del cielo")
+PLAN["p2_1"][0] = (L2, 9, 11.95, "Cuna del Invierno, el camino nevado a Vista Eterna"); PLAN["p2_1"][1] = (PLAN["p2_1"][1][0], 1, 4.5, *PLAN["p2_1"][1][3:])
+PLAN["p4_0"][-1] = _gn(32.8, 35.8, "los pasillos")
+
+ABRE = ("EYNfcDPzp44", 145.9, CAJA.get("EYNfcDPzp44"))      # primer segundo: el barco volador, no el relleno
+
+# ---- 1-ene 17:30 · tras las orillas: KH 250-252 salía en la intro y otra vez en el 9; fotos a < 5 %
+PLAN["gancho_3"][0] = (KH, 244, 247.9, "caminando por el sendero, de noche (el camino largo)")
+PLAN["cierre_0"] = [((t[0], t[1], t[1] + .9, *t[3:]) if t[0] == "FOTO_piedra_b" else t) for t in PLAN["cierre_0"]]
+ANCLAS["p4_1"] = {2: "tierra de enanos"}      # la foto entra al nombrar la tierra de enanos (fotos < 5 %)
+
+# ---- 1-ene 17:45 · Edson: «el clip de atrás debería mostrar al enano fantasma para aquellos que no lo ubican»
+LENTO = {(FA, 93.9)}
+PLAN["p6_1"] = [(FA, 93.9, 97.9, "Franclorn Forjador, el fantasma, sobre su tumba (con su nombre en verde)", (.35, .02, .85, .52)), (FA, 40, 43.9, "el portón de la Montaña Roca Negra, de fantasma"), (FA, 63, 66.9, "la tumba de Forjador, de fantasma")]
+ANCLAS["p6_1"] = {2: "Está dentro", 3: "Si llegas vivo"}

@@ -1268,3 +1268,36 @@ Edson: «poner una regla de que todos los canales que están en español, traduc
 - **Por qué:** del 1 al 28-dic los países de habla inglesa dieron el 2,6 % de las vistas y el 16 % del dinero de los cinco que monetizan (139 de 873 US$; 3 a 6 US$ por mil vistas contra 0,20-1,08 del público hispano). Un doblaje se paga con ~110-190 vistas de esos países.
 - **Límite conocido:** los letreros siguen en el idioma original. Medir a 30 días vistas e ingresos de US/GB/CA/AU por canal contra diciembre (Warcraft 6 566 · Yermo 6 450 · Tamriel 4 475 · Runa 8 804 · Expediente 141 2 365).
 - **Aparte:** Gaia Eterna (voz de Zyanya) y Amaya Vibes, cuando su dueña lo diga. Lo ya publicado no se dobla salvo que él lo pida. Reels de Facebook, no.
+
+### R91 · DURACIÓN MÍNIMA DE 20 MINUTOS EN LOS QUE MONETIZAN (1-ene-2027, lo pidió Edson)
+- **Regla:** Warcraft 20-28 min (piso 20) · Tamriel 20-22 · Runa Caída 20-25 · Radio Yermo 20-25 · Expediente 141: prueba de 20 min en los próximos dos videos y se compara. Rige desde el siguiente guion NUEVO; lo ya grabado no se alarga. Las «Duración: 12-18 min» escritas antes en `canales/formula/` quedan sin efecto.
+- **Canales que aún no monetizan** (Full Loot Stories, Mapped in Blocks) no cambian; Nadie Lee la Misión dura lo que pida el capítulo.
+- **Por qué (YouTube Analytics, publicados desde el 1-oct, US$ por mil vistas, mediana):** Warcraft 12-16 min 0,6 (n = 12) · 20-25 min 1,0 (n = 6) · más de 25 min 1,6 (n = 13); Tamriel 12-16 min 0,6 · 16-25 min 1,0; Runa 16-20 min 0,5 · 20-25 min 0,7 · más de 25 min 1,3; Yermo 12-16 min 0,3 · 20-25 min 0,8. Las vistas medianas no bajan al alargar (Warcraft 8 484 → 15 494; Tamriel 16 114 → 21 910). Es correlación: influyen tema, mes y país.
+- **Cómo se alarga:** con más puestos o una historia más por puesto, NUNCA con relleno, resúmenes ni frases estiradas. Si los clips buenos no alcanzan para 20 min, se cambia de tema o se recorre la fecha.
+- **Medir:** a los 14 días, dinero por mil vistas y % visto contra los de 12-16 min; si el % visto cae más de 6 puntos, se revisa.
+
+### R92 · CLIPS NÍTIDOS: NADA DE FOTOS EN LUGAR DE VIDEO NI RECORTES INFLADOS (1-ene-2027, TODOS los canales)
+- **Qué pasó:** `wow_atajos` salió con 39 % de fotos de wiki con acercamiento y 55 % de clips recortados y ampliados; Edson lo notó a simple vista. El `chequeo` lo dejó pasar porque todo archivo medía 1920×1080.
+- **Regla:** foto con movimiento en lugar de clip ≤ 5 % de lo visible; recorte que deja menos de 800 líneas reales ≤ 25 %. El HUD del juego se queda (§R71 lo permite): se recorta solo para quitar cara, letreros o logos ajenos. Si YouTube no suelta los clips, se recorre la fecha o se cambia el puesto; no se tapa con fotos.
+- **Candado:** `candados_entrega.nitidez` (en `chequeo`, `verificar` y `yt subir`). Solo mide los videos que guardan `_corte` en `fuentes.json`. Si los recortes son primeros planos de diálogo para dejar fuera los subtítulos (Fallout), se miran en hoja y se anota en `ESTADO.md` «recortes revisados ✔: motivo»; las fotos no tienen excepción.
+
+### R93 · BANCO DE CLIPS POR CANAL (1-ene-2027, lo pidió Edson, TODOS los canales)
+- **Qué pasó:** `buenosdias` borraba solo los clips (`medios/`, `bodega/`) de cada video a los 2 días de publicado; se perdieron los de ~20 videos entre el 24-dic y el 1-ene. Edson: «se está guardando un banco de clips, ¿verdad? […] podían servir para futuros videos».
+- **Regla:** los clips no se borran. `fab.py banco guardar` los copia a `X:\BancoClips\<canal>\<video>\` (tramo = pedazo entero; montado = ya en el video) y los apunta en `nucleo/datos/banco_clips/<alias>.json`; lo corre cada «buenos días» antes de limpiar.
+- **Antes de bajar nada de YouTube:** `fab.py banco buscar <texto> --canal <alias>`; con `--todo` salen también los borrados con su video y segundo, para volver a bajarlos.
+- **Al reutilizar:** con medida (§R28), gameplay puro (§R71) y nitidez (§R92).
+- **Dónde:** X: (interno, sano). Edson pidió E:, pero E: sigue con errores (23 y 29-dic; el 31-dic Windows pide CHKDSK): nada ahí hasta repararlo con su sí; para cambiar de lugar, `FAB_BANCO`.
+
+### R94 · SIN TRANSICIÓN ENTRE PEDAZOS DEL MISMO VIDEO (1-ene-2027, corrección de Edson, TODOS los canales SECUENCIA)
+- **Qué dijo:** «esas transiciones se ven mal cuando transiciones al mismo video se ve raro y lo he visto en otros videos» (captura de `tes_desaparecidos`, Glover Mallory empujándose a sí mismo).
+- **Causa:** `asignar_clips.py` mete el clip siguiente en los 0,4 s de cola del bloque y el motor lo empujaba contra sí mismo; pasaba en 82-100 % de los cambios de bloque (92 de 110 en `tes_desaparecidos`, 131 de 131 en `fo_misiones_crueles`).
+- **Regla:** mismo video a los dos lados = corte directo; el empuje queda solo entre videos distintos. Lo hace solo `secuencia.misma_fuente` (lee `_corte` de `fuentes.json`); `medios/` puestos a mano necesitan su renglón en `fuentes.json`.
+
+### R95 · EL MISMO CLIP NO VUELVE A SALIR EN TODO EL VIDEO (1-ene-2027, corrección de Edson, TODOS los canales SECUENCIA)
+Edson, viendo `wow_atajos`: «ese clip en el de atajos se repite un montón de veces en todo el video». Un cazador en Loch Modan, usado de relleno en
+los agradecimientos, salía en 26 planos (61 s) repartidos en 8 momentos; los controles solo miraban la repetición DENTRO de cada frase.
+- Cada tramo de clip sale UNA vez en todo el video. Un video de relleno no vuelve en 5 o más momentos separados: se reparte entre varios videos.
+- Si un video ES el tema de varios puestos (Gideon en su despacho), se usan segundos distintos y se anota «clips repetidos revisados ✔: motivo» en `ESTADO.md`.
+- Personaje en tarjeta: el clip de atrás también lo enseña EN EL JUEGO (Franclorn Forjador, 6:12), para quien no lo ubica por el retrato.
+- Candado: `candados_entrega.repetidos_clip` (en `chequeo`, `verificar` y `yt subir`); lo que tapa una toma del Atlas no cuenta.
+

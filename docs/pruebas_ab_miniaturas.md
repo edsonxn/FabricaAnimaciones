@@ -54,4 +54,4 @@ vemos que miniaturas que tipo funcionan mas».
 | Crónicas de Tamriel | tes_desaparecidos | PqQ0CGxezRY | N niño de Helgen «NADIE LO BUSCÓ» · A mapa «15 DESAPARECIDOS» (miniatura_ing/atlas_a) · A «NO ES UN OSO» (atlas_b) | 3-ene 12:07, armada en la versión reparada el 1-ene | |
 | Nadie Lee la Misión | novela_orcos | 0GWlRxlRt1w | N jabalí y fila «¡SIGUIENTE!» · N orco desvelado «UNA MÁS» · A fila sobre el mapa «LA FILA» | 6-ene 12:00, armada y guardada el 1-ene | |
 | Expediente 141 | cod_armas_secretas | M_fFx9_WRik | N pistola de rayos «20 SECRETOS» · A «FIRMA OCULTA» (miniatura_ing/atlas_a) · A «¿QUÉ SE TRAGÓ?» (atlas_b) | 4-ene 13:00, armada y guardada el 1-ene | |
-| Crónicas de Warcraft | wow_atajos | 8nOXGqlcuXI | N goblin y mapa «12 ATAJOS» · A isla en losa «CRUZA CAMINANDO» (miniatura_ing/atlas_a) · A «SOLO SI MUERES» (atlas_b) | 4-ene 09:00, armada y guardada el 1-ene | |
+| Crónicas de Warcraft | wow_atajos | MiFDg2aHIl4 | N goblin y mapa «12 ATAJOS» · A isla en losa «CRUZA CAMINANDO» (miniatura_ing/atlas_a) · A «SOLO SI MUERES» (atlas_b) | 4-ene 09:00, armada y guardada el 1-ene | |

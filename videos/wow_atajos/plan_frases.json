@@ -2,12 +2,12 @@
  "gancho_0": [],
  "gancho_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el sanador de espíritus, mundo en gris",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 50.5,
+   "hasta": 54.4,
+   "nota": "de fantasma, sobre la cadena de Roca Negra",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris@0-8.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/gancho_1_1.mp4",
    "recorte": [
     0,
@@ -17,12 +17,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el sanador, de cerca",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 68.2,
+   "hasta": 71.5,
+   "nota": "de fantasma, en la tumba de Forjador",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/gancho_1_2.mp4",
    "recorte": [
     0,
@@ -32,58 +32,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_puerto",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el muelle de Tanaris",
+   "url": "https://www.youtube.com/watch?v=BANDA_136",
+   "desde": 0.3,
+   "hasta": 4.2,
+   "nota": "un fantasma ante las puertas de Roca Negra",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_puerto@0-8.mp4",
+   "en_disco": "bodega/_crudo/BANDA_136@0-10.3.mp4",
    "clip": "bodega/gancho_1_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_tanaris",
-   "desde": 0,
-   "hasta": 3,
-   "nota": "foto: las dunas de Tanaris",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_tanaris@0-6.mp4",
-   "clip": "bodega/gancho_1_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
-   "desde": 40,
-   "hasta": 75,
-   "nota": "POR MIRAR: el mundo en gris, de fantasma",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/gancho_1_5.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
-   "desde": 40,
-   "hasta": 125,
-   "nota": "POR MIRAR: Tanaris, junto al muelle",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/gancho_1_6.mp4",
    "recorte": [
     0,
     0,
@@ -110,12 +65,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=KhTf8XBownA",
-   "desde": 259,
-   "hasta": 263.9,
-   "nota": "sigue por el sendero (el camino largo)",
+   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
+   "desde": 95,
+   "hasta": 98.9,
+   "nota": "a lomos del lobo, por Mulgore (el camino largo)",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/KhTf8XBownA@235-265.mp4",
+   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
    "clip": "bodega/gancho_3_2.mp4",
    "recorte": [
     0,
@@ -125,130 +80,115 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 48,
-   "hasta": 51.9,
-   "nota": "a pie entre las colinas de Loch Modan",
+   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
+   "desde": 110,
+   "hasta": 113.9,
+   "nota": "sigue por el paso entre las montañas",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
    "clip": "bodega/gancho_3_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p12_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el grifo de la Alianza",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 13,
+   "hasta": 16.9,
+   "nota": "vuelo de ruta en guiverno",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo@0-8.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/p12_0_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_guiver",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el guiverno de la Horda",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_guiver@0-8.mp4",
-   "clip": "bodega/p12_0_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
-   "desde": 10,
-   "hasta": 85,
-   "nota": "POR MIRAR: en el guiverno, vuelo de ruta (quitar franjas)",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p12_0_3.mp4",
+   "desde": 20,
+   "hasta": 23.9,
+   "nota": "el guiverno, sobre la sabana",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
+   "clip": "bodega/p12_0_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   }
  ],
  "p12_1": [],
  "p12_2": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo_s",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: grifo con jinete al atardecer",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 28,
+   "hasta": 31.9,
+   "nota": "el guiverno, entre las palmeras",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo_s@0-8.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/p12_2_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_guiver_b",
-   "desde": 0.2,
-   "hasta": 2.2,
-   "nota": "foto: el guiverno, de cerca",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_guiver_b@0-6.mp4",
-   "clip": "bodega/p12_2_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
-   "desde": 10,
-   "hasta": 85,
-   "nota": "POR MIRAR: el guiverno en vuelo (solo hacen falta 4,5 s)",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p12_2_3.mp4",
+   "desde": 36,
+   "hasta": 39.9,
+   "nota": "el guiverno, sobre el río",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
+   "clip": "bodega/p12_2_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   }
  ],
  "p12_3": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_guiver_b",
-   "desde": 2.2,
-   "hasta": 6,
-   "nota": "foto: el guiverno",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 43,
+   "hasta": 46.9,
+   "nota": "el guiverno, junto a la montaña",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_guiver_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/p12_3_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 50,
+   "hasta": 53.9,
+   "nota": "el guiverno, entre las torres",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
+   "clip": "bodega/p12_3_2.mp4",
+   "recorte": [
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
@@ -258,21 +198,6 @@
    "nota": "foto: el grifo",
    "estado": "visto",
    "en_disco": "bodega/_crudo/FOTO_grifo@0-8.mp4",
-   "clip": "bodega/p12_3_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo_s",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: el grifo, hacia la cabeza",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo_s@0-8.mp4",
    "clip": "bodega/p12_3_3.mp4",
    "recorte": [
     0,
@@ -282,18 +207,18 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo_b",
-   "desde": 0,
-   "hasta": 3.5,
-   "nota": "foto: el grifo, de cerca",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 62,
+   "hasta": 65.9,
+   "nota": "el guiverno llega a la ciudad",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/p12_3_4.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   }
  ],
@@ -307,10 +232,10 @@
    "en_disco": "bodega/_crudo/BANDA_128@0-6.7.mp4",
    "clip": "bodega/p11_0_1.mp4",
    "recorte": [
-    0.12,
-    0.1,
-    0.88,
-    0.86
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -384,10 +309,10 @@
    "en_disco": "bodega/_crudo/BANDA_099@0-8.2.mp4",
    "clip": "bodega/p11_1_3.mp4",
    "recorte": [
-    0.1,
-    0.1,
-    0.86,
-    0.86
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -417,10 +342,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p11_3_1.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.7,
-    0.59
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   },
   {
@@ -432,10 +357,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p11_3_2.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.7,
-    0.59
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   },
   {
@@ -447,10 +372,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p11_3_3.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.7,
-    0.59
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   },
   {
@@ -462,10 +387,10 @@
    "en_disco": "bodega/_crudo/BANDA_121@0-7.9.mp4",
    "clip": "bodega/p11_3_4.mp4",
    "recorte": [
-    0.3,
-    0.05,
-    0.88,
-    0.63
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -501,33 +426,33 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 60,
-   "hasta": 63.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
+   "desde": 50,
+   "hasta": 53.9,
+   "nota": "fondo neutro: los elevadores de Cima del Trueno",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
    "clip": "bodega/p11_4_2.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 107,
-   "hasta": 110,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=uWDpryWfG_Y",
+   "desde": 211,
+   "hasta": 214.9,
+   "nota": "fondo neutro: entre los cerros",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/uWDpryWfG_Y@203-260.mp4",
    "clip": "bodega/p11_4_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -613,7 +538,7 @@
    "hasta": 85,
    "nota": "POR MIRAR: Montaña Roca Negra y la Garganta de Fuego (4,8 s)",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/wvmrYTmvYcs@45-85.mp4",
    "clip": "bodega/p10_0_4.mp4",
    "recorte": [
     0,
@@ -646,7 +571,7 @@
    "hasta": 85,
    "nota": "POR MIRAR: las Tierras Inhóspitas (solo 3,6 s: lo demás es Atlas)",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/wvmrYTmvYcs@45-85.mp4",
    "clip": "bodega/p10_2_2.mp4",
    "recorte": [
     0,
@@ -679,7 +604,7 @@
    "hasta": 85,
    "nota": "POR MIRAR: la Garganta por dentro (solo 3,6 s: lo demás es Atlas)",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/wvmrYTmvYcs@45-85.mp4",
    "clip": "bodega/p10_4_2.mp4",
    "recorte": [
     0,
@@ -706,12 +631,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=KhTf8XBownA",
-   "desde": 256.2,
-   "hasta": 257.8,
-   "nota": "fondo neutro: Costa Oscura de noche",
+   "url": "https://www.youtube.com/watch?v=9DrcK9-4dTs",
+   "desde": 18,
+   "hasta": 21.9,
+   "nota": "el barco de la Alianza en el muelle",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/KhTf8XBownA@235-265.mp4",
+   "en_disco": "bodega/_crudo/9DrcK9-4dTs@10-75.mp4",
    "clip": "bodega/p9_0_2.mp4",
    "recorte": [
     0,
@@ -721,29 +646,29 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 33,
-   "hasta": 36.9,
-   "nota": "fondo neutro: Loch Modan, el lago",
+   "url": "https://www.youtube.com/watch?v=9DrcK9-4dTs",
+   "desde": 42,
+   "hasta": 45.9,
+   "nota": "el barco de la Alianza, zarpando",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "bodega/_crudo/9DrcK9-4dTs@10-75.mp4",
    "clip": "bodega/p9_0_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p9_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_elune",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el barco en el muelle",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 100,
+   "hasta": 103.9,
+   "nota": "a bordo del barco de la Alianza",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_elune@0-8.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_1_1.mp4",
    "recorte": [
     0,
@@ -753,12 +678,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_mene",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el puerto de Menethil",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 107,
+   "hasta": 109.2,
+   "nota": "la orilla, desde el barco",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_mene@0-7.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_1_2.mp4",
    "recorte": [
     0,
@@ -768,12 +693,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_elune",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: el barco, hacia la vela",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 110.5,
+   "hasta": 114,
+   "nota": "los pasajeros en cubierta",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_elune@0-8.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_1_3.mp4",
    "recorte": [
     0,
@@ -784,27 +709,12 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
-   "desde": 100,
-   "hasta": 185,
-   "nota": "POR MIRAR: el barco de Menethil a Costasur",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 116.5,
+   "hasta": 119.9,
+   "nota": "el barco, mar adentro",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_1_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=9DrcK9-4dTs",
-   "desde": 10,
-   "hasta": 75,
-   "nota": "POR MIRAR: otro barco: es OTRA ruta, solo apoyo",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p9_1_5.mp4",
    "recorte": [
     0,
     0,
@@ -816,12 +726,12 @@
  "p9_2": [],
  "p9_3": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_costa",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: Costasur y su muelle",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 150.5,
+   "hasta": 154.4,
+   "nota": "el barco de la Alianza, lleno",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_costa@0-8.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_3_1.mp4",
    "recorte": [
     0,
@@ -831,28 +741,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_costa_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: Costasur desde la loma",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_costa_b@0-7.mp4",
-   "clip": "bodega/p9_3_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
-   "desde": 100,
-   "hasta": 185,
-   "nota": "POR MIRAR: el barco llega a Costasur (solo 7,6 s: lo demás es Atlas)",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p9_3_3.mp4",
+   "desde": 160,
+   "hasta": 163.9,
+   "nota": "los acantilados, desde el barco",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
+   "clip": "bodega/p9_3_2.mp4",
    "recorte": [
     0,
     0,
@@ -863,12 +758,12 @@
  ],
  "p9_4": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_auber",
-   "desde": 1,
-   "hasta": 4,
-   "nota": "foto: Auberdine, en Kalimdor",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 168.5,
+   "hasta": 172,
+   "nota": "el barco sigue su ruta",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_auber@0-7.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/p9_4_1.mp4",
    "recorte": [
     0,
@@ -880,12 +775,12 @@
  ],
  "p8_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_crest",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: las Montañas Crestagrana",
+   "url": "https://www.youtube.com/watch?v=behXfa938x0",
+   "desde": 0.3,
+   "hasta": 4.2,
+   "nota": "el camino de Crestagrana",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_crest@0-8.mp4",
+   "en_disco": "bodega/_crudo/behXfa938x0@0-61.mp4",
    "clip": "bodega/p8_0_1.mp4",
    "recorte": [
     0,
@@ -895,12 +790,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_crest_p",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el puente de Villa del Lago",
+   "url": "https://www.youtube.com/watch?v=behXfa938x0",
+   "desde": 33.5,
+   "hasta": 37.4,
+   "nota": "entra a los Claros del Río",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_crest_p@0-7.mp4",
+   "en_disco": "bodega/_crudo/behXfa938x0@0-61.mp4",
    "clip": "bodega/p8_0_2.mp4",
    "recorte": [
     0,
@@ -910,12 +805,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_crest_p",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: el puente de Villa del Lago",
+   "url": "https://www.youtube.com/watch?v=behXfa938x0",
+   "desde": 48.5,
+   "hasta": 52.4,
+   "nota": "los Claros del Río",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_crest_p@0-7.mp4",
+   "en_disco": "bodega/_crudo/behXfa938x0@0-61.mp4",
    "clip": "bodega/p8_0_3.mp4",
    "recorte": [
     0,
@@ -925,28 +820,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_crest",
-   "desde": 4,
-   "hasta": 6,
-   "nota": "foto: Crestagrana",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_crest@0-8.mp4",
-   "clip": "bodega/p8_0_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=behXfa938x0",
-   "desde": 0,
-   "hasta": 61,
-   "nota": "POR MIRAR: entrando a los Claros del Río desde Crestagrana",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p8_0_5.mp4",
+   "desde": 54,
+   "hasta": 57.9,
+   "nota": "los Claros del Río, por el camino",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/behXfa938x0@0-61.mp4",
+   "clip": "bodega/p8_0_4.mp4",
    "recorte": [
     0,
     0,
@@ -974,11 +854,11 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
-   "desde": 40,
-   "hasta": 125,
-   "nota": "POR MIRAR: el muelle de Tanaris y el barco (solo 2,7 s: lo demás es Atlas)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 46.2,
+   "hasta": 50.1,
+   "nota": "el barco llega al muelle",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
    "clip": "bodega/p8_2_2.mp4",
    "recorte": [
     0,
@@ -1021,282 +901,252 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 167,
-   "hasta": 170.9,
-   "nota": "fondo neutro: vagando por Loch Modan",
+   "url": "https://www.youtube.com/watch?v=RVakV_CVtGk",
+   "desde": 7,
+   "hasta": 10.9,
+   "nota": "fondo neutro: vagando entre las rocas",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@166-183.mp4",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/RVakV_CVtGk@1-32.mp4",
    "clip": "bodega/p8_4_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 103,
-   "hasta": 106.5,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=RVakV_CVtGk",
+   "desde": 11.5,
+   "hasta": 15.4,
+   "nota": "fondo neutro: el paso entre las paredes",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/RVakV_CVtGk@1-32.mp4",
    "clip": "bodega/p8_4_4.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 34,
-   "hasta": 36.5,
-   "nota": "fondo neutro: a la orilla de Loch Modan",
+   "url": "https://www.youtube.com/watch?v=uWDpryWfG_Y",
+   "desde": 217,
+   "hasta": 220.9,
+   "nota": "fondo neutro: otro rincón del bosque",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/uWDpryWfG_Y@203-260.mp4",
    "clip": "bodega/p8_4_5.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p7_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_ent",
-   "desde": 0,
-   "hasta": 3,
-   "nota": "foto: la entrada de Gnomeregan",
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 41.7,
+   "hasta": 44.5,
+   "nota": "Gnomeregan: el pasillo de la entrada",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_ent@0-8.mp4",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_0_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_pas",
-   "desde": 0,
-   "hasta": 3,
-   "nota": "foto: pasillos de Gnomeregan",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_pas@0-7.mp4",
-   "clip": "bodega/p7_0_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
-   "desde": 30,
-   "hasta": 140,
-   "nota": "POR MIRAR: Gnomeregan por dentro (quitar franjas)",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p7_0_3.mp4",
+   "desde": 48.6,
+   "hasta": 51.6,
+   "nota": "Gnomeregan: las pasarelas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_0_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   }
  ],
  "p7_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_electro",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el Electrocutor 6000",
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 117.3,
+   "hasta": 121,
+   "nota": "Gnomeregan: el Electrocutor 6000, en plena pelea",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_electro@0-7.mp4",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_1_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_electro_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el Electrocutor 6000, de cerca",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_electro_b@0-6.mp4",
-   "clip": "bodega/p7_1_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
-   "desde": 30,
-   "hasta": 140,
-   "nota": "POR MIRAR: Gnomeregan, el jefe si sale (hay pegatina `electrocutor`)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 127.6,
+   "hasta": 131.4,
+   "nota": "Gnomeregan: los pasillos, en combate",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_1_2.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 121.2,
+   "hasta": 124.8,
+   "nota": "Gnomeregan: sigue la pelea",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_1_3.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   }
  ],
  "p7_2": [],
  "p7_3": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_dorm",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el dormitorio de Gnomeregan",
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 90,
+   "hasta": 93.2,
+   "nota": "Gnomeregan: los dormitorios",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_dorm@0-7.mp4",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_3_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_tren",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: la estación del tren de Gnomeregan",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_tren@0-7.mp4",
-   "clip": "bodega/p7_3_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_dorm_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el dormitorio de Gnomeregan",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_dorm_b@0-6.mp4",
-   "clip": "bodega/p7_3_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
-   "desde": 30,
-   "hasta": 140,
-   "nota": "POR MIRAR: el grupo en Gnomeregan",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 52.2,
+   "hasta": 54.4,
+   "nota": "Gnomeregan: el túnel de los engranes",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_3_2.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 68.2,
+   "hasta": 70.1,
+   "nota": "Gnomeregan: una pelea en la caverna",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_3_3.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 105.4,
+   "hasta": 109.2,
+   "nota": "Gnomeregan: la sala de lanzamiento",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_3_4.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   }
  ],
  "p7_4": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_ent",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: bajando a Gnomeregan",
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 79.6,
+   "hasta": 83.5,
+   "nota": "Gnomeregan: pasillo tras pasillo",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_ent@0-8.mp4",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p7_4_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_pas",
-   "desde": 3,
-   "hasta": 7,
-   "nota": "foto: pasillos de Gnomeregan",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_pas@0-7.mp4",
-   "clip": "bodega/p7_4_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_sala",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: la sala de máquinas",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_sala@0-8.mp4",
-   "clip": "bodega/p7_4_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_sala_b",
-   "desde": 0,
-   "hasta": 3,
-   "nota": "foto: la sala de máquinas",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_sala_b@0-6.mp4",
-   "clip": "bodega/p7_4_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
-   "desde": 30,
-   "hasta": 140,
-   "nota": "POR MIRAR: Gnomeregan, pasillos",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p7_4_5.mp4",
+   "desde": 83.6,
+   "hasta": 87.4,
+   "nota": "Gnomeregan: pasillo tras pasillo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_4_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 133.2,
+   "hasta": 136.6,
+   "nota": "Gnomeregan: las rampas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_4_3.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 125.5,
+   "hasta": 127.4,
+   "nota": "Gnomeregan: otro pasillo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p7_4_4.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   }
  ],
@@ -1310,10 +1160,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
    "clip": "bodega/p6_0_1.mp4",
    "recorte": [
-    0.17,
-    0.02,
-    0.82,
-    0.67
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1325,10 +1175,10 @@
    "en_disco": "bodega/_crudo/BANDA_063@0-9.1.mp4",
    "clip": "bodega/p6_0_2.mp4",
    "recorte": [
-    0.22,
-    0.05,
-    0.82,
-    0.65
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1379,12 +1229,12 @@
  ],
  "p6_1": [
   {
-   "url": "https://www.youtube.com/watch?v=Oin1fK3-iNo",
-   "desde": 13,
-   "hasta": 16.9,
-   "nota": "dentro de la Montaña Roca Negra: la lava y las cadenas",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 40,
+   "hasta": 43.9,
+   "nota": "el portón de la Montaña Roca Negra, de fantasma",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/Oin1fK3-iNo@0-39.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/p6_1_1.mp4",
    "recorte": [
     0,
@@ -1394,12 +1244,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FqX4iqC5o4U",
-   "desde": 56,
-   "hasta": 58.0,
-   "nota": "la cadena sobre la lava",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 63,
+   "hasta": 66.9,
+   "nota": "la tumba de Forjador, de fantasma",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/p6_1_2.mp4",
    "recorte": [
     0,
@@ -1409,28 +1259,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=BANDA_124",
-   "desde": 1,
-   "hasta": 4.9,
-   "nota": "los pasillos de Roca Negra",
+   "url": "https://www.youtube.com/watch?v=Oin1fK3-iNo",
+   "desde": 13,
+   "hasta": 16.9,
+   "nota": "dentro de la Montaña Roca Negra",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/BANDA_124@0-12.8.mp4",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/Oin1fK3-iNo@0-39.mp4",
    "clip": "bodega/p6_1_3.mp4",
-   "recorte": [
-    0.22,
-    0.05,
-    0.82,
-    0.65
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Cvi6NtI0Jto",
-   "desde": 65,
-   "hasta": 105,
-   "nota": "POR MIRAR: interior de la montaña, camino a la tumba de Franclorn",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p6_1_4.mp4",
    "recorte": [
     0,
     0,
@@ -1450,10 +1285,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
    "clip": "bodega/p6_3_1.mp4",
    "recorte": [
-    0.1,
     0,
-    0.86,
-    0.76
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1465,10 +1300,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
    "clip": "bodega/p6_3_2.mp4",
    "recorte": [
-    0.1,
     0,
-    0.86,
-    0.76
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1480,10 +1315,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/Oin1fK3-iNo@0-39.mp4",
    "clip": "bodega/p6_3_3.mp4",
    "recorte": [
-    0.2,
-    0.3,
-    0.7,
-    0.8
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1495,10 +1330,10 @@
    "en_disco": "bodega/_crudo/BANDA_136@0-10.3.mp4",
    "clip": "bodega/p6_3_4.mp4",
    "recorte": [
-    0.22,
-    0.05,
-    0.82,
-    0.65
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1534,48 +1369,48 @@
  ],
  "p6_4": [
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 65,
-   "hasta": 68.9,
-   "nota": "fondo neutro: Loch Modan, en combate",
+   "url": "https://www.youtube.com/watch?v=KjMk-rk1qEk",
+   "desde": 126.0,
+   "hasta": 129.9,
+   "nota": "un paladín humano, en plena pelea",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_hardcore_reglas/montado/scene-081.mp4",
    "clip": "bodega/p6_4_1.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 52,
-   "hasta": 55.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=KjMk-rk1qEk",
+   "desde": 130.0,
+   "hasta": 133.9,
+   "nota": "el paladín humano sigue peleando",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_hardcore_reglas/montado/scene-081.mp4",
    "clip": "bodega/p6_4_2.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 59,
-   "hasta": 60,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=KjMk-rk1qEk",
+   "desde": 138.0,
+   "hasta": 141.9,
+   "nota": "el paladín humano contra tres",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_hardcore_reglas/montado/scene-083.mp4",
    "clip": "bodega/p6_4_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -1589,10 +1424,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
    "clip": "bodega/p6_5_1.mp4",
    "recorte": [
-    0.18,
-    0.2,
-    0.73,
-    0.75
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1604,289 +1439,244 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/FqX4iqC5o4U@37-106.mp4",
    "clip": "bodega/p6_5_2.mp4",
    "recorte": [
-    0.18,
-    0.2,
-    0.73,
-    0.75
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=BANDA_010",
-   "desde": 1,
-   "hasta": 4,
-   "nota": "fondo neutro: Profundidades de Roca Negra",
+   "url": "https://www.youtube.com/watch?v=GMal7M01l84",
+   "desde": 78.0,
+   "hasta": 81.5,
+   "nota": "una pelea de mazmorra en Extremo",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/BANDA_010@0-10.0.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_hardcore_reglas/montado/scene-001.mp4",
    "clip": "bodega/p6_5_3.mp4",
    "recorte": [
-    0.22,
-    0.05,
-    0.82,
-    0.65
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p5_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_ent",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: la entrada de Maraudon",
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 178.8,
+   "hasta": 182.6,
+   "nota": "Maraudon: los cristales morados",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_ent@0-8.mp4",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
    "clip": "bodega/p5_0_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_ent_b",
-   "desde": 0,
-   "hasta": 2,
-   "nota": "foto: la puerta de Maraudon",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_ent_b@0-6.mp4",
-   "clip": "bodega/p5_0_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
-   "desde": 175,
-   "hasta": 300,
-   "nota": "POR MIRAR: la entrada de Maraudon",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p5_0_3.mp4",
+   "desde": 182.8,
+   "hasta": 185,
+   "nota": "Maraudon: la cueva de los cristales",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_0_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   }
  ],
  "p5_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_ent_b",
-   "desde": 2,
-   "hasta": 6,
-   "nota": "foto: la puerta de Maraudon",
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 264.7,
+   "hasta": 267.9,
+   "nota": "Maraudon: el grupo baja",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_ent_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
    "clip": "bodega/p5_1_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_hueco",
-   "desde": 0,
-   "hasta": 3,
-   "nota": "foto: las cuevas de Maraudon",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_hueco@0-8.mp4",
-   "clip": "bodega/p5_1_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_thera",
-   "desde": 3,
-   "hasta": 7,
-   "nota": "foto: la princesa Theradras",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_thera@0-8.mp4",
-   "clip": "bodega/p5_1_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
-   "desde": 175,
-   "hasta": 300,
-   "nota": "POR MIRAR: Maraudon por dentro (hay pegatina `theradras`)",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 194.5,
+   "hasta": 198.4,
+   "nota": "Maraudon: el túnel",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_1_2.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 276.6,
+   "hasta": 280.5,
+   "nota": "Maraudon: las aguas del fondo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_1_3.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 284.6,
+   "hasta": 288.2,
+   "nota": "Maraudon: la cascada, camino a Theradras",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
    "clip": "bodega/p5_1_4.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   }
  ],
  "p5_2": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_vyle",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el trono de Lenguavil",
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 206.5,
+   "hasta": 210.4,
+   "nota": "Maraudon: los enemigos del camino",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_vyle@0-8.mp4",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
    "clip": "bodega/p5_2_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_hueco",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: las cuevas de Maraudon",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_hueco@0-8.mp4",
-   "clip": "bodega/p5_2_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_cele",
-   "desde": 2,
-   "hasta": 6,
-   "nota": "foto: Celebras el Redimido",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_cele@0-6.mp4",
-   "clip": "bodega/p5_2_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_ma_vyle",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: ruinas dentro de Maraudon",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_ma_vyle@0-8.mp4",
-   "clip": "bodega/p5_2_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
-   "desde": 175,
-   "hasta": 300,
-   "nota": "POR MIRAR: Maraudon por dentro (hay pegatinas `vara`, `diamante`, `celebras`)",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p5_2_5.mp4",
+   "desde": 214.5,
+   "hasta": 218.4,
+   "nota": "Maraudon: las ruinas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_2_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 221.7,
+   "hasta": 225.6,
+   "nota": "Maraudon: la sala morada",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_2_3.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 228,
+   "hasta": 230.4,
+   "nota": "Maraudon: el grupo sigue",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_2_4.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   }
  ],
  "p5_3": [],
  "p5_4": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_casc",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: las Cascadas del Canto de la Tierra",
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 232.5,
+   "hasta": 236.4,
+   "nota": "Maraudon: el grupo, peleando",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_casc@0-8.mp4",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
    "clip": "bodega/p5_4_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_casc_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: las cascadas",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_casc_b@0-6.mp4",
-   "clip": "bodega/p5_4_2.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_casc",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: las cascadas, hacia arriba",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_casc@0-8.mp4",
-   "clip": "bodega/p5_4_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_thera",
-   "desde": 0,
-   "hasta": 2.9,
-   "nota": "foto: el fondo de Maraudon, con Theradras",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_thera@0-8.mp4",
-   "clip": "bodega/p5_4_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
-   "desde": 175,
-   "hasta": 300,
-   "nota": "POR MIRAR: el portal de Maraudon y las cascadas",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p5_4_5.mp4",
+   "desde": 240,
+   "hasta": 243.9,
+   "nota": "Maraudon: el grupo cruza el agua",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_4_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 250,
+   "hasta": 253.9,
+   "nota": "Maraudon: el grupo en la roca",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_4_3.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OScWdIDTYc4",
+   "desde": 254.1,
+   "hasta": 257.9,
+   "nota": "Maraudon: el grupo sigue bajando",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/OScWdIDTYc4@175-300.mp4",
+   "clip": "bodega/p5_4_4.mp4",
+   "recorte": [
+    0.115,
+    0.1445,
+    0.825,
+    0.8525
    ]
   }
  ],
@@ -1924,7 +1714,7 @@
   {
    "url": "https://www.youtube.com/watch?v=4LlbemDSS7Y",
    "desde": 84.2,
-   "hasta": 86.7,
+   "hasta": 85.6,
    "nota": "la plataforma de llegada",
    "estado": "visto",
    "en_disco": "bodega/_crudo/4LlbemDSS7Y@0-90.mp4",
@@ -1935,13 +1725,28 @@
     1,
     1
    ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 31,
+   "hasta": 34,
+   "nota": "Gnomeregan: dentro de Gnomeregan",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
+   "clip": "bodega/p4_0_4.mp4",
+   "recorte": [
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
+   ]
   }
  ],
  "p4_1": [
   {
    "url": "https://www.youtube.com/watch?v=4LlbemDSS7Y",
-   "desde": 45,
-   "hasta": 47.7,
+   "desde": 44.2,
+   "hasta": 48,
    "nota": "vuela hacia el otro continente",
    "estado": "visto",
    "en_disco": "bodega/_crudo/4LlbemDSS7Y@0-90.mp4",
@@ -1974,7 +1779,7 @@
    "hasta": 140,
    "nota": "POR MIRAR: Gnomeregan o Dun Morogh",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/p4_1_3.mp4",
    "recorte": [
     0,
@@ -2064,8 +1869,8 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=4LlbemDSS7Y",
-   "desde": 48,
-   "hasta": 51.8,
+   "desde": 48.3,
+   "hasta": 52,
    "nota": "Bahia del Botin",
    "estado": "visto",
    "en_disco": "bodega/_crudo/4LlbemDSS7Y@0-90.mp4",
@@ -2173,12 +1978,27 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=4LlbemDSS7Y",
-   "desde": 42.1,
-   "hasta": 45,
+   "desde": 40.9,
+   "hasta": 44.1,
    "nota": "vuelo sobre la costa",
    "estado": "visto",
    "en_disco": "bodega/_crudo/4LlbemDSS7Y@0-90.mp4",
    "clip": "bodega/p4_5_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4LlbemDSS7Y",
+   "desde": 5,
+   "hasta": 7.9,
+   "nota": "POR MIRAR",
+   "estado": "por mirar",
+   "en_disco": "bodega/_crudo/4LlbemDSS7Y@0-90.mp4",
+   "clip": "bodega/p4_5_4.mp4",
    "recorte": [
     0,
     0,
@@ -2236,12 +2056,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gadget",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: Gadgetzan",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 101.3,
+   "hasta": 105.2,
+   "nota": "Vista Eterna, pueblo goblin",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gadget@0-8.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_1_2.mp4",
    "recorte": [
     0,
@@ -2251,12 +2071,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_puerto_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: casas goblin junto al mar",
+   "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
+   "desde": 56.2,
+   "hasta": 59,
+   "nota": "el barco llega a la costa de Tanaris",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_puerto_b@0-7.mp4",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
    "clip": "bodega/p3_1_3.mp4",
    "recorte": [
     0,
@@ -2266,12 +2086,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_everlook_n",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: Vista Eterna de noche",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 126.6,
+   "hasta": 130.5,
+   "nota": "las casas de Vista Eterna",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_everlook_n@0-7.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_1_4.mp4",
    "recorte": [
     0,
@@ -2285,7 +2105,7 @@
   {
    "url": "https://www.youtube.com/watch?v=FOTO_gadget",
    "desde": 0,
-   "hasta": 4,
+   "hasta": 2.6,
    "nota": "foto: Gadgetzan desde arriba",
    "estado": "visto",
    "en_disco": "bodega/_crudo/FOTO_gadget@0-8.mp4",
@@ -2298,13 +2118,28 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gadget_b",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: Gadgetzan",
+   "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
+   "desde": 92.5,
+   "hasta": 93.9,
+   "nota": "la costa de Tanaris, al llegar",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gadget_b@0-7.mp4",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
    "clip": "bodega/p3_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
+   "desde": 96.7,
+   "hasta": 100.6,
+   "nota": "la costa de Tanaris, desde el barco",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
+   "clip": "bodega/p3_2_3.mp4",
    "recorte": [
     0,
     0,
@@ -2319,7 +2154,7 @@
    "nota": "entra a Vista Eterna",
    "estado": "visto",
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/L2khCHrHFX0@9-44.mp4",
-   "clip": "bodega/p3_2_3.mp4",
+   "clip": "bodega/p3_2_4.mp4",
    "recorte": [
     0,
     0,
@@ -2334,21 +2169,6 @@
    "nota": "dentro de Vista Eterna",
    "estado": "visto",
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/L2khCHrHFX0@9-44.mp4",
-   "clip": "bodega/p3_2_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_gadget_b",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: Gadgetzan",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gadget_b@0-7.mp4",
    "clip": "bodega/p3_2_5.mp4",
    "recorte": [
     0,
@@ -2358,12 +2178,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_tanaris",
-   "desde": 3,
-   "hasta": 6,
-   "nota": "foto: las dunas de Tanaris",
+   "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
+   "desde": 82.2,
+   "hasta": 85.7,
+   "nota": "la costa de Tanaris",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_tanaris@0-6.mp4",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
    "clip": "bodega/p3_2_6.mp4",
    "recorte": [
     0,
@@ -2374,27 +2194,12 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=V_vp_xNu2tI",
-   "desde": 40,
-   "hasta": 125,
-   "nota": "POR MIRAR: Gadgetzan / Tanaris",
-   "estado": "por mirar",
-   "en_disco": "",
+   "desde": 53,
+   "hasta": 56,
+   "nota": "en la cubierta del barco",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V_vp_xNu2tI@40-125.mp4",
    "clip": "bodega/p3_2_7.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
-   "desde": 60,
-   "hasta": 160,
-   "nota": "POR MIRAR: Vista Eterna o Cuna del Invierno, si sale",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p3_2_8.mp4",
    "recorte": [
     0,
     0,
@@ -2420,12 +2225,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_puerto_b",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: casas goblin",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 105.3,
+   "hasta": 109.2,
+   "nota": "la puerta de Vista Eterna",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_puerto_b@0-7.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_3_2.mp4",
    "recorte": [
     0,
@@ -2463,31 +2268,16 @@
     1,
     1
    ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_winter",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: Cuna del Invierno",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_winter@0-7.mp4",
-   "clip": "bodega/p3_3_5.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
   }
  ],
  "p3_4": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_everlook_n",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: Vista Eterna de noche",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 109.3,
+   "hasta": 113.1,
+   "nota": "sale a Cuna del Invierno",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_everlook_n@0-7.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_4_1.mp4",
    "recorte": [
     0,
@@ -2497,12 +2287,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_puerto",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: el muelle goblin de Tanaris",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 142.5,
+   "hasta": 145.6,
+   "nota": "las calles de Vista Eterna, montado",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_puerto@0-8.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_4_2.mp4",
    "recorte": [
     0,
@@ -2512,12 +2302,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_winter_l",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: Cuna del Invierno",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 151.5,
+   "hasta": 154.5,
+   "nota": "Vista Eterna, con las bolsas abiertas",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_winter_l@0-7.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p3_4_3.mp4",
    "recorte": [
     0,
@@ -2529,136 +2319,121 @@
  ],
  "p3_5": [
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 37,
-   "hasta": 39.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=tqYVfMX47qE",
+   "desde": 115.7,
+   "hasta": 119.6,
+   "nota": "la playa del robot: ahí empieza la bolsa roja",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-075.mp4",
    "clip": "bodega/p3_5_1.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 91.5,
-   "hasta": 94.9,
-   "nota": "fondo neutro: Loch Modan, entre colinas",
+   "url": "https://www.youtube.com/watch?v=tqYVfMX47qE",
+   "desde": 194.2,
+   "hasta": 198.1,
+   "nota": "la plataforma goblin frente a Tanaris",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-082.mp4",
    "clip": "bodega/p3_5_2.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 69,
-   "hasta": 71.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=tqYVfMX47qE",
+   "desde": 119.8,
+   "hasta": 121.4,
+   "nota": "el robot en la arena",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-075.mp4",
    "clip": "bodega/p3_5_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p3_6": [
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 40,
-   "hasta": 42.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=L:wow_premios_viaje/scene-076",
+   "desde": 4.2,
+   "hasta": 8.1,
+   "nota": "Vista Eterna, donde se consigue",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-076.mp4",
    "clip": "bodega/p3_6_1.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 29.5,
-   "hasta": 32.5,
-   "nota": "fondo neutro: Loch Modan, entre colinas",
+   "url": "https://www.youtube.com/watch?v=tqYVfMX47qE",
+   "desde": 298.7,
+   "hasta": 302.6,
+   "nota": "el camino de la misión de la bolsa roja",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-080.mp4",
    "clip": "bodega/p3_6_2.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 56,
-   "hasta": 58.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=RU6O1ZFbUFc",
+   "desde": 62.8,
+   "hasta": 66.7,
+   "nota": "la pelea de la misión",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@25-73.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-074.mp4",
    "clip": "bodega/p3_6_3.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 98,
-   "hasta": 100.9,
-   "nota": "fondo neutro: Loch Modan",
+   "url": "https://www.youtube.com/watch?v=RU6O1ZFbUFc",
+   "desde": 67.6,
+   "hasta": 71.5,
+   "nota": "la pelea de la misión, de cerca",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
+   "en_disco": "X:/BancoClips/cronicas_warcraft/wow_premios_viaje/montado/scene-074.mp4",
    "clip": "bodega/p3_6_4.mp4",
    "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 106.6,
-   "hasta": 109.9,
-   "nota": "fondo neutro: Loch Modan",
-   "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
-   "clip": "bodega/p3_6_5.mp4",
-   "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
  "p2_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: el sanador de espíritus, mundo en gris",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 45,
+   "hasta": 48.9,
+   "nota": "de fantasma, todo gris",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris@0-8.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/p2_0_1.mp4",
    "recorte": [
     0,
@@ -2668,12 +2443,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris_c",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el sanador de espíritus",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 55,
+   "hasta": 58.9,
+   "nota": "de fantasma, sobre la cadena",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris_c@0-6.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/p2_0_2.mp4",
    "recorte": [
     0,
@@ -2683,28 +2458,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris_b",
-   "desde": 4,
-   "hasta": 6,
-   "nota": "foto: el sanador de espíritus",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris_b@0-6.mp4",
-   "clip": "bodega/p2_0_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
-   "desde": 40,
-   "hasta": 75,
-   "nota": "POR MIRAR: el mundo en gris, de fantasma",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p2_0_4.mp4",
+   "desde": 59,
+   "hasta": 61.9,
+   "nota": "de fantasma, por la cadena de Roca Negra",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
+   "clip": "bodega/p2_0_3.mp4",
    "recorte": [
     0,
     0,
@@ -2715,12 +2475,12 @@
  ],
  "p2_1": [
   {
-   "url": "https://www.youtube.com/watch?v=L2khCHrHFX0",
-   "desde": 9,
-   "hasta": 11.9,
-   "nota": "Cuna del Invierno, el camino nevado a Vista Eterna",
+   "url": "https://www.youtube.com/watch?v=t5ujsTeTkl8",
+   "desde": 146,
+   "hasta": 149.9,
+   "nota": "Cuna del Invierno, el camino nevado",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/L2khCHrHFX0@9-44.mp4",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p2_1_1.mp4",
    "recorte": [
     0,
@@ -2738,10 +2498,10 @@
    "en_disco": "bodega/_crudo/BANDA_026@0-8.7.mp4",
    "clip": "bodega/p2_1_2.mp4",
    "recorte": [
-    0.3,
-    0.08,
-    0.84,
-    0.62
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -2777,12 +2537,12 @@
  ],
  "p2_2": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_sanador",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el sanador de espíritus",
+   "url": "https://www.youtube.com/watch?v=BANDA_010",
+   "desde": 1.2,
+   "hasta": 5,
+   "nota": "un espíritu corre por Roca Negra",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_sanador@0-7.mp4",
+   "en_disco": "bodega/_crudo/BANDA_010@0-10.0.mp4",
    "clip": "bodega/p2_2_1.mp4",
    "recorte": [
     0,
@@ -2792,12 +2552,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_sanador",
-   "desde": 4,
-   "hasta": 7,
-   "nota": "foto: el sanador, de cerca",
+   "url": "https://www.youtube.com/watch?v=BANDA_124",
+   "desde": 0.3,
+   "hasta": 3.9,
+   "nota": "un espíritu, dentro de la mazmorra",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_sanador@0-7.mp4",
+   "en_disco": "bodega/_crudo/BANDA_124@0-12.8.mp4",
    "clip": "bodega/p2_2_2.mp4",
    "recorte": [
     0,
@@ -2807,12 +2567,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_winter",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: Cuna del Invierno",
+   "url": "https://www.youtube.com/watch?v=BANDA_043",
+   "desde": 5,
+   "hasta": 8.9,
+   "nota": "la nieve de Cuna del Invierno",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_winter@0-7.mp4",
+   "en_disco": "bodega/_crudo/BANDA_043@0-10.5.mp4",
    "clip": "bodega/p2_2_3.mp4",
    "recorte": [
     0,
@@ -2822,28 +2582,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_winter_l",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el lago de Cuna del Invierno",
+   "url": "https://www.youtube.com/watch?v=BANDA_026",
+   "desde": 4.6,
+   "hasta": 8.5,
+   "nota": "Cuna del Invierno, de noche",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_winter_l@0-7.mp4",
+   "en_disco": "bodega/_crudo/BANDA_026@0-8.7.mp4",
    "clip": "bodega/p2_2_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
-   "desde": 40,
-   "hasta": 75,
-   "nota": "POR MIRAR: de fantasma, corriendo de regreso",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p2_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -2904,7 +2649,7 @@
    "hasta": 160,
    "nota": "POR MIRAR: Hyjal: la entrada",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p2_3_4.mp4",
    "recorte": [
     0,
@@ -2939,10 +2684,10 @@
    "en_disco": "bodega/_crudo/BANDA_043@0-10.5.mp4",
    "clip": "bodega/p2_4_2.mp4",
    "recorte": [
-    0.2,
-    0.14,
-    0.8,
-    0.7
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -2969,10 +2714,10 @@
    "en_disco": "bodega/_crudo/BANDA_042@0-8.1.mp4",
    "clip": "bodega/p2_4_4.mp4",
    "recorte": [
-    0.1,
-    0.1,
-    0.84,
-    0.66
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -2996,7 +2741,7 @@
    "hasta": 160,
    "nota": "POR MIRAR: Hyjal",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/t5ujsTeTkl8@60-160.mp4",
    "clip": "bodega/p2_4_6.mp4",
    "recorte": [
     0,
@@ -3103,9 +2848,9 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
-   "desde": 80.5,
-   "hasta": 83.5,
-   "nota": "el barco entra a Valanaar",
+   "desde": 69.7,
+   "hasta": 72,
+   "nota": "el barco, junto a las terrazas de Valanaar",
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
    "clip": "bodega/p1_2_2.mp4",
@@ -3117,12 +2862,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
-   "desde": 69.7,
-   "hasta": 72,
-   "nota": "el barco, junto a las terrazas de Valanaar",
+   "url": "https://www.youtube.com/watch?v=BDBN-lKdJFU",
+   "desde": 83,
+   "hasta": 86.9,
+   "nota": "el barco llega al muelle de Dalaran",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
+   "en_disco": "bodega/_crudo/BDBN-lKdJFU@45-130.mp4",
    "clip": "bodega/p1_2_3.mp4",
    "recorte": [
     0,
@@ -3139,36 +2884,6 @@
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
    "clip": "bodega/p1_2_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=BDBN-lKdJFU",
-   "desde": 45,
-   "hasta": 130,
-   "nota": "POR MIRAR: Dalaran y su muelle",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p1_2_5.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
-   "desde": 40,
-   "hasta": 240,
-   "nota": "POR MIRAR: la torre de Mulgore",
-   "estado": "por mirar",
-   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
-   "clip": "bodega/p1_2_6.mp4",
    "recorte": [
     0,
     0,
@@ -3226,12 +2941,12 @@
  ],
  "p1_4": [
   {
-   "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
-   "desde": 72,
-   "hasta": 75.5,
-   "nota": "a bordo, saliendo del pueblo",
+   "url": "https://www.youtube.com/watch?v=BDBN-lKdJFU",
+   "desde": 92.5,
+   "hasta": 96.4,
+   "nota": "sube al barco en Dalaran",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
+   "en_disco": "bodega/_crudo/BDBN-lKdJFU@45-130.mp4",
    "clip": "bodega/p1_4_1.mp4",
    "recorte": [
     0,
@@ -3242,9 +2957,9 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
-   "desde": 66,
-   "hasta": 69.6,
-   "nota": "a bordo, saliendo del pueblo",
+   "desde": 80.5,
+   "hasta": 83.5,
+   "nota": "el barco entra a Valanaar",
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
    "clip": "bodega/p1_4_2.mp4",
@@ -3278,36 +2993,6 @@
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
    "clip": "bodega/p1_4_4.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=BDBN-lKdJFU",
-   "desde": 45,
-   "hasta": 130,
-   "nota": "POR MIRAR: sube al barco en Dalaran",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p1_4_5.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
-   "desde": 40,
-   "hasta": 240,
-   "nota": "POR MIRAR: el otro barco",
-   "estado": "por mirar",
-   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
-   "clip": "bodega/p1_4_6.mp4",
    "recorte": [
     0,
     0,
@@ -3353,7 +3038,7 @@
    "hasta": 125,
    "nota": "POR MIRAR: a bordo del barco volador, de noche",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/FN9hnVGRATs@65-125.mp4",
    "clip": "bodega/p1_5_3.mp4",
    "recorte": [
     0,
@@ -3433,10 +3118,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p1_6_5.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.82,
-    0.71
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   },
   {
@@ -3448,10 +3133,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p1_6_6.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.82,
-    0.71
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   },
   {
@@ -3463,10 +3148,10 @@
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/sQDAyCKK66Q@14-82.mp4",
    "clip": "bodega/p1_6_7.mp4",
    "recorte": [
-    0.25,
-    0.14,
-    0.82,
-    0.71
+    0.12,
+    0,
+    0.88,
+    0.76
    ]
   }
  ],
@@ -3517,13 +3202,28 @@
    ]
   },
   {
+   "url": "https://www.youtube.com/watch?v=FN9hnVGRATs",
+   "desde": 96,
+   "hasta": 99.9,
+   "nota": "a bordo, en mitad del cielo",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/FN9hnVGRATs@65-125.mp4",
+   "clip": "bodega/p1_7_4.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
    "desde": 190,
    "hasta": 191.9,
    "nota": "el barco en el muelle",
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
-   "clip": "bodega/p1_7_4.mp4",
+   "clip": "bodega/p1_7_5.mp4",
    "recorte": [
     0,
     0,
@@ -3537,8 +3237,8 @@
    "hasta": 125,
    "nota": "POR MIRAR: a bordo, en el cielo",
    "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/p1_7_5.mp4",
+   "en_disco": "bodega/_crudo/FN9hnVGRATs@65-125.mp4",
+   "clip": "bodega/p1_7_6.mp4",
    "recorte": [
     0,
     0,
@@ -3549,18 +3249,18 @@
  ],
  "cierre_0": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo_b",
-   "desde": 3.5,
-   "hasta": 6,
-   "nota": "foto: el grifo",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 70,
+   "hasta": 72.4,
+   "nota": "un vuelo de ruta",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/cierre_0_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
@@ -3579,12 +3279,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_elune",
-   "desde": 6.1,
-   "hasta": 7.9,
-   "nota": "foto: el barco de la Alianza",
+   "url": "https://www.youtube.com/watch?v=Sr1_S8sqdKg",
+   "desde": 172.1,
+   "hasta": 174.6,
+   "nota": "el barco de la Alianza",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_elune@0-8.mp4",
+   "en_disco": "bodega/_crudo/Sr1_S8sqdKg@100-185.mp4",
    "clip": "bodega/cierre_0_3.mp4",
    "recorte": [
     0,
@@ -3594,27 +3294,27 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gn_sala_b",
-   "desde": 3,
-   "hasta": 5,
-   "nota": "foto: Gnomeregan",
+   "url": "https://www.youtube.com/watch?v=MUgKRsYcpsw",
+   "desde": 66.2,
+   "hasta": 67.9,
+   "nota": "Gnomeregan: la caverna",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gn_sala_b@0-6.mp4",
+   "en_disco": "bodega/_crudo/MUgKRsYcpsw@30-140.mp4",
    "clip": "bodega/cierre_0_4.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.145,
+    0.1445,
+    0.855,
+    0.8525
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_gris_c",
-   "desde": 4,
-   "hasta": 6,
-   "nota": "foto: el sanador de espíritus",
+   "url": "https://www.youtube.com/watch?v=T9yfN-4dIo8",
+   "desde": 72,
+   "hasta": 74,
+   "nota": "de fantasma",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_gris_c@0-6.mp4",
+   "en_disco": "bodega/_crudo/T9yfN-4dIo8@40-75.mp4",
    "clip": "bodega/cierre_0_5.mp4",
    "recorte": [
     0,
@@ -3625,27 +3325,12 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=EYNfcDPzp44",
-   "desde": 118,
-   "hasta": 119.8,
+   "desde": 116.9,
+   "hasta": 118.7,
    "nota": "la isla Zephras: las columnas",
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
    "clip": "bodega/cierre_0_6.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Haa4swSQ1GI",
-   "desde": 0,
-   "hasta": 24,
-   "nota": "POR MIRAR: el portal del brujo",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/cierre_0_7.mp4",
    "recorte": [
     0,
     0,
@@ -3660,7 +3345,7 @@
    "nota": "los dos barcos en sus muelles: el pasillo",
    "estado": "visto",
    "en_disco": "bodega/_crudo/EYNfcDPzp44@60-235.mp4",
-   "clip": "bodega/cierre_0_8.mp4",
+   "clip": "bodega/cierre_0_7.mp4",
    "recorte": [
     0,
     0,
@@ -3671,33 +3356,33 @@
  ],
  "cierre_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_guiver",
-   "desde": 4,
-   "hasta": 8,
-   "nota": "foto: el guiverno de la Horda",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 74,
+   "hasta": 77.9,
+   "nota": "vuelo de ruta",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_guiver@0-8.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/cierre_1_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_grifo_c",
-   "desde": 0,
-   "hasta": 4,
-   "nota": "foto: el jinete del grifo",
+   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
+   "desde": 79.5,
+   "hasta": 83.4,
+   "nota": "el guiverno, sobre la ciudad",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_grifo_c@0-5.mp4",
+   "en_disco": "bodega/_crudo/G6Y5vRFKM4k@10-85.mp4",
    "clip": "bodega/cierre_1_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.128,
+    0.1285,
+    0.872,
+    0.8715
    ]
   },
   {
@@ -3729,82 +3414,37 @@
     1,
     1
    ]
-  },
+  }
+ ],
+ "cierre_2": [
   {
-   "url": "https://www.youtube.com/watch?v=G6Y5vRFKM4k",
-   "desde": 10,
-   "hasta": 85,
-   "nota": "POR MIRAR: vuelo de ruta",
-   "estado": "por mirar",
-   "en_disco": "",
-   "clip": "bodega/cierre_1_5.mp4",
+   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
+   "desde": 152,
+   "hasta": 155.9,
+   "nota": "el muelle de los barcos voladores, en Cima del Trueno",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
+   "clip": "bodega/cierre_2_1.mp4",
    "recorte": [
     0,
     0,
     1,
     1
    ]
-  }
- ],
- "cierre_2": [
-  {
-   "url": "https://www.youtube.com/watch?v=RVakV_CVtGk",
-   "desde": 4,
-   "hasta": 5.0,
-   "nota": "fondo neutro: un camino entre colinas",
-   "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/RVakV_CVtGk@1-32.mp4",
-   "clip": "bodega/cierre_2_1.mp4",
-   "recorte": [
-    0.05,
-    0.15,
-    0.78,
-    0.88
-   ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=KhTf8XBownA",
-   "desde": 73.2,
-   "hasta": 76.6,
-   "nota": "fondo neutro: la zancadora de cerca",
+   "url": "https://www.youtube.com/watch?v=7nVmZ7kHpvQ",
+   "desde": 184,
+   "hasta": 187.9,
+   "nota": "a bordo, con Cima del Trueno al fondo",
    "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/KhTf8XBownA@39-104.mp4",
+   "en_disco": "bodega/_crudo/7nVmZ7kHpvQ@40-240.mp4",
    "clip": "bodega/cierre_2_2.mp4",
    "recorte": [
     0,
     0,
     1,
     1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 88,
-   "hasta": 90.9,
-   "nota": "fondo neutro: Loch Modan",
-   "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
-   "clip": "bodega/cierre_2_3.mp4",
-   "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=pRgsxe7eRrg",
-   "desde": 95,
-   "hasta": 97.5,
-   "nota": "fondo neutro: Loch Modan",
-   "estado": "visto",
-   "en_disco": "../wow_premios_ocultos/bodega/_crudo/pRgsxe7eRrg@88-110.mp4",
-   "clip": "bodega/cierre_2_4.mp4",
-   "recorte": [
-    0.03,
-    0.055,
-    0.97,
-    0.905
    ]
   }
  ],
@@ -3840,13 +3480,28 @@
    ]
   },
   {
+   "url": "https://www.youtube.com/watch?v=uWDpryWfG_Y",
+   "desde": 121,
+   "hasta": 124.9,
+   "nota": "el barco hundido (de los premios ocultos)",
+   "estado": "visto",
+   "en_disco": "../wow_premios_ocultos/bodega/_crudo/uWDpryWfG_Y@116-161.mp4",
+   "clip": "bodega/cierre_3_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=XztAXwcfKME",
    "desde": 439.2,
    "hasta": 443.1,
    "nota": "pelea en Vallefresno (esos segundos los tapó el Atlas en premios ocultos)",
    "estado": "visto",
    "en_disco": "../wow_premios_ocultos/bodega/_crudo/XztAXwcfKME@402-453.mp4",
-   "clip": "bodega/cierre_3_3.mp4",
+   "clip": "bodega/cierre_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -3861,12 +3516,12 @@
    "nota": "la ciudad, de despedida",
    "estado": "visto",
    "en_disco": "bodega/_crudo/BANDA_122@0-9.0.mp4",
-   "clip": "bodega/cierre_3_4.mp4",
+   "clip": "bodega/cierre_3_5.mp4",
    "recorte": [
-    0.02,
-    0.2,
-    0.8,
-    0.98
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],

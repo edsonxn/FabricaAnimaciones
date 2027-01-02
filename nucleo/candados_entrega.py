@@ -5,6 +5,8 @@ en wow_oro_60 (no hubo `promesas.md` ni `previews/citas_audio.mp3` y el video se
   promesas(carpeta) -> lista de faltas de §R33 / §R04-2: `promesas.md` (frase, segundo, cómo se ve) + `previews/promesas_NN.jpg`
   citas(carpeta)    -> lista de faltas de §R04-10: si la voz manda escuchar algo, `previews/citas_audio.mp3` sacado de la mezcla FINAL
 
+  nitidez(carpeta)  -> fotos en lugar de clip y recortes inflados (§R92, 1-ene-2027)
+  repetidos_clip(carpeta) -> el mismo clip varias veces en todo el video (§R95, 1-ene-2027)
   atlas(carpeta)    -> los ERROR de la cuota del Kit Atlas (§R64: piso y techo por canal; 13-dic-2026)
 
 Los usan: `fab.py <v> chequeo` (antes del render), `fab.py <v> verificar` (tras `final`) y `fab.py yt subir` (no sube sin
@@ -216,9 +218,130 @@ def comentarios(carpeta):
     return faltas
 
 
+def mide_nitidez(carpeta):
+    """(segundos visibles, % de fotos movidas en lugar de clip, % de recortes con menos de 800 líneas reales), o None si el
+    video no guarda sus cortes (`_corte` en fuentes.json). Lo que tapa una toma del Atlas (TAPA de _plan_clips.py) no cuenta."""
+    import ast
+    import json
+    r = lambda n: os.path.join(carpeta, n)
+    if not (os.path.exists(r("fuentes.json")) and os.path.exists(r("beats.json"))):
+        return None
+    F = json.load(open(r("fuentes.json"), encoding="utf-8"))
+    B = {b["id"]: b for b in json.load(open(r("beats.json"), encoding="utf-8"))}
+    tapa = []
+    if os.path.exists(r("_plan_clips.py")):
+        m = re.search(r"^TAPA\s*=\s*(\[.*?\])\s*$", open(r("_plan_clips.py"), encoding="utf-8").read(), re.M | re.S)
+        try:
+            tapa = ast.literal_eval(m[1]) if m else []
+        except (ValueError, SyntaxError):
+            pass
+    alto = {}
+    for g in glob.glob(r("bodega/_crudo/_meta.json")):
+        for k, x in json.load(open(g, encoding="utf-8")).items():
+            alto[k.split("@")[0]] = x.get("alto")
+    tot = foto = infl = 0.0
+    for k, x in F.items():
+        if k not in B or not isinstance(x, dict) or not x.get("_corte"):
+            continue
+        t, fin = B[k]["t0"], B[k]["t1"]
+        for c in json.loads(x["_corte"]):
+            if not isinstance(c, list) or len(c) < 3:
+                continue
+            a, b = t, min(t + c[2], fin)
+            t += c[2]
+            seg = max(0, b - a) - sum(max(0, min(b, z) - max(a, y)) for y, z in tapa)
+            if seg <= 0:
+                continue
+            vid = re.split(r"[|@]", str(c[0]))[0]      # dos formatos: «id|a|b|filtro» o [id, desde, dura, filtro]
+            q = re.search(r"crop=iw\*[\d.]+:ih\*([\d.]+)", " ".join(map(str, c)))
+            h = (int(alto[vid]) if str(alto.get(vid) or "").isdigit() else 1080) * (float(q[1]) if q else 1)
+            tot += seg
+            foto += seg * ("FOTO" in vid)
+            infl += seg * ("FOTO" not in vid and h < 800)
+    return (tot, 100 * foto / tot, 100 * infl / tot) if tot else None
+
+
+def nitidez(carpeta):
+    """1-ene-2027 (RGC §R92): wow_atajos salió con 39 % de fotos y 55 % de recortes inflados y todo «medía» 1080p."""
+    try:
+        m = mide_nitidez(carpeta)
+    except Exception as e:
+        return [f"no pude medir la nitidez de los clips ({e})"]
+    if not m:
+        return []
+    est = os.path.join(carpeta, "ESTADO.md")                        # primeros planos de diálogo: «recortes revisados ✔: motivo»
+    if os.path.exists(est) and "recortes revisados ✔" in open(est, encoding="utf-8").read():
+        m = (m[0], m[1], 0)
+    return ([f"Nitidez: {m[1]:.0f} % de lo visible son fotos movidas en lugar de clip (tope 5 %, §R92)"] if m[1] > 5 else []) + \
+           ([f"Nitidez: {m[2]:.0f} % son recortes inflados, < 800 líneas reales (tope 25 %, §R92): usar el cuadro completo"] if m[2] > 25 else [])
+
+
+def planos_visibles(carpeta):
+    """[(video, desde, hasta, segundo en que sale, segundos a la vista)] de cada plano de clip; lo que tapa una toma del Atlas no cuenta."""
+    import ast
+    import json
+    r = lambda n: os.path.join(carpeta, n)
+    if not (os.path.exists(r("fuentes.json")) and os.path.exists(r("beats.json"))):
+        return []
+    F = json.load(open(r("fuentes.json"), encoding="utf-8"))
+    tapa = []
+    if os.path.exists(r("_plan_clips.py")):
+        m = re.search(r"^TAPA\s*=\s*(\[.*?\])\s*$", open(r("_plan_clips.py"), encoding="utf-8").read(), re.M | re.S)
+        try:
+            tapa = ast.literal_eval(m[1]) if m else []
+        except (ValueError, SyntaxError):
+            pass
+    L = []
+    for b in json.load(open(r("beats.json"), encoding="utf-8")):
+        x = F.get(b["id"])
+        if not isinstance(x, dict) or not x.get("_corte"):
+            continue
+        t = b["t0"]
+        for c in json.loads(x["_corte"]):
+            p = str(c[0]).split("|") if isinstance(c, list) and len(c) >= 3 else []
+            d = min(c[2], b["t1"] - t) if p else 0
+            libre = [(t, t + d)]                                     # lo que queda a la vista tras quitar las tomas
+            for y, z in tapa:
+                libre = [q for u, w in libre for q in ((u, min(w, y)), (max(u, z), w)) if q[1] - q[0] > .05]
+            for u, w in libre:
+                if len(p) >= 3 and w - u > .3:
+                    try:
+                        a = float(p[1]) + float(c[1]) + u - t
+                        L.append((p[0], a, a + w - u, u, w - u))
+                    except ValueError:
+                        pass
+            t += c[2] if p else 0
+    return L
+
+
+def repetidos_clip(carpeta):
+    """1-ene-2027 (RGC §R95): en wow_atajos el mismo cazador salía en 8 momentos (26 planos, 61 s) y nada lo avisaba.
+    Falta = un tramo que sale dos veces (>= 1,5 s) o un video de relleno que vuelve en 5 o más momentos separados."""
+    L = planos_visibles(carpeta)
+    est = os.path.join(carpeta, "ESTADO.md")                        # un video que ES el tema de varios puestos: «clips repetidos revisados ✔: motivo»
+    ok = os.path.exists(est) and "clips repetidos revisados ✔" in open(est, encoding="utf-8").read()
+    m = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
+    out = []
+    for v in dict.fromkeys(x[0] for x in L):
+        V = sorted((x for x in L if x[0] == v), key=lambda x: x[3])
+        for i, x in enumerate(V):
+            for y in V[i + 1:]:
+                c = min(x[2], y[2]) - max(x[1], y[1])
+                if c >= 1.5 and y[3] - x[3] > .5:
+                    out.append(f"Clip repetido: {v} {max(x[1], y[1]):.0f}-{min(x[2], y[2]):.0f} s sale en {m(x[3])} y otra vez en {m(y[3])}")
+        G = []
+        for x in V:
+            if not G or x[3] - G[-1][1] > 20:
+                G.append([x[3], x[3] + x[4]])
+            G[-1][1] = x[3] + x[4]
+        if len(G) >= 5 and sum(x[4] for x in V) >= 10 and not ok:
+            out.append(f"Mismo video en {len(G)} momentos: {v} ({sum(x[4] for x in V):.0f} s) en {', '.join(m(g[0]) for g in G)}")
+    return out
+
+
 def informe(carpeta, que=("promesas", "citas", "atlas", "comentarios"), requeridos=None):
     """Imprime las faltas; devuelve cuántas hay."""
-    faltas = (patrocinio(carpeta)                                   # siempre (regla de oro 16-dic): promo sin enlace = no sube
+    faltas = (nitidez(carpeta) + repetidos_clip(carpeta) + patrocinio(carpeta)                                   # siempre (regla de oro 16-dic): promo sin enlace = no sube
               + (comentarios(carpeta) if "comentarios" in que else [])
               + (promesas(carpeta) if "promesas" in que else []) + (citas(carpeta) if "citas" in que else [])
               + (idiomas(carpeta, requeridos) if "idiomas" in que else []) + (atlas(carpeta) if "atlas" in que else []))

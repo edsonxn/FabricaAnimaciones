@@ -66,6 +66,7 @@ def main(v, pista):
                 c.add(json.load(urllib.request.urlopen(u, timeout=15))["author_name"])
             except Exception as ex:
                 print("  sin canal:", i, str(ex)[:60])
+    c = {re.sub(r"^(.+) \(\1\)$", r"\1", x) for x in c}      # «X (X)» → «X»
     linea = " · ".join(sorted(c, key=str.lower))
     p = f"{V}/{v}/youtube.json"; j = _j(p); n = 0
     for d in [j] + list(j.get("idiomas", {}).values()):

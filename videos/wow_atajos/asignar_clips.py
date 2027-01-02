@@ -22,6 +22,7 @@ def fuente(v, a, b):
     """(archivo, segundo en que empieza, clave de meta). v = id de YouTube o «L:<video>/scene-NNN» (clip ya en disco de otro video nuestro)"""
     if v.startswith("L:"):
         q, s = v[2:].split("/", 1); p = f"../{q}/medios/{s}.mp4"
+        if not os.path.exists(p): p = (glob.glob(f"X:/BancoClips/*/{q}/montado/{s}.mp4") or [p])[0]      # banco de clips (R93)
         return (p, 0, None) if os.path.exists(p) else (None, 0, None)
     for p in [p for q in CR for p in glob.glob(f"{q}/{glob.escape(v)}@*.mp4")]:
         n = os.path.basename(p)[:-4]; i, f = (float(q) for q in n.rsplit("@", 1)[1].split("-"))
@@ -38,7 +39,7 @@ def planos():
 def origen(v):
     """id de YouTube y segundo real de un clip local, para no repetir y para fuentes.json"""
     if not v.startswith("L:"): return v, 0
-    q, s = v[2:].split("/", 1); y = {} if not os.path.exists(f"../{q}/medios/{s}.mp4") else json.load(open(f"../{q}/fuentes.json", encoding="utf-8")).get(s, {}); return y.get("video") or v, y.get("desde") or 0
+    q, s = v[2:].split("/", 1); y = {} if not os.path.exists(f"../{q}/fuentes.json") else json.load(open(f"../{q}/fuentes.json", encoding="utf-8")).get(s, {}); return y.get("video") or v, y.get("desde") or 0
 
 
 def al_aire(a, b):
@@ -77,6 +78,7 @@ def filtro(p):
     x0, y0, x1, y1 = p["caja"]; z = "" if tuple(p["caja"]) == E else f"crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0}:ih*{y0},"
     z += "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080"
     if p["v"] in GAMA: z += f",eq=gamma={GAMA[p['v']]}:contrast=1.05"
+    if (p["v"], p["a"]) in LENTO: z = "setpts=2*PTS," + z      # material de 60 cuadros a media velocidad
     return z + ",fps=30,setsar=1"
 
 
@@ -127,7 +129,7 @@ def ancla(fr, txt):
     raise SystemExit(f"ANCLA que no está en {fr['key']}: «{txt}»")
 
 
-def reparto():
+def reparto_base():
     """[(t0, t1, clip, desde, frase, repetido)] sin huecos sobre todo el video"""
     C = json.load(open(IDX, encoding="utf-8"))["clips"]; K = list(FR); P = []
     for j, f in enumerate(K):
@@ -156,6 +158,55 @@ def reparto():
                     if e > .02: P.append((t, t + e, x, 0, f, vuelta > 0)); t += e
                 if falta < .4 and falta > .001: q = P.pop(); P.append((q[0], z, *q[2:])); falta = 0     # un pelo: se sostiene el último cuadro
                 vuelta += 1
+    return sorted(P, key=lambda p: p[0])
+
+
+LENTO = getattr(__import__("_plan_clips"), "LENTO", set())
+ORI = "bodega/_orillas"       # 1-ene (Edson): el relleno se asomaba ~0,5 s antes de cada toma 3D. Ahí sigue el clip vecino.
+ABRE = globals().get("ABRE") or getattr(__import__("_plan_clips"), "ABRE", None)      # (video, ini, caja): primeros segundos si el video arranca con toma
+
+
+def orillas():
+    """recorta, para cada hueco con relleno, la cola del clip de antes y la cabeza del de después; `reparto` las pone solas"""
+    os.makedirs(ORI, exist_ok=True); P = reparto_base(); R = []; out = {}
+    for i, p in enumerate(P):
+        if not (p[2] and p[2]["frase"] == "_relleno"): continue
+        if R and abs(R[-1][1] - p[0]) < .05: R[-1][1] = p[1]; R[-1][3] = i
+        else: R.append([p[0], p[1], i, i])
+
+    def corta(nom, x, a, dur, lado):
+        v, i0, f0, vf = x["_firma"].split("|", 3); a = max(0, a); src, i, _ = fuente(v, a, a + dur); dst = f"{ORI}/{nom}.mp4"
+        if src and v.split("_")[0] not in ("FOTO", "BANDA"): ent = ["-ss", f"{a - i:.2f}", "-i", src, "-t", f"{dur:.2f}", "-vf", vf]
+        else:       # sin más material: se sostiene el cuadro de la orilla
+            t = max(0, x["dur"] - .15) if lado == "cola" else 0; ent = ["-ss", f"{t:.2f}", "-i", "bodega/" + x["archivo"], "-vf", f"trim=end_frame=1,tpad=stop_mode=clone:stop_duration={dur:.2f},fps=30,setsar=1"]
+            a = float(f0) - .1 if lado == "cola" else float(i0)
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-threads", "4", *ent, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", dst], capture_output=True, text=True)
+        if r.returncode: print("MAL", nom, r.stderr[-200:]); return None
+        return dict(x, archivo=f"_orillas/{nom}.mp4", dur=round(dur, 2), ini=round(x["ini"] + a - float(i0), 2), _firma=f"{v}|{a:.2f}|{a + dur:.2f}|{vf}")
+    for y, z, i, j in R:
+        T = [(a, b) for a, b in TAPA if b > y and a < z]; n = f"{y:07.2f}"; k = {}
+        if i and P[i - 1][2]:
+            p = P[i - 1]; l = min(z - y, max(0, T[0][0] - y) + 1.1); k["cola"] = corta(n + "_cola", p[2], float(p[2]["_firma"].split("|")[1]) + p[3] + p[1] - p[0], l, "cola")
+        elif ABRE:
+            from types import SimpleNamespace
+            v, a, caja = ABRE; l = T[0][0] + 1.5 if T[0][0] else 1.5; vf = filtro(dict(v=v, a=a, b=a + l, ve="", caja=caja or E, mirar=False)); k["cola"] = corta(n + "_abre", dict(P[i][2], video=v, ini=a, dur=l, _firma=f"{v}|{a}|{a + l}|{vf}"), a, l, "cola")
+        if j + 1 < len(P) and P[j + 1][2]:
+            p = P[j + 1]; l = min(z - y - (k["cola"]["dur"] if k.get("cola") else 0), max(0, z - T[-1][1]) + .9); k["cabeza"] = corta(n + "_cabeza", p[2], float(p[2]["_firma"].split("|")[1]) + p[3] - l, l, "cabeza")
+        out[n] = dict(y=y, z=z, **{a: b for a, b in k.items() if b})
+    json.dump(out, open(ORI + "/orillas.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(len(out), "orillas")
+
+
+def reparto():
+    P = reparto_base()
+    if not os.path.exists(ORI + "/orillas.json"): return P
+    for o in json.load(open(ORI + "/orillas.json", encoding="utf-8")).values():
+        y, z = o["y"], o["z"]; D = [p for p in P if p[2] and p[2]["frase"] == "_relleno" and p[0] >= y - .05 and p[1] <= z + .05]
+        if not D or abs(D[0][0] - y) > .05 or abs(D[-1][1] - z) > .05: print("ORILLA VIEJA", y, z, "→ correr `orillas`"); continue
+        a = y + (o["cola"]["dur"] if "cola" in o else 0); b = z - (o["cabeza"]["dur"] if "cabeza" in o else 0); P = [p for p in P if p not in D]
+        for p in D:
+            if min(p[1], b) - max(p[0], a) > .001: P.append((max(p[0], a), min(p[1], b), p[2], 0, p[4], False))
+        if "cola" in o: P.append((y, a, o["cola"], 0, D[0][4], False))
+        if "cabeza" in o: P.append((b, z, o["cabeza"], 0, D[-1][4], False))
     return sorted(P, key=lambda p: p[0])
 
 
@@ -199,4 +250,4 @@ def colocar(k=""):
 
 
 if __name__ == "__main__":
-    A = sys.argv[1:] or ["plan"]; {"plan": plan, "cortar": cortar, "hoja": hoja, "seco": seco, "colocar": colocar}[A[0]](*A[1:2])
+    A = sys.argv[1:] or ["plan"]; {"plan": plan, "cortar": cortar, "hoja": hoja, "seco": seco, "orillas": orillas, "colocar": colocar}[A[0]](*A[1:2])

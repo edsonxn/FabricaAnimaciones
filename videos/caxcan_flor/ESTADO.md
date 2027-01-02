@@ -1,0 +1,18 @@
+# La flor que no se rindió — ESTADO
+- canal: ninguno (concurso Caxcan Pro, perfil personal de Edson) · entrega vie 8-ene-2027; listo el jue 7. NO publicarlo antes: pide obra inédita
+- estilo: 100 % tomas 3D en una sola toma, horizontal, voz clonada de Edson → `PRUEBAS.md` (5 acabados; Edson elige)
+- etapa: guion ✔ · pruebas de diseño con el Ajolote
+- siguiente: enseñarle a Edson las 5 pruebas (`pruebas/`) → producir el elegido · a la par: voz → tiempos → música
+
+## Lo que pidió Edson (1-ene)
+«completamente tomas 3D» · «meter al ajolote para que mejore el escenario y las animaciones y todo» · «formato horizontal, yo creo, con mi voz» ·
+«Preséntame 5 propuestas de diseño nuevas… algún estilo que le quede bien» · «Dame 5 pruebas cortas».
+
+## Decisiones sin el usuario
+- Las cuotas de Atlas de los canales (30 %, 3D grande ≤ 8 %) no aplican: aquí él pidió 100 % 3D.
+- La danza se anima según la iniciativa de declaratoria (fuentes en `guion.py`): manta blanca a media pierna con flores pintadas, pañolón rojo de 1 m.
+- El cierre no promete nada ni usa su nombre; los datos del autor van en los textos de entrega.
+
+## En curso
+- **19:23 (1-ene)** adelanto enviado a Edson: cuadros de cine y barro (`previews_adelanto.jpg`); correcciones pasadas al Ajolote. Voz: danza_2 regrabada (semillas 3 y 4), revisión en la fila (`_sel.log`).
+- 18:45 pruebas de diseño: Ajolote (subagente) en `mundo/`, avance en `mundo/ESTADO_MUNDO.md`.

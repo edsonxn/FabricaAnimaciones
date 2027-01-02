@@ -2,6 +2,7 @@
 Crónicas de Tamriel · sale el mié 6-ene-2027 12:00 (`--publicar 2027-01-06T18:08:00Z`) · 20-22 min (§R91) · dos voces (§R90) · clips nítidos, sin fotos de relleno (§R92)
 
 ## En curso
+- ◐ **1-ene 21:13:** había DOS descargadores a la vez (otra sesión con `mc_mitos_reales`): `_baja_todo.py` ya espera al otro y respeta 80 min tras tres rechazos. Agente `ab2309486de10bcc2` arma el plan con lo que ya hay en disco (banco + MASTER viejos).
 - ✗ **1-ene 20:49 · 2.ª REVISIÓN:** gancho (1 grave), p12 (2) y p10 (4: puerta al revés, garra flotando, monedas) NO pasan. Lista completa enviada al director `ac313a5637ffc900a`; entrega las ocho hojas juntas y vuelven al revisor `a198f021f274f8627`. Ninguna toma se dibuja todavía.
 - ◐ **1-ene 20:50 · CLIPS:** YouTube rechaza casi la mitad de los intentos (2-3 videos por hora). La descarga va en cadena con `python -X utf8 videos/_baja_todo.py > videos/_baja_todo.log` (segundo plano; un solo descargador): primero un video por puesto de Tamriel, Yermo y mazmorras, y luego el segundo ángulo (`_tramos2.txt`). Si la PC se suspendió, volver a lanzarla con `--ya` y comprobar antes que no haya otro `_bodega.py` vivo.
 - ◐ **1-ene 20:44:** tomas gancho, p12 y p10 EN REVISIÓN (agente `a198f021f274f8627`). p20, p17, p15, p14 y p7 con retoques; sus cuadros esperan en la fila y sus hojas de `previews/` son viejas. Nada se dibuja sin ✔.

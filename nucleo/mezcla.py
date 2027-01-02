@@ -110,6 +110,16 @@ def main():
     voz = pista_voz()
     musica = cargar("audio/musica.wav")
     sfx = cargar("audio/sfx.wav")
+    # 1-ene-2027 (er_gideon): video_paralelo no corre `ambiente` y la cita que la voz manda escuchar salió muda en el MASTER.
+    # Si el guion da volumen a algún clip y la pista falta o es más vieja que esos clips, se hace aquí.
+    _ap = [k for k, x in ((getattr(config._g, "SECUENCIA", None) or {}).get("ambiente_por") or {}).items() if float(x) > 0]
+    if _ap:
+        _m = [os.path.getmtime(f"medios/{k}.mp4") for k in _ap if os.path.isfile(f"medios/{k}.mp4")]
+        if _m and (not os.path.isfile("audio/ambiente.wav") or os.path.getmtime("audio/ambiente.wav") < max(_m)):
+            import secuencia
+            secuencia.ambiente()
+            if not os.path.isfile("audio/ambiente.wav"):
+                raise SystemExit(f"mezcla DETENIDA: ambiente_por pide oír {', '.join(_ap)} y esos clips no traen sonido.")
     amb = cargar("audio/ambiente.wav")           # motor secuencia: sonido propio de los clips (ya viene con su volumen)
 
     # niveles de partida: voz a -16 LUFS (solo tramos con voz); sin voz (SIN_VOZ) no hay voz ni ducking

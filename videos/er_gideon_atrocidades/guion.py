@@ -19,6 +19,9 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX", modelo="eleven_v
 FONETICA = {"Miquella": "Miquéla"}   # ElevenLabs = nombres TAL CUAL (voz.md 12-nov); solo se añade lo que se oiga mal
 
 
+# las dos citas de Gideon (6,95-12,55 y 928,4-934,95): la música se agacha; a los 931,5 pega un golpe de orquesta que las tapaba
+MEZCLA = dict(musica_curva=[(0, 0), (6.4, 0), (6.8, -12), (12.5, -12), (13.1, 0), (927.6, 0), (928.1, -17), (935.1, -17), (936.3, 0)])
+
 SECUENCIA = dict(
     fuente="yt",
     video_s=99999,
@@ -26,7 +29,7 @@ SECUENCIA = dict(
     transicion="slideleft",
     fundido=0.35,
     ambiente=0.0,
-    ambiente_por={"scene-001": .9, "scene-002": .9, "scene-124": .9},
+    ambiente_por={"scene-001": 1.4, "scene-002": 1.4, "scene-124": 1.4},
     yt=dict(sufijo="Elden Ring", min_s=45, max_min=1500, alto=1080,
             evitar_canales=["Segiri", "Gamer Guru", "BonfireVN", "Jason's Video Games Source", "Visualize The Win Gaming", "gosunoob", "V&C", "LunarGaming", "Fextralife", "Lance McDonald", "IGN", "ConCon", "PowerPyx", "FP Good Game", "Erudur Gaming", "GAMER ZONE",
                             "Horizon Gaming", "Zullie the Witch", "Winter Valis", "Mage Infa", "Nate Sandhart", "Shaded Grin", "cad5150",

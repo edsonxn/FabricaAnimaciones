@@ -435,3 +435,12 @@ PLAN['p1_5'] = [("SEL_lus", 0, 3.9, 'Lusat'), ("SEL_sel", 0, 4.9, 'Sellen'), ("F
 ANCLAS['p1_5'] = {3: "termina convertida", 4: "Haspi, eres", 6: "Los demás fuimos"}
 # 1-ene 19:12 · «Y si jugaste la expansión»: se ve a Miquella en la expansión, no el charco de Mohg
 PLAN['p1c_2'][0] = ("FOTO_miqdlc", 0.5, 4.4, 'Miquella en la expansión')
+# 1-ene 21:30 · aunque no fueran los mismos segundos, el capullo desde arriba salía 5 veces y Nepheli sentada 13: se ve repetido
+_kf = lambda a, t, d=3.9: ("10dpBUHsIyM", a, a + d, t)
+_otra('p4_2', 2, *_kf(89.3, 'Nepheli Loux pelea con sus hachas', 3)); _otra('p4_2', 4, *_kf(84.2, 'Nepheli Loux en la pelea'))
+_otra('p4_4', 3, *_kf(76, 'Nepheli pelea a tu lado'))
+_otra('p3b_4', 1, "FOTO_nep_velo_b", 1, 4.9, 'Nepheli a salvo, en el trono de Velo Tormentoso')
+_otra('p1c_0', 0, "FOTO_cap_b", 1, 4.9, 'el capullo de Miquella, de cerca'); _otra('p1c_0', 1, "3h5IIdRbqGc", 48, 51.9, 'el capullo gotea sangre')
+_otra('p1c_3', 1, "3h5IIdRbqGc", 53.5, 57.4, 'el charco de sangre frente al capullo')
+for _k, _v, _a in (('p3c_3', 200, 201.7), ('p2c_2', 204.5, 205.8)):      # sin el medio segundo en negro ni el menú de la hoguera
+    PLAN[_k] = [(x[0], _a, _a + 3.9, *x[3:]) if x[0] == "SaDOaZn0OQ0" and x[1] == _v else x for x in PLAN[_k]]

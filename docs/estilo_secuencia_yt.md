@@ -1596,3 +1596,7 @@ cara de quien lo dice + edición meme. Sin voz nueva; todo en `videos/tes_embry_
   mascota de canal (We Ding Again), webcam (SignsOfKelani, Scottejaye, Bigbillygames) y cara (Bellular): usarlos solo donde una pantalla
   o MG los tape, y si no, «<zona> no commentary». (3) Grabaciones propias de OBS = `_obs.py` (recortes con audio a `medios/` ANTES de
   `bajar`, sin repetir tramo). (4) MG nuevos en `mg_wow`: `buscador`, `descargas` (escala logarítmica), `hecho_en_casa`, `meta`, `enlaces`.
+
+## Sonido de los clips que la voz manda escuchar (1-ene-2027)
+- `ambiente_por` en `guion.py` da volumen a un clip. `mezcla` y `doblaje.py … mezclar` rehacen solos `audio/ambiente.wav` si falta o es viejo (`video_paralelo` no lo genera: en `er_gideon_atrocidades` la cita de Gideon salió muda en el primer MASTER).
+- La música se agacha ahí con `MEZCLA = dict(musica_curva=[(s, dB), …])`. Comprobar la cita en el MASTER final en los DOS idiomas: más fuerte que la voz o a la par, no «debería oírse».
